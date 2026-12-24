@@ -1,0 +1,514 @@
+{
+  "coordinate_system": "480x480 detail crop xyxy, no contact-sheet header",
+  "class_name": "held_product",
+  "annotation_author": "Codex visual inspection, not independent human review",
+  "rows": [
+    {
+      "index": 0,
+      "boxes": [
+        [
+          211,
+          230,
+          274,
+          266
+        ]
+      ],
+      "note": "Clear red packet. Background shoppers require full-frame verification."
+    },
+    {
+      "index": 1,
+      "boxes": [
+        [
+          204,
+          200,
+          267,
+          246
+        ]
+      ],
+      "note": "Clear yellow/white packet. Background shoppers require full-frame verification."
+    },
+    {
+      "index": 2,
+      "boxes": [
+        [
+          197,
+          155,
+          280,
+          200
+        ],
+        [
+          205,
+          298,
+          306,
+          375
+        ]
+      ],
+      "note": "Two held packets. Background shoppers require full-frame verification."
+    },
+    {
+      "index": 3,
+      "boxes": [],
+      "exclude": true,
+      "note": "Right hand contacts shelf; held status unclear. Background shoppers not fully resolved."
+    },
+    {
+      "index": 4,
+      "boxes": [],
+      "exclude": true,
+      "note": "Hands at shelf; no distinct carried item established. Do not treat as a confirmed negative."
+    },
+    {
+      "index": 5,
+      "boxes": [
+        [
+          139,
+          207,
+          213,
+          244
+        ]
+      ],
+      "note": "One red/green packet; other hand reaches shelf. Background shoppers require verification."
+    },
+    {
+      "index": 6,
+      "boxes": [
+        [
+          167,
+          46,
+          265,
+          118
+        ],
+        [
+          176,
+          131,
+          229,
+          156
+        ]
+      ],
+      "note": "Pink box and small red packet. Background shoppers require verification."
+    },
+    {
+      "index": 7,
+      "boxes": [
+        [
+          215,
+          76,
+          255,
+          113
+        ]
+      ],
+      "note": "Small red/silver packet. Background shoppers require verification."
+    },
+    {
+      "index": 8,
+      "boxes": [],
+      "exclude": true,
+      "note": "Shelf reach; fingers overlap stocked packets. Held status unresolved."
+    },
+    {
+      "index": 9,
+      "boxes": [
+        [
+          202,
+          187,
+          270,
+          230
+        ],
+        [
+          207,
+          230,
+          260,
+          269
+        ]
+      ],
+      "note": "Orange box and separate jar; refine jar visible extent."
+    },
+    {
+      "index": 10,
+      "boxes": [
+        [
+          230,
+          204,
+          277,
+          235
+        ]
+      ],
+      "note": "Partly occluded orange box."
+    },
+    {
+      "index": 11,
+      "boxes": [
+        [
+          163,
+          206,
+          240,
+          231
+        ],
+        [
+          204,
+          240,
+          280,
+          272
+        ]
+      ],
+      "note": "Orange box and yellow/silver packet."
+    },
+    {
+      "index": 12,
+      "boxes": [],
+      "exclude": true,
+      "note": "Hand reaches low shelf; object is hidden. No invented box or negative label."
+    },
+    {
+      "index": 13,
+      "boxes": [
+        [
+          195,
+          195,
+          273,
+          239
+        ],
+        [
+          208,
+          223,
+          294,
+          276
+        ]
+      ],
+      "note": "Orange box and jar, both partly occluded."
+    },
+    {
+      "index": 14,
+      "boxes": [
+        [
+          200,
+          234,
+          295,
+          285
+        ]
+      ],
+      "note": "Orange box; motion and hand overlap."
+    },
+    {
+      "index": 15,
+      "boxes": [
+        [
+          140,
+          190,
+          211,
+          231
+        ]
+      ],
+      "note": "Orange box viewed edge-on."
+    },
+    {
+      "index": 16,
+      "boxes": [],
+      "exclude": true,
+      "note": "Low shelf reach; grasped object not distinguishable."
+    },
+    {
+      "index": 17,
+      "boxes": [],
+      "exclude": true,
+      "note": "Crouching; hands hide possible object. Not a reliable negative."
+    },
+    {
+      "index": 18,
+      "boxes": [
+        [
+          220,
+          195,
+          257,
+          223
+        ]
+      ],
+      "note": "Small green packet; refine partly occluded extent."
+    },
+    {
+      "index": 19,
+      "boxes": [
+        [
+          226,
+          205,
+          277,
+          235
+        ]
+      ],
+      "note": "Green packet visible between hands."
+    },
+    {
+      "index": 20,
+      "boxes": [
+        [
+          174,
+          208,
+          271,
+          251
+        ]
+      ],
+      "exclude": true,
+      "note": "Large rice packet visible; green object beneath may be a second item. Instance count needs adjudication."
+    },
+    {
+      "index": 21,
+      "boxes": [],
+      "exclude": true,
+      "note": "Leaning into shelf; hands and possible product hidden."
+    },
+    {
+      "index": 22,
+      "boxes": [],
+      "exclude": true,
+      "note": "Crouched low-shelf interaction; visible fragments do not establish held item extent."
+    },
+    {
+      "index": 23,
+      "boxes": [],
+      "note": "Main shopper has visibly empty hands; inspect other people before accepting a full-frame negative."
+    },
+    {
+      "index": 24,
+      "boxes": [
+        [
+          211,
+          223,
+          283,
+          264
+        ]
+      ],
+      "note": "Blue/white rice packet; other hand contacts stocked shelf."
+    },
+    {
+      "index": 25,
+      "boxes": [
+        [
+          264,
+          226,
+          322,
+          269
+        ]
+      ],
+      "note": "Blue/white rice packet; refine tilted edges."
+    },
+    {
+      "index": 26,
+      "boxes": [
+        [
+          253,
+          231,
+          327,
+          282
+        ],
+        [
+          168,
+          207,
+          243,
+          250
+        ]
+      ],
+      "note": "Blue/white rice packet and gold/red packet."
+    },
+    {
+      "index": 27,
+      "boxes": [
+        [
+          236,
+          154,
+          280,
+          190
+        ],
+        [
+          227,
+          129,
+          279,
+          156
+        ]
+      ],
+      "note": "Two overlapping rice packets; refine visible extents."
+    },
+    {
+      "index": 28,
+      "boxes": [
+        [
+          193,
+          170,
+          260,
+          231
+        ],
+        [
+          203,
+          264,
+          273,
+          296
+        ]
+      ],
+      "note": "Dark clear packet and gold/red packet."
+    },
+    {
+      "index": 29,
+      "boxes": [
+        [
+          208,
+          231,
+          282,
+          265
+        ],
+        [
+          198,
+          264,
+          282,
+          291
+        ]
+      ],
+      "note": "Two overlapping packets; reaching hand contacts shelf, not a third inferred item."
+    },
+    {
+      "index": 30,
+      "boxes": [
+        [
+          193,
+          237,
+          294,
+          272
+        ]
+      ],
+      "exclude": true,
+      "note": "Gold/red packet visible; overlapping blue/white material may be second held packet. Resolve count."
+    },
+    {
+      "index": 31,
+      "boxes": [
+        [
+          122,
+          197,
+          180,
+          250
+        ],
+        [
+          115,
+          288,
+          190,
+          319
+        ]
+      ],
+      "note": "Dark clear packet and gold/red packet."
+    },
+    {
+      "index": 32,
+      "boxes": [],
+      "exclude": true,
+      "note": "Back facing camera hides hands. No confirmed negative."
+    },
+    {
+      "index": 33,
+      "boxes": [
+        [
+          183,
+          189,
+          237,
+          220
+        ],
+        [
+          210,
+          259,
+          284,
+          295
+        ]
+      ],
+      "note": "Green packet and red packet."
+    },
+    {
+      "index": 34,
+      "boxes": [
+        [
+          216,
+          230,
+          285,
+          324
+        ],
+        [
+          153,
+          226,
+          227,
+          310
+        ]
+      ],
+      "note": "Green packet and gold/red packet overlap; refine each visible extent."
+    },
+    {
+      "index": 35,
+      "boxes": [
+        [
+          149,
+          132,
+          197,
+          184
+        ]
+      ],
+      "exclude": true,
+      "note": "Gold packet fragment visible; torso hides possible other held item. Instance count unresolved."
+    },
+    {
+      "index": 36,
+      "boxes": [
+        [
+          225,
+          247,
+          306,
+          310
+        ]
+      ],
+      "note": "Gold/red packet in lowered hand; other hand reaches shelf."
+    },
+    {
+      "index": 37,
+      "boxes": [
+        [
+          199,
+          213,
+          258,
+          249
+        ],
+        [
+          197,
+          242,
+          236,
+          267
+        ]
+      ],
+      "exclude": true,
+      "note": "Overlapping packets: draft separates upper and lower visible fragments. Confirm instance count."
+    },
+    {
+      "index": 38,
+      "boxes": [
+        [
+          167,
+          64,
+          239,
+          157
+        ],
+        [
+          196,
+          274,
+          288,
+          370
+        ]
+      ],
+      "note": "Gold/red packet held near shelf plus a second lowered packet. Shelf contact alone does not establish a return event."
+    },
+    {
+      "index": 39,
+      "boxes": [
+        [
+          173,
+          204,
+          275,
+          285
+        ]
+      ],
+      "note": "One gold/red packet; red strip is part of packaging, not a separate item."
+    }
+  ]
+}

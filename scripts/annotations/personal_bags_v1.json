@@ -1,0 +1,29 @@
+{
+  "annotation_origin": "ai_visual_review",
+  "reviewer": "Codex",
+  "human_verified": false,
+  "crop_xyxy": [0, 150, 960, 540],
+  "definition": "Visible bag body and attached short handles, excluding remote thin shoulder straps. No hidden extents inferred. Coordinates are in the 960x390 cropped view. Background people above this scope are not annotated.",
+  "table_bags": {
+    "IMG_1467": [[292,80,360,138],[294,84,361,142],[305,82,372,140],[302,82,370,140],[290,82,359,140],[300,60,367,119],[313,64,381,124],[311,47,377,105]],
+    "IMG_1468": [[293,168,354,220],[301,153,361,207],[309,140,370,195],[318,129,379,184],[315,121,376,176],[303,112,363,166],[306,116,366,171],[310,123,372,178]],
+    "IMG_1469": [[561,206,624,247],[552,153,612,198],[558,129,619,175],[558,135,622,179],[554,126,615,170],[554,112,615,155],[547,114,610,158],[550,112,612,158]],
+    "IMG_1470": [[530,68,587,110],[528,60,584,105],[537,51,596,94],[542,42,599,85],[535,36,593,79],[518,81,576,125],[505,100,561,145],[515,83,572,128]],
+    "IMG_1471": [[653,279,760,365],[655,278,760,365],[652,276,758,365],[652,278,761,366],[653,275,760,363],[652,275,759,365],[652,272,760,362],[649,275,759,364]]
+  },
+  "backpacks": {
+    "IMG_1468": [[438,91,470,160],[473,124,523,201],[481,113,526,196],[456,100,510,185],[480,140,511,232],[463,147,525,248],[481,146,530,257],[181,116,270,194]],
+    "IMG_1469": [[413,223,462,325],[392,242,444,327],[404,214,453,300],[414,220,452,304],[416,157,459,248],[361,158,417,231],[392,112,466,178],[402,184,442,263]]
+  },
+  "public_regression_positive_ids": ["000000000086","000000000257","000000000260","000000000328","000000000536","000000000572"],
+  "excluded_public_negative_ids": {
+    "000000000042": "Unlabelled black sports bag is clearly visible; not a bag-negative image.",
+    "000000000061": "Distant hikers may carry unlabelled backpacks; bag-negative status uncertain.",
+    "000000000073": "Vehicle-attached containers create category ambiguity.",
+    "000000000094": "Distant street pedestrians do not support an exhaustive bag-negative decision.",
+    "000000000109": "Distant pedestrians are too small for an exhaustive bag-negative decision.",
+    "000000000110": "Red object behind diner is not clearly identifiable; exclude from negative supervision."
+  },
+  "public_label_policy": "Keep original COCO boxes and bag class IDs 24/26/28. Original public annotations are inherited, not independently human-audited here. Body/strap conventions differ from the phone AI labels; report this limitation.",
+  "event_labels": "missing; object boxes do not establish insertion events"
+}

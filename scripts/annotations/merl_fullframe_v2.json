@@ -1,0 +1,2507 @@
+{
+  "schema": 2,
+  "scope": "Prediction-free full-frame AI visual review, approximate visible extents. Shelf stock excluded from handled_product. Unknown/partial classes excluded, never backgrounds. New checks27-29 reserved by whole subject.",
+  "rows": [
+    {
+      "subject": "1",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/1_1_crop.mp4",
+      "source_sha256": "2f36b0c9e8dbad8abe634f85d39b6dd4e0009c95c0457571a76e9af723bb726d",
+      "frame": 100,
+      "image": "raw/1_000100.jpg",
+      "image_sha256": "2942baab59cd4b8f6ad003cae4cbaf24646a29dabde897ab57406aae16839cd2",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          805,
+          472,
+          835,
+          496
+        ],
+        [
+          735,
+          622,
+          768,
+          652
+        ]
+      ],
+      "products": [],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Entering frame; both empty visible hands, clipped body is not a product.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "1",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/1_1_crop.mp4",
+      "source_sha256": "2f36b0c9e8dbad8abe634f85d39b6dd4e0009c95c0457571a76e9af723bb726d",
+      "frame": 588,
+      "image": "raw/1_000588.jpg",
+      "image_sha256": "1265f3d99e6f81ec3aeda48435d9828fe552567db7aba2c2feea40bb9a1d8ed0",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          631,
+          361,
+          655,
+          391
+        ],
+        [
+          681,
+          331,
+          706,
+          363
+        ]
+      ],
+      "products": [
+        [
+          642,
+          317,
+          686,
+          374
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Single held packet and two visible hands.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "1",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/1_1_crop.mp4",
+      "source_sha256": "2f36b0c9e8dbad8abe634f85d39b6dd4e0009c95c0457571a76e9af723bb726d",
+      "frame": 1176,
+      "image": "raw/1_001176.jpg",
+      "image_sha256": "0a7610deb786745e626527736f00db2579b4c6c26db2bdb85fdc37dce8cb2337",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          628,
+          353,
+          650,
+          377
+        ]
+      ],
+      "products": [
+        [
+          615,
+          311,
+          667,
+          366
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Orange packet held in one hand; other distal hand fully behind shelf lip, do not box forearm.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "1",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/1_1_crop.mp4",
+      "source_sha256": "2f36b0c9e8dbad8abe634f85d39b6dd4e0009c95c0457571a76e9af723bb726d",
+      "frame": 1764,
+      "image": "raw/1_001764.jpg",
+      "image_sha256": "2e1e19b72ce40d5581a3b3e8d20f68fac2e6cc6434f8edfd70027f21a069347a",
+      "width": 920,
+      "height": 680,
+      "hands": [],
+      "products": [],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Only shoe fragment at bottom; no visible hands or handled products.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "1",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/1_1_crop.mp4",
+      "source_sha256": "2f36b0c9e8dbad8abe634f85d39b6dd4e0009c95c0457571a76e9af723bb726d",
+      "frame": 2351,
+      "image": "raw/1_002351.jpg",
+      "image_sha256": "0d78a907e4a1c8dadea85fa8fcffb2cd148769487ab1116386c49f4c719db2ac",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          351,
+          330,
+          376,
+          359
+        ]
+      ],
+      "products": [],
+      "hand_complete": false,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Reaching hand/product interface hidden under shelf; other small hand surface uncertain.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "1",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/1_1_crop.mp4",
+      "source_sha256": "2f36b0c9e8dbad8abe634f85d39b6dd4e0009c95c0457571a76e9af723bb726d",
+      "frame": 2939,
+      "image": "raw/1_002939.jpg",
+      "image_sha256": "713baed986dcc912ccc40c3927c8135897805434299635208ad0316a6fecb7e8",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          419,
+          312,
+          439,
+          333
+        ],
+        [
+          470,
+          346,
+          495,
+          372
+        ]
+      ],
+      "products": [],
+      "hand_complete": true,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Two visible hand extents; shelf-side product state unknown.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "1",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/1_1_crop.mp4",
+      "source_sha256": "2f36b0c9e8dbad8abe634f85d39b6dd4e0009c95c0457571a76e9af723bb726d",
+      "frame": 3527,
+      "image": "raw/1_003527.jpg",
+      "image_sha256": "590ce55eb54592657c6cfaf57047d1383504ac239f454b6bc8950f3721ccd6ea",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          576,
+          451,
+          598,
+          478
+        ],
+        [
+          672,
+          442,
+          696,
+          469
+        ]
+      ],
+      "products": [],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Two empty hands away from shelf.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "5",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/5_1_crop.mp4",
+      "source_sha256": "52f0fbed01c610e32628eca3c1e79c7e836864ad98328ca597426e6a52595849",
+      "frame": 100,
+      "image": "raw/5_000100.jpg",
+      "image_sha256": "cf8fc17aa20cdfda8ab42b32f558f7e7c68a08a6f2b7b9f64ce676321b2459c3",
+      "width": 920,
+      "height": 680,
+      "hands": [],
+      "products": [],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Empty aisle or shoes only; no visible hand or handled product.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "5",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/5_1_crop.mp4",
+      "source_sha256": "52f0fbed01c610e32628eca3c1e79c7e836864ad98328ca597426e6a52595849",
+      "frame": 558,
+      "image": "raw/5_000558.jpg",
+      "image_sha256": "b64a3735dacce4a6428e36fa99991476cd0d160f4bf71c91c7cedd78ee84f330",
+      "width": 920,
+      "height": 680,
+      "hands": [],
+      "products": [],
+      "hand_complete": false,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Hands overlap at torso; cannot reliably separate hand/product instances.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "5",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/5_1_crop.mp4",
+      "source_sha256": "52f0fbed01c610e32628eca3c1e79c7e836864ad98328ca597426e6a52595849",
+      "frame": 1116,
+      "image": "raw/5_001116.jpg",
+      "image_sha256": "bfc50b67957c02d30933c4051f3a63ae228499dbbc233d81f49bea30105b7703",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          503,
+          301,
+          531,
+          330
+        ],
+        [
+          447,
+          389,
+          470,
+          413
+        ]
+      ],
+      "products": [
+        [
+          492,
+          246,
+          536,
+          321
+        ],
+        [
+          446,
+          373,
+          475,
+          402
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Large raised bag and small purple packet held by separate hands.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "5",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/5_1_crop.mp4",
+      "source_sha256": "52f0fbed01c610e32628eca3c1e79c7e836864ad98328ca597426e6a52595849",
+      "frame": 1674,
+      "image": "raw/5_001674.jpg",
+      "image_sha256": "1283eca9e5ce8dece9bd4d5a97912bbbcf980c9896456530914195a26ccd6f0b",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          518,
+          482,
+          540,
+          508
+        ],
+        [
+          548,
+          475,
+          569,
+          503
+        ]
+      ],
+      "products": [
+        [
+          526,
+          451,
+          559,
+          497
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Held packet away from shelf, two visible hands.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "5",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/5_1_crop.mp4",
+      "source_sha256": "52f0fbed01c610e32628eca3c1e79c7e836864ad98328ca597426e6a52595849",
+      "frame": 2233,
+      "image": "raw/5_002233.jpg",
+      "image_sha256": "f6e57b223bc2d38340a8d6af14517401d54a6fad16ffc5f3cdc2311659087880",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          405,
+          422,
+          428,
+          447
+        ]
+      ],
+      "products": [],
+      "hand_complete": false,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Red item behind head and other hand not safely bounded.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "5",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/5_1_crop.mp4",
+      "source_sha256": "52f0fbed01c610e32628eca3c1e79c7e836864ad98328ca597426e6a52595849",
+      "frame": 2791,
+      "image": "raw/5_002791.jpg",
+      "image_sha256": "12943ab3b4fdff049ae87b3d03c2a0fb12425bf144313f82ad57cbfa18703c0f",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          466,
+          363,
+          489,
+          389
+        ],
+        [
+          484,
+          384,
+          505,
+          412
+        ]
+      ],
+      "products": [
+        [
+          473,
+          355,
+          504,
+          400
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Red/green overlapping wrapper surfaces: instance count uncertain, exclude product supervision.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "5",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/5_1_crop.mp4",
+      "source_sha256": "52f0fbed01c610e32628eca3c1e79c7e836864ad98328ca597426e6a52595849",
+      "frame": 3349,
+      "image": "raw/5_003349.jpg",
+      "image_sha256": "6c3c1e9d64aaac99b8b4a4756315136173a75bf36fb3cf46f37a148bd941a775",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          617,
+          355,
+          640,
+          389
+        ],
+        [
+          880,
+          222,
+          920,
+          264
+        ]
+      ],
+      "products": [
+        [
+          619,
+          332,
+          651,
+          382
+        ]
+      ],
+      "hand_complete": false,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Raised hand/item clipped at right edge, incomplete scene labels.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "8",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/8_1_crop.mp4",
+      "source_sha256": "2e3abebc8dfaa601aa68319bfe02c50a567fe3b67d2c24b6209d0b28bca15a97",
+      "frame": 100,
+      "image": "raw/8_000100.jpg",
+      "image_sha256": "403a06dfbf0d578ae4b43c9f59948bca52c682ca6b0955c393af49c30c02596c",
+      "width": 920,
+      "height": 680,
+      "hands": [],
+      "products": [],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Empty aisle or shoes only; no visible hand or handled product.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "8",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/8_1_crop.mp4",
+      "source_sha256": "2e3abebc8dfaa601aa68319bfe02c50a567fe3b67d2c24b6209d0b28bca15a97",
+      "frame": 545,
+      "image": "raw/8_000545.jpg",
+      "image_sha256": "4b0d5c9f01eca08a98c23f660357ff575953d836bc863ec51a0e9c38c301fa67",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          532,
+          340,
+          549,
+          375
+        ],
+        [
+          569,
+          345,
+          589,
+          378
+        ]
+      ],
+      "products": [
+        [
+          549,
+          326,
+          574,
+          359
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Small narrow red packet, hands on both sides.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "8",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/8_1_crop.mp4",
+      "source_sha256": "2e3abebc8dfaa601aa68319bfe02c50a567fe3b67d2c24b6209d0b28bca15a97",
+      "frame": 1090,
+      "image": "raw/8_001090.jpg",
+      "image_sha256": "c24856e05da5bcb031f1deef41c2b8ac0d58f6faa7d3254d4089bf1bcc4434bd",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          332,
+          348,
+          356,
+          378
+        ]
+      ],
+      "products": [
+        [
+          331,
+          325,
+          368,
+          364
+        ]
+      ],
+      "hand_complete": false,
+      "product_complete": true,
+      "joint_complete": false,
+      "note": "Held small packet clear; reaching hand under lip not sufficiently bounded.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "8",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/8_1_crop.mp4",
+      "source_sha256": "2e3abebc8dfaa601aa68319bfe02c50a567fe3b67d2c24b6209d0b28bca15a97",
+      "frame": 1634,
+      "image": "raw/8_001634.jpg",
+      "image_sha256": "9d599556cbe4bb7d7e8697ac86980d39c32009e8d643dc916ecadd966ae73e8a",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          644,
+          367,
+          666,
+          395
+        ],
+        [
+          741,
+          301,
+          774,
+          348
+        ]
+      ],
+      "products": [
+        [
+          643,
+          344,
+          681,
+          385
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Small retained packet and raised empty hand with motion blur; visible extents.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "8",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/8_1_crop.mp4",
+      "source_sha256": "2e3abebc8dfaa601aa68319bfe02c50a567fe3b67d2c24b6209d0b28bca15a97",
+      "frame": 2179,
+      "image": "raw/8_002179.jpg",
+      "image_sha256": "fbb822555b2ee05c7376de0e99ae537d4c31d914335e1dfc6365719a16b0a59a",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          459,
+          324,
+          482,
+          350
+        ],
+        [
+          500,
+          313,
+          520,
+          342
+        ]
+      ],
+      "products": [
+        [
+          468,
+          320,
+          495,
+          354
+        ],
+        [
+          485,
+          293,
+          515,
+          319
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Two separate small handled packets, one at each hand.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "8",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/8_1_crop.mp4",
+      "source_sha256": "2e3abebc8dfaa601aa68319bfe02c50a567fe3b67d2c24b6209d0b28bca15a97",
+      "frame": 2724,
+      "image": "raw/8_002724.jpg",
+      "image_sha256": "2af45e2934f3c5bc9fce65f03e82bd8ddba3cbf3046c05ada051fe24c512f8d8",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          600,
+          354,
+          624,
+          390
+        ],
+        [
+          669,
+          333,
+          697,
+          368
+        ]
+      ],
+      "products": [
+        [
+          555,
+          380,
+          650,
+          452
+        ],
+        [
+          613,
+          338,
+          650,
+          391
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Two retained packages at one hand; other hand empty and raised.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "8",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/8_1_crop.mp4",
+      "source_sha256": "2e3abebc8dfaa601aa68319bfe02c50a567fe3b67d2c24b6209d0b28bca15a97",
+      "frame": 3269,
+      "image": "raw/8_003269.jpg",
+      "image_sha256": "f9cdf810c56faacecff2d445051a24912309a32b8a515a12bd39c3f31afc1eec",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          487,
+          350,
+          513,
+          388
+        ]
+      ],
+      "products": [
+        [
+          381,
+          374,
+          478,
+          450
+        ],
+        [
+          451,
+          321,
+          496,
+          392
+        ]
+      ],
+      "hand_complete": false,
+      "product_complete": true,
+      "joint_complete": false,
+      "note": "Two packages visible; supporting hand partly hidden behind big bag.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "12",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/12_1_crop.mp4",
+      "source_sha256": "eae6af5490c010bfc3ff680e60aad8880974353b799f810b901cfd87ee771249",
+      "frame": 100,
+      "image": "raw/12_000100.jpg",
+      "image_sha256": "6c45bc7db917b9ecef7d002981fe6491011511d24275ba74495651aed7323744",
+      "width": 920,
+      "height": 680,
+      "hands": [],
+      "products": [],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Empty aisle or shoes only; no visible hand or handled product.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "12",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/12_1_crop.mp4",
+      "source_sha256": "eae6af5490c010bfc3ff680e60aad8880974353b799f810b901cfd87ee771249",
+      "frame": 567,
+      "image": "raw/12_000567.jpg",
+      "image_sha256": "d7bb7f593a0aa2e038ff274e014029c227029561c8b88320678666144da54f96",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          717,
+          186,
+          781,
+          254
+        ],
+        [
+          810,
+          145,
+          859,
+          223
+        ]
+      ],
+      "products": [
+        [
+          778,
+          141,
+          843,
+          222
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Isolated white bag between both hands above old aisle ROI; no shelf-contact label.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "12",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/12_1_crop.mp4",
+      "source_sha256": "eae6af5490c010bfc3ff680e60aad8880974353b799f810b901cfd87ee771249",
+      "frame": 1134,
+      "image": "raw/12_001134.jpg",
+      "image_sha256": "9fa9a03d92f65c9b7f6c602f1da00320d0b55d33043ee8f8d4cea5d24f2b54a4",
+      "width": 920,
+      "height": 680,
+      "hands": [],
+      "products": [],
+      "hand_complete": false,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Orange item/hand surfaces behind head, no confident exhaustive boxes.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "12",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/12_1_crop.mp4",
+      "source_sha256": "eae6af5490c010bfc3ff680e60aad8880974353b799f810b901cfd87ee771249",
+      "frame": 1701,
+      "image": "raw/12_001701.jpg",
+      "image_sha256": "be1f44f771ba99147d69a7e7ce26d6e314b2534fc7be6202ac9f2528b24cc212",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          342,
+          272,
+          375,
+          299
+        ]
+      ],
+      "products": [],
+      "hand_complete": false,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Reaching hand partly under lip; other hand/product behind body.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "12",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/12_1_crop.mp4",
+      "source_sha256": "eae6af5490c010bfc3ff680e60aad8880974353b799f810b901cfd87ee771249",
+      "frame": 2269,
+      "image": "raw/12_002269.jpg",
+      "image_sha256": "fd33c4902608164e9a72e54aa1c979d15918e3f6f926f13ddebaeb3c2e518204",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          315,
+          395,
+          340,
+          421
+        ],
+        [
+          335,
+          367,
+          362,
+          397
+        ]
+      ],
+      "products": [
+        [
+          310,
+          348,
+          346,
+          417
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Purple/white surfaces overlap; cannot certify one vs two items.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "12",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/12_1_crop.mp4",
+      "source_sha256": "eae6af5490c010bfc3ff680e60aad8880974353b799f810b901cfd87ee771249",
+      "frame": 2836,
+      "image": "raw/12_002836.jpg",
+      "image_sha256": "9f9741b34a621765cb089d22994180b3db37b7a63a86ffe9807451aa23c0a49a",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          577,
+          438,
+          607,
+          463
+        ],
+        [
+          640,
+          367,
+          666,
+          390
+        ]
+      ],
+      "products": [
+        [
+          577,
+          405,
+          608,
+          452
+        ],
+        [
+          627,
+          347,
+          647,
+          374
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Separate purple packet and tiny green item, both visible.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "12",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/12_1_crop.mp4",
+      "source_sha256": "eae6af5490c010bfc3ff680e60aad8880974353b799f810b901cfd87ee771249",
+      "frame": 3403,
+      "image": "raw/12_003403.jpg",
+      "image_sha256": "404583c8954fb54dd10d0dff1eae71fe8751e3f2c6cc5deec6d966083afdbc7c",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          440,
+          408,
+          467,
+          435
+        ],
+        [
+          493,
+          375,
+          522,
+          406
+        ]
+      ],
+      "products": [
+        [
+          435,
+          371,
+          468,
+          423
+        ],
+        [
+          466,
+          354,
+          506,
+          407
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Separate purple packet and larger pale package.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "16",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/16_1_crop.mp4",
+      "source_sha256": "7f7b5dd9eb77e53fdb7a67b60d77cca33bdb97775d0145b5fd65de544feb601d",
+      "frame": 100,
+      "image": "raw/16_000100.jpg",
+      "image_sha256": "57c89b441a9b7216ff8c8f323cbf3f044dae65308ed97d4084b57c8df91ef216",
+      "width": 920,
+      "height": 680,
+      "hands": [],
+      "products": [],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Only a leg/shoe at right edge; no visible hands/products.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "16",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/16_1_crop.mp4",
+      "source_sha256": "7f7b5dd9eb77e53fdb7a67b60d77cca33bdb97775d0145b5fd65de544feb601d",
+      "frame": 641,
+      "image": "raw/16_000641.jpg",
+      "image_sha256": "7514d31ee44dc1c9f9bfc176383ef30fba148882a2ddedbd743f78ed5d41ccb2",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          653,
+          394,
+          683,
+          423
+        ],
+        [
+          713,
+          381,
+          738,
+          412
+        ]
+      ],
+      "products": [
+        [
+          674,
+          366,
+          730,
+          409
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Long narrow yellow packet with both hands visible.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "16",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/16_1_crop.mp4",
+      "source_sha256": "7f7b5dd9eb77e53fdb7a67b60d77cca33bdb97775d0145b5fd65de544feb601d",
+      "frame": 1282,
+      "image": "raw/16_001282.jpg",
+      "image_sha256": "d63318e7993932807ac84627ef0f67046409013630a13f40aa7c8b24832ccf50",
+      "width": 920,
+      "height": 680,
+      "hands": [],
+      "products": [],
+      "hand_complete": false,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Shelf-side hand occluded, other hand/body overlap; no reliable product boundary.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "16",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/16_1_crop.mp4",
+      "source_sha256": "7f7b5dd9eb77e53fdb7a67b60d77cca33bdb97775d0145b5fd65de544feb601d",
+      "frame": 1924,
+      "image": "raw/16_001924.jpg",
+      "image_sha256": "50571692d43c8c719cba1b94b0a7c42a875e531ffc50d607f34e005ef90a1825",
+      "width": 920,
+      "height": 680,
+      "hands": [],
+      "products": [],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Empty aisle.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "16",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/16_1_crop.mp4",
+      "source_sha256": "7f7b5dd9eb77e53fdb7a67b60d77cca33bdb97775d0145b5fd65de544feb601d",
+      "frame": 2565,
+      "image": "raw/16_002565.jpg",
+      "image_sha256": "62bcb345f33da7e38e2a84809d7aad6b351ce76ffede0cf8dd6dce82b4f17831",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          442,
+          317,
+          465,
+          341
+        ],
+        [
+          485,
+          313,
+          507,
+          345
+        ]
+      ],
+      "products": [
+        [
+          441,
+          302,
+          471,
+          319
+        ],
+        [
+          470,
+          302,
+          501,
+          340
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Two small separate green/white packages.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "16",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/16_1_crop.mp4",
+      "source_sha256": "7f7b5dd9eb77e53fdb7a67b60d77cca33bdb97775d0145b5fd65de544feb601d",
+      "frame": 3206,
+      "image": "raw/16_003206.jpg",
+      "image_sha256": "022cfbfa214ffcf9e7810e0296dc4a7d05545b7733a908856b5e44cce520d2b1",
+      "width": 920,
+      "height": 680,
+      "hands": [],
+      "products": [],
+      "hand_complete": false,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Distal reaching hand hidden under shelf; other side behind body.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "16",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/16_1_crop.mp4",
+      "source_sha256": "7f7b5dd9eb77e53fdb7a67b60d77cca33bdb97775d0145b5fd65de544feb601d",
+      "frame": 3848,
+      "image": "raw/16_003848.jpg",
+      "image_sha256": "6302811969a697b9457b47b807bbe1684870a0b46420dbc620ef088469e7b2ed",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          591,
+          417,
+          620,
+          438
+        ],
+        [
+          614,
+          437,
+          641,
+          465
+        ]
+      ],
+      "products": [
+        [
+          614,
+          416,
+          648,
+          436
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Small yellow packet inspected near body, hands visible.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "22",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "source_sha256": "c749e360b05c29ec87965e3d586a820f485ead414ad3ecc8546d558c516d52e7",
+      "frame": 100,
+      "image": "raw/22_000100.jpg",
+      "image_sha256": "90210056546d2f5041c7e062d4732f74fb3a3b090c7075f941bb814189fe9ea5",
+      "width": 920,
+      "height": 680,
+      "hands": [],
+      "products": [],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Empty aisle or shoes only; no visible hand or handled product.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "22",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "source_sha256": "c749e360b05c29ec87965e3d586a820f485ead414ad3ecc8546d558c516d52e7",
+      "frame": 659,
+      "image": "raw/22_000659.jpg",
+      "image_sha256": "4cffad152c2832edd9e4ef8f26525b456ae1cdbecf6ded89aa1af218bf7a3b36",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          489,
+          380,
+          514,
+          413
+        ],
+        [
+          558,
+          352,
+          580,
+          384
+        ]
+      ],
+      "products": [
+        [
+          543,
+          355,
+          566,
+          383
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Small pale/red packet in right image hand; other hand empty.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "22",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "source_sha256": "c749e360b05c29ec87965e3d586a820f485ead414ad3ecc8546d558c516d52e7",
+      "frame": 1318,
+      "image": "raw/22_001318.jpg",
+      "image_sha256": "12c962524af8960da76e444020aa7a3bdb0eaaff85057842477d61329d5d91d9",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          552,
+          366,
+          581,
+          400
+        ],
+        [
+          625,
+          330,
+          649,
+          356
+        ]
+      ],
+      "products": [
+        [
+          541,
+          337,
+          580,
+          382
+        ],
+        [
+          608,
+          340,
+          635,
+          379
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Left-hand red/cream overlap may be multiple packages; retain proposals, exclude product labels.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "22",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "source_sha256": "c749e360b05c29ec87965e3d586a820f485ead414ad3ecc8546d558c516d52e7",
+      "frame": 1977,
+      "image": "raw/22_001977.jpg",
+      "image_sha256": "82052e32cfa5e1c70659e1074ff0ec5205784b9d5977d8115a8e2d9870c1a265",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          631,
+          377,
+          656,
+          410
+        ],
+        [
+          704,
+          376,
+          729,
+          408
+        ]
+      ],
+      "products": [
+        [
+          627,
+          338,
+          670,
+          396
+        ],
+        [
+          689,
+          345,
+          734,
+          382
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Two clearly separate packets: beige and red.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "22",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "source_sha256": "c749e360b05c29ec87965e3d586a820f485ead414ad3ecc8546d558c516d52e7",
+      "frame": 2636,
+      "image": "raw/22_002636.jpg",
+      "image_sha256": "1301d8a66c9a4d72ade0683bf1fafe5ee22797114f8bf1f86e6ce761d4c3087c",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          473,
+          391,
+          501,
+          421
+        ],
+        [
+          519,
+          389,
+          545,
+          420
+        ]
+      ],
+      "products": [
+        [
+          492,
+          389,
+          527,
+          407
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Tiny green/white item with empty background around hands.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "22",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "source_sha256": "c749e360b05c29ec87965e3d586a820f485ead414ad3ecc8546d558c516d52e7",
+      "frame": 3296,
+      "image": "raw/22_003296.jpg",
+      "image_sha256": "f8f60e826fbb75a9e9ac6e4eef1a41da1e5a5f88100a93efb652d8d9b05acfac",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          548,
+          360,
+          577,
+          392
+        ],
+        [
+          686,
+          241,
+          732,
+          307
+        ]
+      ],
+      "products": [
+        [
+          647,
+          164,
+          725,
+          289
+        ],
+        [
+          564,
+          361,
+          592,
+          382
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Large raised bag and small retained green/white packet.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "22",
+      "split": "train",
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "source_sha256": "c749e360b05c29ec87965e3d586a820f485ead414ad3ecc8546d558c516d52e7",
+      "frame": 3955,
+      "image": "raw/22_003955.jpg",
+      "image_sha256": "672a4bcc26e94d78654474995ad062587a0153000057577b18710aaf6d5217af",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          589,
+          436,
+          614,
+          471
+        ],
+        [
+          654,
+          408,
+          678,
+          442
+        ]
+      ],
+      "products": [
+        [
+          600,
+          390,
+          642,
+          450
+        ],
+        [
+          640,
+          405,
+          662,
+          455
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Large bag and thin dark packet held separately.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "27",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "source_sha256": "592339061ebec38625211a2326fbea3976f5e488623a55954434bd9ef55b4d46",
+      "frame": 100,
+      "image": "raw/27_000100.jpg",
+      "image_sha256": "ef7ceab5058147ccf23524c47e227fa755bebd62629b93d36cc073c9a320d475",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          881,
+          467,
+          920,
+          499
+        ]
+      ],
+      "products": [],
+      "hand_complete": false,
+      "product_complete": true,
+      "joint_complete": false,
+      "note": "One clipped hand and another skin fragment at boundary; hand count uncertain. No visible product.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "27",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "source_sha256": "592339061ebec38625211a2326fbea3976f5e488623a55954434bd9ef55b4d46",
+      "frame": 609,
+      "image": "raw/27_000609.jpg",
+      "image_sha256": "71a1d55c67d343c8ddd94efe696e727d7aa0a15582e246aaa87e8fa8b7b4a553",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          542,
+          344,
+          566,
+          368
+        ],
+        [
+          531,
+          396,
+          553,
+          422
+        ]
+      ],
+      "products": [],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Empty hands by torso, motion blur visible.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "27",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "source_sha256": "592339061ebec38625211a2326fbea3976f5e488623a55954434bd9ef55b4d46",
+      "frame": 1219,
+      "image": "raw/27_001219.jpg",
+      "image_sha256": "486fc14e30070e00acd8012fb751d7867c31e7ab25f2ebb07aac6a799fb400ce",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          448,
+          407,
+          473,
+          432
+        ],
+        [
+          525,
+          431,
+          547,
+          456
+        ]
+      ],
+      "products": [],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Empty hands by torso.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "27",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "source_sha256": "592339061ebec38625211a2326fbea3976f5e488623a55954434bd9ef55b4d46",
+      "frame": 1828,
+      "image": "raw/27_001828.jpg",
+      "image_sha256": "a84d7b6fb9f208b3f500d27630076bb56d1c50dedb585937bc6f4246a974879a",
+      "width": 920,
+      "height": 680,
+      "hands": [],
+      "products": [],
+      "hand_complete": false,
+      "product_complete": true,
+      "joint_complete": false,
+      "note": "Person partly outside lower edge; hand extent uncertain, no visible handled product.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "27",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "source_sha256": "592339061ebec38625211a2326fbea3976f5e488623a55954434bd9ef55b4d46",
+      "frame": 2437,
+      "image": "raw/27_002437.jpg",
+      "image_sha256": "a83426d66e642096129f8ea1ace7d0b421bb712802615f0fe52d91a4297ccd76",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          421,
+          331,
+          443,
+          357
+        ]
+      ],
+      "products": [
+        [
+          409,
+          318,
+          432,
+          342
+        ]
+      ],
+      "hand_complete": false,
+      "product_complete": true,
+      "joint_complete": false,
+      "note": "Small red packet visible near head; second hand hidden.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "27",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "source_sha256": "592339061ebec38625211a2326fbea3976f5e488623a55954434bd9ef55b4d46",
+      "frame": 3046,
+      "image": "raw/27_003046.jpg",
+      "image_sha256": "0d533222e12284e9b5a00366ce96896d66be83d5adcb8d3e9ff884253def3a3d",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          577,
+          362,
+          606,
+          393
+        ]
+      ],
+      "products": [
+        [
+          578,
+          306,
+          639,
+          375
+        ]
+      ],
+      "hand_complete": false,
+      "product_complete": true,
+      "joint_complete": false,
+      "note": "Large packet clear; other hand partly hidden by packet/head.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "27",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "source_sha256": "592339061ebec38625211a2326fbea3976f5e488623a55954434bd9ef55b4d46",
+      "frame": 3656,
+      "image": "raw/27_003656.jpg",
+      "image_sha256": "1ce87232d0d87eb02ac0af19ef462099875954e26f817b588d672e153fd3f4e8",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          634,
+          313,
+          652,
+          338
+        ],
+        [
+          582,
+          370,
+          606,
+          396
+        ]
+      ],
+      "products": [],
+      "hand_complete": true,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Hands visible but manipulated product under shelf lip cannot be separated.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "28",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/28_1_crop.mp4",
+      "source_sha256": "0b47611bac22b8c3feca7e349c106c1c571585471fa9a8ad5071b6450ec6c306",
+      "frame": 100,
+      "image": "raw/28_000100.jpg",
+      "image_sha256": "ec6ed86c0f736c4e367d39720e8ca0c6870eabf518c5b5d258a56c1e88291367",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          852,
+          501,
+          891,
+          527
+        ]
+      ],
+      "products": [],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "One visible empty hand at frame edge; other hand outside frame.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "28",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/28_1_crop.mp4",
+      "source_sha256": "0b47611bac22b8c3feca7e349c106c1c571585471fa9a8ad5071b6450ec6c306",
+      "frame": 604,
+      "image": "raw/28_000604.jpg",
+      "image_sha256": "a21cd7de48acb6c3838f1baa28c6c81cc7f2d5983fe2d5c4bef2a65bcde6546d",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          434,
+          505,
+          460,
+          539
+        ],
+        [
+          521,
+          512,
+          544,
+          543
+        ]
+      ],
+      "products": [],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Two empty hands, person near lower edge.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "28",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/28_1_crop.mp4",
+      "source_sha256": "0b47611bac22b8c3feca7e349c106c1c571585471fa9a8ad5071b6450ec6c306",
+      "frame": 1208,
+      "image": "raw/28_001208.jpg",
+      "image_sha256": "b49f7af7593f18c555cd7988d1d8fa360c1266d129df98197b19a9f6a270cfff",
+      "width": 920,
+      "height": 680,
+      "hands": [],
+      "products": [],
+      "hand_complete": false,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Both hand/product targets clipped outside upper-right area; uncertain visible fragments.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "28",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/28_1_crop.mp4",
+      "source_sha256": "0b47611bac22b8c3feca7e349c106c1c571585471fa9a8ad5071b6450ec6c306",
+      "frame": 1811,
+      "image": "raw/28_001811.jpg",
+      "image_sha256": "8cd032ea71ef802d931ca554d7eb05575c92a35f326c6a07e92f9fdd4558f0d6",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          397,
+          340,
+          421,
+          366
+        ]
+      ],
+      "products": [
+        [
+          344,
+          308,
+          371,
+          344
+        ],
+        [
+          367,
+          321,
+          407,
+          366
+        ]
+      ],
+      "hand_complete": false,
+      "product_complete": true,
+      "joint_complete": false,
+      "note": "Two packages visible; one hand extent uncertain near head.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "28",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/28_1_crop.mp4",
+      "source_sha256": "0b47611bac22b8c3feca7e349c106c1c571585471fa9a8ad5071b6450ec6c306",
+      "frame": 2415,
+      "image": "raw/28_002415.jpg",
+      "image_sha256": "4c9e0cee8b7e8dd53fdc8ffbf5a70b74bfbe83071725d5ac0f8f4ba81f61aa5b",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          325,
+          300,
+          354,
+          334
+        ],
+        [
+          364,
+          289,
+          393,
+          321
+        ]
+      ],
+      "products": [],
+      "hand_complete": true,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Visible hands near shelf; small silver surface overlaps stock, product boundary uncertain.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "28",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/28_1_crop.mp4",
+      "source_sha256": "0b47611bac22b8c3feca7e349c106c1c571585471fa9a8ad5071b6450ec6c306",
+      "frame": 3019,
+      "image": "raw/28_003019.jpg",
+      "image_sha256": "93c7def8f694ed8f9d046712aa175fe80428ca8db2fad2da0fc167a713a7d5da",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          411,
+          375,
+          436,
+          402
+        ],
+        [
+          440,
+          373,
+          462,
+          406
+        ]
+      ],
+      "products": [
+        [
+          420,
+          367,
+          450,
+          390
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Small crumpled pale packet between hands.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "28",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/28_1_crop.mp4",
+      "source_sha256": "0b47611bac22b8c3feca7e349c106c1c571585471fa9a8ad5071b6450ec6c306",
+      "frame": 3622,
+      "image": "raw/28_003622.jpg",
+      "image_sha256": "ec5caefd8a23e6dd9afa72ced4af78f28fcce0b70aec86f12b28ce67339ad331",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          536,
+          375,
+          556,
+          408
+        ],
+        [
+          674,
+          250,
+          713,
+          300
+        ]
+      ],
+      "products": [
+        [
+          539,
+          356,
+          565,
+          388
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Retained small packet visible, but shelf-side manipulation may include another item.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "29",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/29_1_crop.mp4",
+      "source_sha256": "cb896ac82080097cc7c7c94262fb54234862c5792f2a951f1f4576717d028280",
+      "frame": 100,
+      "image": "raw/29_000100.jpg",
+      "image_sha256": "af1240875a38965aa57262f3300f9aea005a7a8b6b661a18e9a15bfed3f824b4",
+      "width": 920,
+      "height": 680,
+      "hands": [],
+      "products": [],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Empty aisle.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "29",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/29_1_crop.mp4",
+      "source_sha256": "cb896ac82080097cc7c7c94262fb54234862c5792f2a951f1f4576717d028280",
+      "frame": 671,
+      "image": "raw/29_000671.jpg",
+      "image_sha256": "578641dae78da5233176f0b8ef361161769d913a939a0fe8e87ed436a1c08421",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          550,
+          431,
+          575,
+          465
+        ],
+        [
+          635,
+          430,
+          658,
+          454
+        ]
+      ],
+      "products": [],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Empty hands near torso.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "29",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/29_1_crop.mp4",
+      "source_sha256": "cb896ac82080097cc7c7c94262fb54234862c5792f2a951f1f4576717d028280",
+      "frame": 1342,
+      "image": "raw/29_001342.jpg",
+      "image_sha256": "9801cf58178864c18617c21d56fd28b9ccc10cc740086bc96cb25db4f2ac6b67",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          529,
+          371,
+          552,
+          400
+        ]
+      ],
+      "products": [],
+      "hand_complete": false,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Second hand behind head and tiny surfaces unclear.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "29",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/29_1_crop.mp4",
+      "source_sha256": "cb896ac82080097cc7c7c94262fb54234862c5792f2a951f1f4576717d028280",
+      "frame": 2012,
+      "image": "raw/29_002012.jpg",
+      "image_sha256": "50c94bb6c759b1d11e12fb3cb03ead92bb60cbcb34ab42b3f263c404dcf03af3",
+      "width": 920,
+      "height": 680,
+      "hands": [],
+      "products": [],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Only shoes/forearm fragments below bottom edge; no visible hand or product.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "29",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/29_1_crop.mp4",
+      "source_sha256": "cb896ac82080097cc7c7c94262fb54234862c5792f2a951f1f4576717d028280",
+      "frame": 2683,
+      "image": "raw/29_002683.jpg",
+      "image_sha256": "700b04f03adad0480b6ca3041d9a37420d5a9bde4a1c7f7013e87f0c4f18b7cb",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          491,
+          325,
+          518,
+          352
+        ],
+        [
+          522,
+          307,
+          544,
+          342
+        ]
+      ],
+      "products": [
+        [
+          510,
+          295,
+          539,
+          334
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Small pale packet between hands near shelf.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "29",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/29_1_crop.mp4",
+      "source_sha256": "cb896ac82080097cc7c7c94262fb54234862c5792f2a951f1f4576717d028280",
+      "frame": 3354,
+      "image": "raw/29_003354.jpg",
+      "image_sha256": "ab8d17b38c161edae925c77204804553574b6aefbf416ade89fd386e25a1f8ac",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          486,
+          412,
+          510,
+          442
+        ]
+      ],
+      "products": [],
+      "hand_complete": false,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Second hand and possible tiny item overlap torso.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "29",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/29_1_crop.mp4",
+      "source_sha256": "cb896ac82080097cc7c7c94262fb54234862c5792f2a951f1f4576717d028280",
+      "frame": 4025,
+      "image": "raw/29_004025.jpg",
+      "image_sha256": "4aa8077a2849f88565bfb2fb94a9d6273b4c334ccb504edd20afc2423b1f8073",
+      "width": 920,
+      "height": 680,
+      "hands": [
+        [
+          574,
+          435,
+          600,
+          463
+        ],
+        [
+          564,
+          451,
+          587,
+          480
+        ]
+      ],
+      "products": [],
+      "hand_complete": true,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Two hands clasped; possible tiny retained object not separable.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "27",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "source_sha256": "592339061ebec38625211a2326fbea3976f5e488623a55954434bd9ef55b4d46",
+      "frame": 2287,
+      "image": "raw/27_002287.jpg",
+      "image_sha256": "b7e38197b0d5463d08814123e95f0d835bb648965f7463b79829a2826debc002",
+      "width": 920,
+      "height": 680,
+      "selection": "prediction_free_interaction_enrichment",
+      "hands": [
+        [
+          399,
+          279,
+          423,
+          304
+        ],
+        [
+          400,
+          336,
+          422,
+          362
+        ]
+      ],
+      "products": [],
+      "hand_complete": false,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Reaching hand/product under shelf lip; uncertain distal boundary.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "27",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "source_sha256": "592339061ebec38625211a2326fbea3976f5e488623a55954434bd9ef55b4d46",
+      "frame": 2362,
+      "image": "raw/27_002362.jpg",
+      "image_sha256": "724c123e106850acb52bbe301ceb6512da09c10cc1539ac2f4d0ded0e01e1413",
+      "width": 920,
+      "height": 680,
+      "selection": "prediction_free_interaction_enrichment",
+      "hands": [
+        [
+          425,
+          344,
+          448,
+          368
+        ]
+      ],
+      "products": [],
+      "hand_complete": false,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Other hand and possible product hidden by head.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "27",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "source_sha256": "592339061ebec38625211a2326fbea3976f5e488623a55954434bd9ef55b4d46",
+      "frame": 2512,
+      "image": "raw/27_002512.jpg",
+      "image_sha256": "a850b20a29a0e2d3240d93d14a8f836d08e3e2e5d217a31ab315d3100a1270ed",
+      "width": 920,
+      "height": 680,
+      "selection": "prediction_free_interaction_enrichment",
+      "hands": [
+        [
+          421,
+          323,
+          442,
+          351
+        ]
+      ],
+      "products": [
+        [
+          410,
+          316,
+          430,
+          336
+        ]
+      ],
+      "hand_complete": false,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Packet and second hand partially behind head; boundaries uncertain.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "27",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "source_sha256": "592339061ebec38625211a2326fbea3976f5e488623a55954434bd9ef55b4d46",
+      "frame": 2587,
+      "image": "raw/27_002587.jpg",
+      "image_sha256": "3d39a5e53cc1ccdc829a573f1778772e0ff90d767013c9577b8747acd22073cf",
+      "width": 920,
+      "height": 680,
+      "selection": "prediction_free_interaction_enrichment",
+      "hands": [
+        [
+          397,
+          329,
+          418,
+          351
+        ],
+        [
+          424,
+          334,
+          444,
+          357
+        ]
+      ],
+      "products": [
+        [
+          409,
+          318,
+          434,
+          347
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Small red packet between two visible hand extents.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "28",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/28_1_crop.mp4",
+      "source_sha256": "0b47611bac22b8c3feca7e349c106c1c571585471fa9a8ad5071b6450ec6c306",
+      "frame": 1661,
+      "image": "raw/28_001661.jpg",
+      "image_sha256": "09c833b24db85c07f5b9c6549859cebcf3b04c4e7d556404b65b7b65a54b8fd3",
+      "width": 920,
+      "height": 680,
+      "selection": "prediction_free_interaction_enrichment",
+      "hands": [],
+      "products": [],
+      "hand_complete": false,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Reaching hand/product hidden under lip, other hand/body overlap.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "28",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/28_1_crop.mp4",
+      "source_sha256": "0b47611bac22b8c3feca7e349c106c1c571585471fa9a8ad5071b6450ec6c306",
+      "frame": 1736,
+      "image": "raw/28_001736.jpg",
+      "image_sha256": "0282fa38c16d4e3e0c63ecc4200f31742cf9d98ee688843c01c3d3805fe63333",
+      "width": 920,
+      "height": 680,
+      "selection": "prediction_free_interaction_enrichment",
+      "hands": [
+        [
+          398,
+          337,
+          421,
+          365
+        ]
+      ],
+      "products": [
+        [
+          351,
+          306,
+          378,
+          340
+        ],
+        [
+          364,
+          320,
+          408,
+          366
+        ]
+      ],
+      "hand_complete": false,
+      "product_complete": true,
+      "joint_complete": false,
+      "note": "Two packages visible; supporting hand partly behind head.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "28",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/28_1_crop.mp4",
+      "source_sha256": "0b47611bac22b8c3feca7e349c106c1c571585471fa9a8ad5071b6450ec6c306",
+      "frame": 1886,
+      "image": "raw/28_001886.jpg",
+      "image_sha256": "e453f9e105d014a3046064c823d75212d72c1c3fa71bbd07a31851a4dfaa8706",
+      "width": 920,
+      "height": 680,
+      "selection": "prediction_free_interaction_enrichment",
+      "hands": [],
+      "products": [],
+      "hand_complete": false,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Reaching hand/product under lip; body hides other hand.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "28",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/28_1_crop.mp4",
+      "source_sha256": "0b47611bac22b8c3feca7e349c106c1c571585471fa9a8ad5071b6450ec6c306",
+      "frame": 1961,
+      "image": "raw/28_001961.jpg",
+      "image_sha256": "fbe3cc33426d838c57e404c21b075ffa8f0c6e614171092e5e1742fc12f27622",
+      "width": 920,
+      "height": 680,
+      "selection": "prediction_free_interaction_enrichment",
+      "hands": [
+        [
+          350,
+          337,
+          380,
+          368
+        ],
+        [
+          381,
+          355,
+          402,
+          388
+        ]
+      ],
+      "products": [
+        [
+          377,
+          322,
+          404,
+          367
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Single small packet retained and inspected away from shelf.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "29",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/29_1_crop.mp4",
+      "source_sha256": "cb896ac82080097cc7c7c94262fb54234862c5792f2a951f1f4576717d028280",
+      "frame": 2533,
+      "image": "raw/29_002533.jpg",
+      "image_sha256": "89c112f140f4ba5c6b1ff5334642b2e8b2ac86467e0251786328ca5d0799741d",
+      "width": 920,
+      "height": 680,
+      "selection": "prediction_free_interaction_enrichment",
+      "hands": [
+        [
+          535,
+          207,
+          578,
+          250
+        ]
+      ],
+      "products": [],
+      "hand_complete": false,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Hand reaches among stock; manipulated product boundary and other hand uncertain.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "29",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/29_1_crop.mp4",
+      "source_sha256": "cb896ac82080097cc7c7c94262fb54234862c5792f2a951f1f4576717d028280",
+      "frame": 2608,
+      "image": "raw/29_002608.jpg",
+      "image_sha256": "69863a4987817a3702a08aef89c2e9dd5833051fdeed7b3bd5bf1ab717258b82",
+      "width": 920,
+      "height": 680,
+      "selection": "prediction_free_interaction_enrichment",
+      "hands": [
+        [
+          575,
+          242,
+          604,
+          273
+        ],
+        [
+          473,
+          330,
+          495,
+          351
+        ]
+      ],
+      "products": [],
+      "hand_complete": true,
+      "product_complete": false,
+      "joint_complete": false,
+      "note": "Two hands visible, raised package overlaps stock; no exhaustive product label.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "29",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/29_1_crop.mp4",
+      "source_sha256": "cb896ac82080097cc7c7c94262fb54234862c5792f2a951f1f4576717d028280",
+      "frame": 2758,
+      "image": "raw/29_002758.jpg",
+      "image_sha256": "ec4129a3f280fa25b450fc00262ffca4182dd09841e50f7f489ba43dddafde01",
+      "width": 920,
+      "height": 680,
+      "selection": "prediction_free_interaction_enrichment",
+      "hands": [
+        [
+          486,
+          315,
+          509,
+          344
+        ],
+        [
+          522,
+          312,
+          547,
+          342
+        ]
+      ],
+      "products": [
+        [
+          504,
+          294,
+          534,
+          318
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Small crumpled pale packet inspected between hands.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    },
+    {
+      "subject": "29",
+      "split": "check",
+      "source": "data/MERL_Shopping_Dataset/videos/29_1_crop.mp4",
+      "source_sha256": "cb896ac82080097cc7c7c94262fb54234862c5792f2a951f1f4576717d028280",
+      "frame": 2833,
+      "image": "raw/29_002833.jpg",
+      "image_sha256": "139ca1ca08d3ef01897a2cb2a34e2d1718440f0965e4577540abbdb887de7fd3",
+      "width": 920,
+      "height": 680,
+      "selection": "prediction_free_interaction_enrichment",
+      "hands": [
+        [
+          483,
+          324,
+          507,
+          351
+        ],
+        [
+          523,
+          317,
+          545,
+          345
+        ]
+      ],
+      "products": [
+        [
+          503,
+          307,
+          535,
+          335
+        ]
+      ],
+      "hand_complete": true,
+      "product_complete": true,
+      "joint_complete": true,
+      "note": "Same local item later in inspection; no independent-instance count claim.",
+      "ai_reviewed": true,
+      "human_verified": false,
+      "contact_state": "unknown_not_supervised"
+    }
+  ]
+}

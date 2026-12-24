@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "title": "Product to personal bag \u2014 development demo",
+  "video": "bag-placement-review.mp4",
+  "video_sha256": "c39ac54eb47d901d896aeaadbab9f806bc5a706c3f58c0e40ada3f46925fb6b0",
+  "duration_seconds": 10,
+  "fps": 24,
+  "frames": 240,
+  "width": 1280,
+  "height": 720,
+  "review_cue_seconds": 8.875,
+  "source_sha256": "c429f3b4a7b4e79ebce5a103b918f7277de28d80b560ddcf6f6c932e15cc4842",
+  "training_clip_consumed": true,
+  "human_verified": false,
+  "independent_accuracy": false,
+  "operational_alerts_validated": false,
+  "saved_annotated_video": true,
+  "website_upload_model_changed": false,
+  "note": "Experimental recorded staff-review cue; not a verified insertion or theft verdict. The clip contributed model-training crops."
+}

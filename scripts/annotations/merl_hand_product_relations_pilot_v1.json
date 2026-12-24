@@ -1,0 +1,304 @@
+{
+  "annotation_sha256": "af8804816d9fefe5a5e2a49f833383169f15a859df41ee8b84e9939cfcae9d34",
+  "scope": "Supplemental AI review of visible holding/handling only. Hand and product IDs are image-local; no physical contact sensor, cross-frame identity or ownership truth. Unlisted pairs are unknown, never negatives. These five clear handling examples all belong to the check partition, so no supervised hand-product relation model is trained.",
+  "rows": [
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "frame": 2440,
+      "split": "train_pilot",
+      "visible_handling": [],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "frame": 2460,
+      "split": "train_pilot",
+      "visible_handling": [],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "frame": 2475,
+      "split": "train_pilot",
+      "visible_handling": [],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "frame": 2490,
+      "split": "train_pilot",
+      "visible_handling": [],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "frame": 2535,
+      "split": "train_pilot",
+      "visible_handling": [],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "frame": 2570,
+      "split": "train_pilot",
+      "visible_handling": [],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "frame": 2605,
+      "split": "train_pilot",
+      "visible_handling": [],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "no_contact_visible",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "frame": 2635,
+      "split": "train_pilot",
+      "visible_handling": [],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "no_contact_visible",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "frame": 380,
+      "split": "check_pilot",
+      "visible_handling": [
+        {
+          "hand_id": "h1",
+          "product_id": "p1",
+          "state": "visible_handling"
+        }
+      ],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "frame": 395,
+      "split": "check_pilot",
+      "visible_handling": [],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "frame": 410,
+      "split": "check_pilot",
+      "visible_handling": [],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "not_applicable",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "frame": 450,
+      "split": "check_pilot",
+      "visible_handling": [],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "frame": 465,
+      "split": "check_pilot",
+      "visible_handling": [],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "frame": 480,
+      "split": "check_pilot",
+      "visible_handling": [],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "no_contact_visible",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "frame": 570,
+      "split": "check_pilot",
+      "visible_handling": [
+        {
+          "hand_id": "h1",
+          "product_id": "p1",
+          "state": "visible_handling"
+        },
+        {
+          "hand_id": "h2",
+          "product_id": "p1",
+          "state": "visible_handling"
+        }
+      ],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "frame": 590,
+      "split": "check_pilot",
+      "visible_handling": [],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "frame": 650,
+      "split": "check_pilot",
+      "visible_handling": [],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "frame": 675,
+      "split": "check_pilot",
+      "visible_handling": [
+        {
+          "hand_id": "h1",
+          "product_id": "p1",
+          "state": "visible_handling"
+        },
+        {
+          "hand_id": "h2",
+          "product_id": "p1",
+          "state": "visible_handling"
+        }
+      ],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "frame": 690,
+      "split": "check_pilot",
+      "visible_handling": [],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "frame": 710,
+      "split": "check_pilot",
+      "visible_handling": [],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "frame": 2330,
+      "split": "check_pilot",
+      "visible_handling": [],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "frame": 2345,
+      "split": "check_pilot",
+      "visible_handling": [],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "frame": 2360,
+      "split": "check_pilot",
+      "visible_handling": [],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "frame": 2375,
+      "split": "check_pilot",
+      "visible_handling": [
+        {
+          "hand_id": "h1",
+          "product_id": "p1",
+          "state": "visible_handling"
+        }
+      ],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "no_contact_visible",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "frame": 2545,
+      "split": "check_pilot",
+      "visible_handling": [
+        {
+          "hand_id": "h1",
+          "product_id": "p1",
+          "state": "visible_handling"
+        },
+        {
+          "hand_id": "h2",
+          "product_id": "p1",
+          "state": "visible_handling"
+        }
+      ],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "frame": 2560,
+      "split": "check_pilot",
+      "visible_handling": [],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "frame": 2580,
+      "split": "check_pilot",
+      "visible_handling": [],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed"
+    },
+    {
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "frame": 2600,
+      "split": "check_pilot",
+      "visible_handling": [],
+      "other_pairs": "unknown_not_negative",
+      "product_shelf_contact": "not_applicable",
+      "visible_release": "not_observed"
+    }
+  ],
+  "human_verified": false
+}

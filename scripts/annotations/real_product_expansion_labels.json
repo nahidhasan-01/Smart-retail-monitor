@@ -1,0 +1,463 @@
+{
+  "class_name": "held_product",
+  "coordinate_system": "480x480 reviewed crop xyxy",
+  "reviewer_kind": "ai",
+  "human_verified": false,
+  "rows": [
+    {
+      "index": 0,
+      "boxes": [
+        [
+          214,
+          223,
+          282,
+          258
+        ]
+      ],
+      "excluded": false,
+      "note": "One visible red packet in hands."
+    },
+    {
+      "index": 1,
+      "boxes": [],
+      "excluded": true,
+      "note": "Hands at shelf; grasped/stocked status unclear."
+    },
+    {
+      "index": 2,
+      "boxes": [
+        [
+          183,
+          135,
+          266,
+          192
+        ]
+      ],
+      "excluded": true,
+      "note": "Red packet visible; other hand grips shelf rice bag with unresolved held status."
+    },
+    {
+      "index": 3,
+      "boxes": [],
+      "excluded": true,
+      "note": "One product fragment near chest and shelf reach; complete held count unclear."
+    },
+    {
+      "index": 4,
+      "boxes": [
+        [
+          212,
+          215,
+          292,
+          273
+        ]
+      ],
+      "excluded": false,
+      "note": "One orange box, partly covered by fingers."
+    },
+    {
+      "index": 5,
+      "boxes": [
+        [
+          201,
+          213,
+          242,
+          258
+        ],
+        [
+          241,
+          221,
+          281,
+          252
+        ]
+      ],
+      "excluded": false,
+      "note": "Orange box and separate red/silver packet."
+    },
+    {
+      "index": 6,
+      "boxes": [
+        [
+          221,
+          173,
+          265,
+          216
+        ]
+      ],
+      "excluded": false,
+      "note": "One red packet in lowered hand. Pink box remains on shelf."
+    },
+    {
+      "index": 7,
+      "boxes": [],
+      "excluded": true,
+      "note": "Shelf product is largely hidden by hand; carried extent unresolved."
+    },
+    {
+      "index": 8,
+      "boxes": [],
+      "excluded": true,
+      "note": "Walking with one hand obscured; not a confirmed empty-hand example."
+    },
+    {
+      "index": 9,
+      "boxes": [],
+      "excluded": true,
+      "note": "Orange box visible but reaching hand contacts shelf jar. Held count uncertain."
+    },
+    {
+      "index": 10,
+      "boxes": [],
+      "excluded": true,
+      "note": "Returning/touching shelf jar with orange box partly hidden; full instance count unresolved."
+    },
+    {
+      "index": 11,
+      "boxes": [
+        [
+          188,
+          128,
+          239,
+          160
+        ],
+        [
+          207,
+          128,
+          278,
+          177
+        ]
+      ],
+      "excluded": false,
+      "note": "Orange box viewed edge-on and yellow packet, separate items."
+    },
+    {
+      "index": 12,
+      "boxes": [
+        [
+          216,
+          219,
+          289,
+          266
+        ]
+      ],
+      "excluded": false,
+      "note": "One orange box held in front of body."
+    },
+    {
+      "index": 13,
+      "boxes": [],
+      "excluded": true,
+      "note": "Jar and possible orange packet overlap near face; visible extents and count uncertain."
+    },
+    {
+      "index": 14,
+      "boxes": [
+        [
+          180,
+          150,
+          252,
+          202
+        ],
+        [
+          245,
+          233,
+          289,
+          275
+        ]
+      ],
+      "excluded": false,
+      "note": "Orange box and red-lid jar are visibly grasped."
+    },
+    {
+      "index": 15,
+      "boxes": [],
+      "excluded": true,
+      "note": "Body/backpack hides hands while walking. No negative inferred."
+    },
+    {
+      "index": 16,
+      "boxes": [],
+      "excluded": true,
+      "note": "Shelf contact with large packet; grasped status unresolved."
+    },
+    {
+      "index": 17,
+      "boxes": [
+        [
+          183,
+          259,
+          274,
+          283
+        ]
+      ],
+      "excluded": false,
+      "note": "Thin orange packet visible between hands at low shelf."
+    },
+    {
+      "index": 18,
+      "boxes": [
+        [
+          224,
+          196,
+          265,
+          230
+        ]
+      ],
+      "excluded": false,
+      "note": "One small green packet between hands."
+    },
+    {
+      "index": 19,
+      "boxes": [
+        [
+          233,
+          211,
+          282,
+          253
+        ]
+      ],
+      "excluded": false,
+      "note": "One small green packet held while crouching."
+    },
+    {
+      "index": 20,
+      "boxes": [
+        [
+          173,
+          187,
+          276,
+          241
+        ],
+        [
+          207,
+          230,
+          257,
+          251
+        ]
+      ],
+      "excluded": false,
+      "note": "Gold/red rice packet and separately visible green packet beneath it."
+    },
+    {
+      "index": 21,
+      "boxes": [],
+      "excluded": true,
+      "note": "Green object near hand, with other hand at shelf; complete held count unresolved."
+    },
+    {
+      "index": 22,
+      "boxes": [],
+      "excluded": true,
+      "note": "Shelf jar contact; no clear carried extent, not a reliable negative."
+    },
+    {
+      "index": 23,
+      "boxes": [],
+      "excluded": true,
+      "note": "Crouched hands overlap stocked rice packet; indistinguishable fragments."
+    },
+    {
+      "index": 24,
+      "boxes": [
+        [
+          197,
+          216,
+          271,
+          260
+        ]
+      ],
+      "excluded": false,
+      "note": "One blue/white rice packet held upright."
+    },
+    {
+      "index": 25,
+      "boxes": [
+        [
+          183,
+          228,
+          254,
+          264
+        ]
+      ],
+      "excluded": false,
+      "note": "One blue/white rice packet held horizontally."
+    },
+    {
+      "index": 26,
+      "boxes": [
+        [
+          217,
+          232,
+          276,
+          279
+        ]
+      ],
+      "excluded": false,
+      "note": "Blue/white rice packet in hand; other hand reaches shelf."
+    },
+    {
+      "index": 27,
+      "boxes": [],
+      "excluded": true,
+      "note": "Gold packet overlaps possible blue/white held packet. Count needs clearer view."
+    },
+    {
+      "index": 28,
+      "boxes": [],
+      "excluded": true,
+      "note": "One lowered packet visible, but upper hand grasps/touches a stocked packet ambiguously."
+    },
+    {
+      "index": 29,
+      "boxes": [
+        [
+          175,
+          210,
+          247,
+          243
+        ],
+        [
+          179,
+          245,
+          252,
+          273
+        ]
+      ],
+      "excluded": false,
+      "note": "Dark clear packet and gold/red packet in separate hands."
+    },
+    {
+      "index": 30,
+      "boxes": [],
+      "excluded": true,
+      "note": "Lowered gold packet visible, upper hand touching shelf packet. Held count unresolved."
+    },
+    {
+      "index": 31,
+      "boxes": [
+        [
+          157,
+          275,
+          232,
+          310
+        ]
+      ],
+      "excluded": false,
+      "note": "One gold/red packet held while reaching down."
+    },
+    {
+      "index": 32,
+      "boxes": [],
+      "excluded": false,
+      "note": "Shelf-only crop with no person or held product. Stocked products are outside held_product scope."
+    },
+    {
+      "index": 33,
+      "boxes": [
+        [
+          202,
+          214,
+          255,
+          246
+        ]
+      ],
+      "excluded": false,
+      "note": "One red packet held in front of shopper."
+    },
+    {
+      "index": 34,
+      "boxes": [
+        [
+          200,
+          204,
+          253,
+          260
+        ],
+        [
+          190,
+          233,
+          242,
+          270
+        ]
+      ],
+      "excluded": false,
+      "note": "Green packet overlaps a separate red packet; visible extents only."
+    },
+    {
+      "index": 35,
+      "boxes": [
+        [
+          181,
+          235,
+          240,
+          258
+        ],
+        [
+          195,
+          187,
+          266,
+          235
+        ]
+      ],
+      "excluded": false,
+      "note": "Gold packet and separate red packet held together."
+    },
+    {
+      "index": 36,
+      "boxes": [],
+      "excluded": true,
+      "note": "Lowered red packet visible, upper hand at stocked red packets; grasped instance count uncertain."
+    },
+    {
+      "index": 37,
+      "boxes": [
+        [
+          171,
+          162,
+          236,
+          193
+        ],
+        [
+          275,
+          296,
+          346,
+          349
+        ]
+      ],
+      "excluded": false,
+      "note": "White packet in raised hand and gold/red packet in lowered hand."
+    },
+    {
+      "index": 38,
+      "boxes": [
+        [
+          193,
+          205,
+          278,
+          290
+        ]
+      ],
+      "excluded": false,
+      "note": "One gold/red packet held upright."
+    },
+    {
+      "index": 39,
+      "boxes": [
+        [
+          166,
+          25,
+          241,
+          120
+        ],
+        [
+          192,
+          256,
+          294,
+          337
+        ]
+      ],
+      "excluded": false,
+      "note": "Gold/red packet clearly grasped at shelf and separate lowered gold/red packet. No event direction inferred."
+    }
+  ]
+}

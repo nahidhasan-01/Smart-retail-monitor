@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { spawn } from 'node:child_process';
+const root=process.cwd(),folder=path.join(root,'.sites-runtime/analysis-preview');fs.mkdirSync(folder,{recursive:true});
+const config=JSON.parse(fs.readFileSync('dist/server/wrangler.json','utf8'));
+config.main=path.resolve('dist/server',config.main);config.assets.directory=path.resolve('dist/server',config.assets.directory);delete config.build;
+fs.writeFileSync(path.join(folder,'wrangler.json'),JSON.stringify(config));
+fs.copyFileSync('.dev.vars',path.join(folder,'.dev.vars'));fs.chmodSync(path.join(folder,'.dev.vars'),0o600);
+const child=spawn(process.execPath,['--import',path.join(root,'scripts/sites-env.mjs'),path.join(root,'node_modules/wrangler/bin/wrangler.js'),'dev','--config',path.join(folder,'wrangler.json'),'--local','--persist-to',path.join(root,'.wrangler/state'),'--ip','127.0.0.1','--port',process.argv[2]||'8790','--inspector-port','0'],{stdio:'inherit',env:{...process.env,CHOKIDAR_USEPOLLING:'1'}});
+for(const sig of ['SIGTERM','SIGINT'])process.on(sig,()=>child.kill(sig));child.on('exit',code=>process.exit(code||0));

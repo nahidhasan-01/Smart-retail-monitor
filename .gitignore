@@ -1,0 +1,75 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Credentials and machine-local configuration
+.secrets/
+.env
+.env.*
+!.env.example
+.dev.vars*
+*.pem
+*.key
+.aws/
+.agents/
+.codex/
+**/.openai/*
+!**/.openai/hosting.example.json
+
+# JavaScript dependencies, builds and local state
+node_modules/
+dist/
+.next/
+.vinext/
+.wrangler/
+.sites-runtime/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+*.log
+.DS_Store
+
+# Datasets and generated experiments stay local
+/outputs/
+/deliverables/
+/figure/
+/data/*
+!/data/README.md
+!/data/raw/
+/data/raw/*
+!/data/raw/.gitkeep
+!/data/test/
+/data/test/*
+!/data/test/.gitkeep
+
+# Model binaries, recordings and archives
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.avi
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Saved website demo media is restored locally
+/sites/sigmoix-retail-demo/public/assets/*
+!/sites/sigmoix-retail-demo/public/assets/README.md
+!/sites/sigmoix-retail-demo/public/assets/bag-placement-demo.json

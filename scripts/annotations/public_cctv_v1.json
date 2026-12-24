@@ -1,0 +1,37 @@
+{
+  "reviewer": "Codex",
+  "annotation_origin": "ai_visual_review",
+  "human_verified": false,
+  "definition": "Selected visible bag bodies, excluding remote straps. Native 320x240 coordinates. Non-exhaustive provisional suggestions; no precision/recall or insertion truth.",
+  "minimum_body_extent_pixels": 8,
+  "boxes": {
+    "Normal_Videos_312_x264_f000450": [{"class": "bag_candidate", "xyxy": [122,161,163,192], "type": "shoulder_bag", "note": "Visible body at shopper's hip; dark boundaries are approximate."}],
+    "Normal_Videos_312_x264_f000600": [{"class": "bag_candidate", "xyxy": [125,163,166,192], "type": "shoulder_bag", "note": "Visible shoulder-bag body; does not establish ownership or an insertion."}],
+    "Shoplifting047_x264_f000750": [{"class": "bag_candidate", "xyxy": [116,139,149,187], "type": "patterned_backpack", "note": "Patterned backpack body behind shopper; selected object only."}],
+    "Shoplifting028_x264_f000600": [{"class": "bag_candidate", "xyxy": [127,112,146,136], "type": "handbag_candidate", "note": "Small hanging bag body near bent shopper; item path not established."}],
+    "Normal_Videos_686_x264_f000150": [{"class": "bag_candidate", "xyxy": [82,143,96,157], "type": "handbag_candidate", "note": "Small brown carried bag, exterior auxiliary scene only."}]
+  },
+  "overlay_review_corrections": {"Shoplifting047_x264_f000300": "Removed proposed box after overlay review: it covered the shirt/arm region rather than an unambiguous bag body. Keep uncertain, without a target."},
+  "excluded_title_cards": ["Shoplifting028_x264_f000060", "Shoplifting028_x264_f001200"],
+  "context_only_videos": ["Shoplifting018_x264", "Normal_Videos_063_x264"],
+  "scene_groups": {
+    "Shoplifting010_x264": "dark_snack_drink_store_unconfirmed",
+    "Shoplifting018_x264": "2013_grocery_aisles_possible_shared_store",
+    "Shoplifting028_x264": "2013_grocery_aisles_possible_shared_store",
+    "Shoplifting047_x264": "corner_checkout_store_unconfirmed",
+    "Normal_Videos_312_x264": "bright_grocery_aisle_unconfirmed",
+    "Normal_Videos_063_x264": "multiple_checkout_store_unconfirmed",
+    "Normal_Videos_686_x264": "store_exterior_auxiliary_unconfirmed"
+  },
+  "scene_group_note": "Visual grouping is provisional; store/session relationships are not authenticated. All records stay intake-only without train/test allocation.",
+  "windows": [
+    {"id": "c01", "video_id": "Shoplifting010_x264", "start_seconds": 20, "end_seconds": 35, "label": "Bag-region handling candidate", "truth": "unresolved; low light and small objects"},
+    {"id": "c02", "video_id": "Shoplifting010_x264", "start_seconds": 50, "end_seconds": 72, "label": "Shelf and bag-region movement", "truth": "unresolved; no verified insertion reference"},
+    {"id": "c03", "video_id": "Shoplifting018_x264", "start_seconds": 12, "end_seconds": 30, "label": "Clothing-region movement candidate", "truth": "unresolved; occlusion and small objects"},
+    {"id": "c04", "video_id": "Shoplifting028_x264", "start_seconds": 12, "end_seconds": 34, "label": "Shelf and handbag-region candidate", "truth": "unresolved; small objects, embedded source graphics"},
+    {"id": "c05", "video_id": "Shoplifting047_x264", "start_seconds": 65, "end_seconds": 79, "label": "Crowded bag-region review", "truth": "unresolved; overlapping people and hands"},
+    {"id": "c06", "video_id": "Normal_Videos_312_x264", "start_seconds": 12, "end_seconds": 35, "label": "Ordinary bag-carrying context", "truth": "source-labelled normal context, no complete event reference"},
+    {"id": "c07", "video_id": "Normal_Videos_063_x264", "start_seconds": 0, "end_seconds": 13, "label": "Grocery checkout context", "truth": "source-labelled normal context; checkout carriers are not personal-bag insertion truth"},
+    {"id": "c08", "video_id": "Normal_Videos_686_x264", "start_seconds": 0, "end_seconds": 22, "label": "Exterior carried-bag auxiliary", "truth": "outside-store context only"}
+  ]
+}

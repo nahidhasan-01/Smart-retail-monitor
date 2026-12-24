@@ -1,0 +1,21 @@
+[Unit]
+Description=Sigmoix private video inference worker
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/abbas/Sigmoix AI Project
+ExecStart="/home/abbas/Sigmoix AI Project/.venv/bin/python" "/home/abbas/Sigmoix AI Project/scripts/run_upload_inference_worker.py" --config "/home/abbas/Sigmoix AI Project/.secrets/analysis-worker.json"
+Environment=PYTHONUNBUFFERED=1
+Environment=OMP_NUM_THREADS=4
+Environment=MKL_NUM_THREADS=4
+Environment=OPENBLAS_NUM_THREADS=4
+UMask=0077
+NoNewPrivileges=true
+MemoryMax=6G
+Restart=always
+RestartSec=10
+TimeoutStopSec=30
+
+[Install]
+WantedBy=default.target

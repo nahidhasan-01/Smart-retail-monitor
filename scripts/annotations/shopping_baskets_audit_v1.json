@@ -1,0 +1,2659 @@
+{
+  "source_manifest_sha256": "274bf8591d058fafd1050bfd7d1129bdf956b98da8d06dec814f33e80f1fa5de",
+  "source_archive_sha256": "8e2ed3d0609dc6598f6a04026d95f9c661b62e383cd2296384a6368793f46503",
+  "definition": "Rigid handheld shopping carry basket: visible body plus carry handles, including carried/resting baskets. Exclude fixed cart compartments/child seats, handbags, flexible insulated bags, display crates. Ambiguous rolling containers and nested stacks excluded as whole images.",
+  "rows": [
+    {
+      "index": 0,
+      "source_image": "images/test/000000.jpg",
+      "source_label": "labels/test/000000.txt",
+      "source_image_sha256": "227edba430c88fb8f9b9ebb41b9716a576f4c68577a2ed2188af47ec1b3d2135",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "test",
+      "split": "test",
+      "group": "image_000",
+      "width": 600,
+      "height": 900,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 1,
+      "source_image": "images/test/000001.jpg",
+      "source_label": "labels/test/000001.txt",
+      "source_image_sha256": "eb09719f9cfdd683967b721ef674b8e2c79fec6d42769f19e2114ec2656f6bd0",
+      "source_label_sha256": "86bced59117aab8d57f00051782e74820fef6f58fff42b5c41c88ea9883fa74f",
+      "original_split": "test",
+      "split": "test",
+      "group": "duplicate_wire_basket_001_046",
+      "width": 981,
+      "height": 672,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.041697247706422025,
+          0.0256994047619048,
+          0.9822986748216106,
+          0.9834970238095238
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.11,
+          0.0175,
+          0.98,
+          0.985
+        ]
+      ],
+      "decision": "correct_boxes",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Tightened reference to visible basket body and carry handles; protruding groceries/background excluded from extent."
+    },
+    {
+      "index": 2,
+      "source_image": "images/test/000002.jpg",
+      "source_label": "labels/test/000002.txt",
+      "source_image_sha256": "0f86b240049972a5b3b56e471e7bb2ea2b67500a7bfe45c69ae89d1316d83bcf",
+      "source_label_sha256": "1e14fadc87bbbf4dfb549f4c357a7049e9451bc4d705f162546a02453aa5f8f4",
+      "original_split": "test",
+      "split": "test",
+      "group": "image_002",
+      "width": 1024,
+      "height": 683,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.1923828125,
+          0.48901903367496335,
+          0.4853515625,
+          0.8433382137628112
+        ],
+        [
+          0.0,
+          0.30746705710102495,
+          0.166015625,
+          0.6046852122986823
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.1923828125,
+          0.48901903367496335,
+          0.4853515625,
+          0.8433382137628112
+        ],
+        [
+          0.0,
+          0.30746705710102495,
+          0.166015625,
+          0.6046852122986823
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 3,
+      "source_image": "images/test/000003.jpg",
+      "source_label": "labels/test/000003.txt",
+      "source_image_sha256": "ce6028dd954057c0d0c52366d5b932af79a7bee2e6b5119564b1bb91027bff9d",
+      "source_label_sha256": "9b87da20a95205c271be5933af93b364ff444c896d594437ca3f6149c687dc94",
+      "original_split": "test",
+      "split": "test",
+      "group": "image_003",
+      "width": 1500,
+      "height": 1001,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.5647599999999999,
+          0.597967032967033,
+          0.9066666666666667,
+          0.901953046953047
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.5647599999999999,
+          0.597967032967033,
+          0.9066666666666667,
+          0.901953046953047
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 4,
+      "source_image": "images/test/000004.jpg",
+      "source_label": "labels/test/000004.txt",
+      "source_image_sha256": "14cd986b35ec0fc41f9fe650216db72b7f63e26c98fbb075dff9a714c8242396",
+      "source_label_sha256": "5f0452f91cfe8c326c2641de2e8601091d07d9a5216419ca8093f3432430d508",
+      "original_split": "test",
+      "split": "test",
+      "group": "image_004",
+      "width": 800,
+      "height": 534,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.62884375,
+          0.49409176029962554,
+          0.98173125,
+          0.9853089887640449
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.62884375,
+          0.49409176029962554,
+          0.98173125,
+          0.9853089887640449
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 5,
+      "source_image": "images/test/000005.jpg",
+      "source_label": "labels/test/000005.txt",
+      "source_image_sha256": "089df77b001a015d6c8aa01f1479950ed04cdcd611136651558cb7ce72ab01ca",
+      "source_label_sha256": "a12e76251cdf4943f73edde211151a7597048a317a92843ca0b3b8bafceb2541",
+      "original_split": "test",
+      "split": "test",
+      "group": "image_005",
+      "width": 600,
+      "height": 900,
+      "original_boxes_xyxy_normalized": [
+        [
+          8.333333333332416e-06,
+          0.5152833333333333,
+          0.422925,
+          0.9416722222222222
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          8.333333333332416e-06,
+          0.5152833333333333,
+          0.422925,
+          0.9416722222222222
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 6,
+      "source_image": "images/test/000006.jpg",
+      "source_label": "labels/test/000006.txt",
+      "source_image_sha256": "33ba0eab593cc91cae061a845826d1d60b7f64d23e6bf28a39d53747a1a00728",
+      "source_label_sha256": "a27fb17f97b8467336e1519ec5e85d4efbcbc65bf08d0e4cff2942f3d5df44d6",
+      "original_split": "test",
+      "split": "test",
+      "group": "image_006",
+      "width": 1000,
+      "height": 662,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.25454,
+          0.09475830815709974,
+          0.60818,
+          0.6564199395770391
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.25454,
+          0.09475830815709974,
+          0.60818,
+          0.6564199395770391
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 7,
+      "source_image": "images/test/000007.jpg",
+      "source_label": "labels/test/000007.txt",
+      "source_image_sha256": "f3479b7b95c694a066afce4953cd614ef9708ed28040c4fdc8919dce3b3c8ec9",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "test",
+      "split": "test",
+      "group": "image_007",
+      "width": 800,
+      "height": 533,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 8,
+      "source_image": "images/test/000008.jpg",
+      "source_label": "labels/test/000008.txt",
+      "source_image_sha256": "6ed66245ffc2599bb50c23a2078d55185d2a81c9e6a78041dba367f05f66dca4",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "test",
+      "split": "test",
+      "group": "image_008",
+      "width": 626,
+      "height": 417,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 9,
+      "source_image": "images/test/000009.jpg",
+      "source_label": "labels/test/000009.txt",
+      "source_image_sha256": "4d39444b19b8ff507de929a3aacc9a4c2ca56bab43bb68d28fa332f1ed61c82b",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "test",
+      "split": "test",
+      "group": "image_009",
+      "width": 750,
+      "height": 609,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Red flexible insulated shopping bag inside cart is outside rigid handheld-basket scope; no basket label added."
+    },
+    {
+      "index": 10,
+      "source_image": "images/train/000010.jpg",
+      "source_label": "labels/train/000010.txt",
+      "source_image_sha256": "85fa765a66c3749ad33224173ca0be13d608419dfdda05b39e9c1f07ef1a2c57",
+      "source_label_sha256": "c35b6d0f782c8c322d55ecedbaf1c435f906819c2e5f46a4ab000c024ec616fd",
+      "original_split": "train",
+      "split": "val",
+      "group": "conservative_red_basket_aisle_photo_group_010_068",
+      "width": 800,
+      "height": 534,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.27019375,
+          0.5747659176029963,
+          0.48173124999999994,
+          0.985308988764045
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.27019375,
+          0.5747659176029963,
+          0.48173124999999994,
+          0.985308988764045
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained. Conservatively grouped with validation image68 because of related stock-photo composition/background; not a claim of person identity or exact duplication."
+    },
+    {
+      "index": 11,
+      "source_image": "images/train/000011.jpg",
+      "source_label": "labels/train/000011.txt",
+      "source_image_sha256": "c53b3da244aac7ee2390795c7b7d8f446f14256145e5b733ab35838128e7f492",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_011",
+      "width": 1500,
+      "height": 1500,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 12,
+      "source_image": "images/train/000012.jpg",
+      "source_label": "labels/train/000012.txt",
+      "source_image_sha256": "9bc6645099d28a1cb874317efaa1b1e9a9f5f15ff534a29b13f8229b29255296",
+      "source_label_sha256": "c20e8a473205e8387567d2c52dfb727a859a7224ee127aaadd600a1c5c46da47",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_012",
+      "width": 800,
+      "height": 533,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.8307687500000001,
+          0.48058161350844275,
+          0.92980625,
+          0.5801688555347092
+        ]
+      ],
+      "boxes_xyxy_normalized": [],
+      "decision": "remove_wrong_class",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Removed source basket label from fixed red cart/child-seat compartment. Image reviewed as basket-negative; no standalone handheld basket distinguishable."
+    },
+    {
+      "index": 13,
+      "source_image": "images/train/000013.jpg",
+      "source_label": "labels/train/000013.txt",
+      "source_image_sha256": "578835e27cd169d8997e17e895dc27a9f25c1637a4f1caadd33a746136e0d259",
+      "source_label_sha256": "ae160411e43d3be2ce0e452cd23fac83d4cd4e97fa51d973c298871c26f23aa7",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_013",
+      "width": 1200,
+      "height": 750,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.43476249999999994,
+          0.8021066666666666,
+          0.5367541666666666,
+          0.9486933333333333
+        ],
+        [
+          0.5566333333333333,
+          0.9238066666666667,
+          0.6811,
+          1.0
+        ],
+        [
+          0.30338333333333334,
+          0.5905199999999999,
+          0.3345,
+          0.6278533333333334
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.43476249999999994,
+          0.8021066666666666,
+          0.5367541666666666,
+          0.9486933333333333
+        ],
+        [
+          0.5566333333333333,
+          0.9238066666666667,
+          0.6811,
+          1.0
+        ],
+        [
+          0.30338333333333334,
+          0.5905199999999999,
+          0.3345,
+          0.6278533333333334
+        ]
+      ],
+      "decision": "exclude",
+      "product_class_complete": false,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Dense queue with small and clipped wire containers; complete instance count and visible extents uncertain."
+    },
+    {
+      "index": 14,
+      "source_image": "images/train/000014.jpg",
+      "source_label": "labels/train/000014.txt",
+      "source_image_sha256": "538d4605d04aa724bda9ec5076d373083c9093ba6dca32ee69adb5ab2f883259",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "train",
+      "split": "train",
+      "group": "conservative_checkout_produce_photo_group_014_056",
+      "width": 800,
+      "height": 500,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 15,
+      "source_image": "images/train/000015.jpg",
+      "source_label": "labels/train/000015.txt",
+      "source_image_sha256": "87e2bcde4802512a9ad5f9fcae42591c801b32b96c1e516bb35c3925198bcc5e",
+      "source_label_sha256": "dd300e8164a07bda9e5a6b64c86d886163ab0d96ebcdc7c02d73396a01b654ef",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_015",
+      "width": 800,
+      "height": 533,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.29135,
+          0.6624390243902439,
+          0.6452,
+          0.9943714821763602
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.29135,
+          0.6624390243902439,
+          0.6452,
+          0.9943714821763602
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 16,
+      "source_image": "images/train/000016.jpg",
+      "source_label": "labels/train/000016.txt",
+      "source_image_sha256": "6da00e9afee2e3bee95d76093c64ec8eb92d1bdcc292c807fc956715c88d686d",
+      "source_label_sha256": "fafca9ca286ce194e02c4207ba765b856a56ab5f675140aca487128d6b6b9587",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_016",
+      "width": 1280,
+      "height": 853,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.71094140625,
+          0.6887456037514654,
+          0.86230859375,
+          0.8792497069167644
+        ],
+        [
+          0.67578515625,
+          0.5788452520515825,
+          0.78223046875,
+          0.7356447831184056
+        ],
+        [
+          0.5263671875,
+          0.5275498241500586,
+          0.6396484375,
+          0.6740914419695193
+        ],
+        [
+          0.5576171875,
+          0.3824736225087925,
+          0.5986328125,
+          0.46160609613130127
+        ],
+        [
+          0.31641015625,
+          0.36196365767878075,
+          0.40723046875,
+          0.4484232121922626
+        ],
+        [
+          0.2041015625,
+          0.30773739742086753,
+          0.2568359375,
+          0.369284876905041
+        ],
+        [
+          0.2568359375,
+          0.3062719812426729,
+          0.3212890625,
+          0.37661195779601403
+        ],
+        [
+          0.12891015625,
+          0.1392145369284877,
+          0.16699609375,
+          0.2007620164126612
+        ],
+        [
+          0.1142578125,
+          0.2242145369284877,
+          0.1494140625,
+          0.2813657678780773
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.71094140625,
+          0.6887456037514654,
+          0.86230859375,
+          0.8792497069167644
+        ],
+        [
+          0.67578515625,
+          0.5788452520515825,
+          0.78223046875,
+          0.7356447831184056
+        ],
+        [
+          0.5263671875,
+          0.5275498241500586,
+          0.6396484375,
+          0.6740914419695193
+        ],
+        [
+          0.5576171875,
+          0.3824736225087925,
+          0.5986328125,
+          0.46160609613130127
+        ],
+        [
+          0.31641015625,
+          0.36196365767878075,
+          0.40723046875,
+          0.4484232121922626
+        ],
+        [
+          0.2041015625,
+          0.30773739742086753,
+          0.2568359375,
+          0.369284876905041
+        ],
+        [
+          0.2568359375,
+          0.3062719812426729,
+          0.3212890625,
+          0.37661195779601403
+        ],
+        [
+          0.12891015625,
+          0.1392145369284877,
+          0.16699609375,
+          0.2007620164126612
+        ],
+        [
+          0.1142578125,
+          0.2242145369284877,
+          0.1494140625,
+          0.2813657678780773
+        ]
+      ],
+      "decision": "exclude",
+      "product_class_complete": false,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Crowd image mixes fixed cart compartments and multiple partially hidden floor baskets. Complete basket count uncertain."
+    },
+    {
+      "index": 17,
+      "source_image": "images/train/000017.jpg",
+      "source_label": "labels/train/000017.txt",
+      "source_image_sha256": "00260758c6b73781a4b93fe4c3aee1ad73ed9c2bdbe162ba0a2d97538b312052",
+      "source_label_sha256": "1e7f2f29848aec7fe07bc3d29ec266c2cd27635381bf70128005aa22069ebc89",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_017",
+      "width": 1200,
+      "height": 630,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.3893958333333334,
+          0.3102460317460317,
+          0.48863750000000006,
+          0.5440079365079364
+        ],
+        [
+          0.66515,
+          0.5988492063492064,
+          0.7848499999999999,
+          0.8066428571428572
+        ],
+        [
+          0.8500000000000001,
+          0.2510873015873016,
+          0.8886333333333334,
+          0.3347857142857143
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.3893958333333334,
+          0.3102460317460317,
+          0.48863750000000006,
+          0.5440079365079364
+        ],
+        [
+          0.66515,
+          0.5988492063492064,
+          0.7848499999999999,
+          0.8066428571428572
+        ],
+        [
+          0.8500000000000001,
+          0.2510873015873016,
+          0.8886333333333334,
+          0.3347857142857143
+        ]
+      ],
+      "decision": "exclude",
+      "product_class_complete": false,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Handheld basket plus ambiguous rolling/stacked basket hardware; no partial-class background export."
+    },
+    {
+      "index": 18,
+      "source_image": "images/train/000018.jpg",
+      "source_label": "labels/train/000018.txt",
+      "source_image_sha256": "7acdd976df28bd898419d58da2c2144cee2c2458e62a689af595fe38fb824e76",
+      "source_label_sha256": "a03fd93d7345a685ec44377fa43ea447620ec3e6432e0030a58dfe27591114c8",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_018",
+      "width": 2500,
+      "height": 1681,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.03299999999999992,
+          0.10707911957168359,
+          0.962,
+          0.9176085663295657
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.0375,
+          0.1,
+          0.97,
+          0.95
+        ]
+      ],
+      "decision": "correct_boxes",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Tightened reference to visible basket body and carry handles; protruding groceries/background excluded from extent."
+    },
+    {
+      "index": 19,
+      "source_image": "images/train/000019.jpg",
+      "source_label": "labels/train/000019.txt",
+      "source_image_sha256": "891365570940fb3540fbfd1402872e1d744a4c672b54aab78c6e1fe6d1a1769b",
+      "source_label_sha256": "fa402742e82746b9ba8e48e172a63021f320836eaeedba3ddbb92e966c203a82",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_019",
+      "width": 700,
+      "height": 700,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.1071428571428572,
+          0.17142857142857149,
+          0.7742857142857142,
+          0.7714285714285714
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.1071428571428572,
+          0.17142857142857149,
+          0.7742857142857142,
+          0.7714285714285714
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 20,
+      "source_image": "images/train/000020.jpg",
+      "source_label": "labels/train/000020.txt",
+      "source_image_sha256": "f61317a4516d54e0e3af27c2af0f6763405a4e6846f6dbefce9d9daf59b93d4d",
+      "source_label_sha256": "4779aa8897238f870c8ad5baf21d5e6860449d249bc8eca7eef1c7c2bfd0a26a",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_020",
+      "width": 1200,
+      "height": 900,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.03750000000000009,
+          0.6680611111111112,
+          0.54375,
+          1.0
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.03750000000000009,
+          0.6680611111111112,
+          0.54375,
+          1.0
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 21,
+      "source_image": "images/train/000021.jpg",
+      "source_label": "labels/train/000021.txt",
+      "source_image_sha256": "ec6fba5234c5e5a1e5c280bfbea4dc3912d0939dff01be27d6194abd89a6a4bb",
+      "source_label_sha256": "d7dc159a3c869c3a8d42a8d4bbd615cdbe6f26c91d865e1c0a1c70731060003a",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_021",
+      "width": 1500,
+      "height": 1000,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.039046666666666674,
+          0.27713999999999994,
+          0.35714,
+          0.63428
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.039046666666666674,
+          0.27713999999999994,
+          0.35714,
+          0.63428
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 22,
+      "source_image": "images/train/000022.jpg",
+      "source_label": "labels/train/000022.txt",
+      "source_image_sha256": "00a46e4e6cf16b6721a940cb3ce1194d084378c5539e63627f58b66906a298bd",
+      "source_label_sha256": "808ee1a6d7061b039be924a4e5c406422c95d97a18d8c2efb48c4ebc2d6338a6",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_022",
+      "width": 1170,
+      "height": 774,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.1367521367521367,
+          0.5268410852713179,
+          0.40550427350427354,
+          0.9259237726098191
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.1367521367521367,
+          0.5268410852713179,
+          0.40550427350427354,
+          0.9259237726098191
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 23,
+      "source_image": "images/train/000023.jpg",
+      "source_label": "labels/train/000023.txt",
+      "source_image_sha256": "bcb83d3488a8dbd425e0dc70f6b26643cf50d8c96557d391b4d8f317768c61df",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_023",
+      "width": 1050,
+      "height": 550,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 24,
+      "source_image": "images/train/000024.jpg",
+      "source_label": "labels/train/000024.txt",
+      "source_image_sha256": "141338731668a0bb1e74ab49f2bd8a5c5fc21f0fe8af3eab9df526279ccc3be0",
+      "source_label_sha256": "d1ecf681458adfa46f3f3d24fc5a34f3a7a25c46ef70366149418d2bf202c1e2",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_024",
+      "width": 850,
+      "height": 515,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.21596470588235295,
+          0.49375728155339793,
+          0.5016823529411765,
+          0.9999902912621359
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.21596470588235295,
+          0.49375728155339793,
+          0.5016823529411765,
+          0.9999902912621359
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 25,
+      "source_image": "images/train/000025.jpg",
+      "source_label": "labels/train/000025.txt",
+      "source_image_sha256": "9cfe4ce34aa6afe07e325d1619dc8db2300b64a880d1df71ffe143178ada1ecc",
+      "source_label_sha256": "3ac46bb591fab0b60f5a343acbac61efacfe8e40b5f9594e639c591c0afdc6d2",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_025",
+      "width": 900,
+      "height": 600,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.5981444444444445,
+          0.58195,
+          0.8009222222222222,
+          0.8111166666666667
+        ],
+        [
+          0.3712944444444444,
+          0.5624916666666666,
+          0.48055,
+          0.7611083333333333
+        ],
+        [
+          0.5601833333333334,
+          0.45972499999999994,
+          0.6592611111111112,
+          0.6375083333333333
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.5981444444444445,
+          0.58195,
+          0.8009222222222222,
+          0.8111166666666667
+        ],
+        [
+          0.3712944444444444,
+          0.5624916666666666,
+          0.48055,
+          0.7611083333333333
+        ],
+        [
+          0.5601833333333334,
+          0.45972499999999994,
+          0.6592611111111112,
+          0.6375083333333333
+        ]
+      ],
+      "decision": "exclude",
+      "product_class_complete": false,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Source labels include a handbag; several green baskets overlap behind shoppers. Exclude until instance boundaries can be independently verified."
+    },
+    {
+      "index": 26,
+      "source_image": "images/train/000026.jpg",
+      "source_label": "labels/train/000026.txt",
+      "source_image_sha256": "d055cc3c73660aa6eaf78308867fb8a85ce4b5b201aa26635217d97f788bb879",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_026",
+      "width": 1600,
+      "height": 1157,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 27,
+      "source_image": "images/train/000027.jpg",
+      "source_label": "labels/train/000027.txt",
+      "source_image_sha256": "4724063f7fa1c510b89a72180b66b53012322f2cff12503047107703965d831d",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_027",
+      "width": 3000,
+      "height": 2008,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 28,
+      "source_image": "images/train/000028.jpg",
+      "source_label": "labels/train/000028.txt",
+      "source_image_sha256": "3078c3f54f208f0979d0a30e7894d751917fe0cc7a304d318a89f49170ac83fa",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_028",
+      "width": 1000,
+      "height": 796,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 29,
+      "source_image": "images/train/000029.jpg",
+      "source_label": "labels/train/000029.txt",
+      "source_image_sha256": "64c6bc5064f09f713091076fb7ed04e70e17ff154b11abf3dcb0dcef4b474149",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_029",
+      "width": 1920,
+      "height": 1080,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 30,
+      "source_image": "images/train/000030.jpg",
+      "source_label": "labels/train/000030.txt",
+      "source_image_sha256": "44d867f8943cb9fc77a6e88064c66d8948ac5a7556fe7205c459037c4740fae3",
+      "source_label_sha256": "8f8a47e48878da3ecb269b2aa675f09a60cbaf046559af47228bcef947b10ad7",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_030",
+      "width": 735,
+      "height": 532,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.1423333333333333,
+          0.5407800751879699,
+          0.2679251700680272,
+          0.7027161654135339
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.1423333333333333,
+          0.5407800751879699,
+          0.2679251700680272,
+          0.7027161654135339
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 31,
+      "source_image": "images/train/000031.jpg",
+      "source_label": "labels/train/000031.txt",
+      "source_image_sha256": "89e8660e46aa088e08cb7133d42ea62eab4095e6daa05a4aa9e87fc191949b6f",
+      "source_label_sha256": "b156d4933f471259b026e7e59a64afd16b320bff1b29f20fc2c389baab4d4dc4",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_031",
+      "width": 1180,
+      "height": 730,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.3491525423728814,
+          0.5506849315068493,
+          0.5779661016949152,
+          0.8808219178082192
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.3491525423728814,
+          0.5506849315068493,
+          0.5779661016949152,
+          0.8808219178082192
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 32,
+      "source_image": "images/train/000032.jpg",
+      "source_label": "labels/train/000032.txt",
+      "source_image_sha256": "f0dcfd7d63d46b86c8f4790b8374bb8913dca6da588f6516a235ea76047a1ff2",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_032",
+      "width": 600,
+      "height": 402,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 33,
+      "source_image": "images/train/000033.jpg",
+      "source_label": "labels/train/000033.txt",
+      "source_image_sha256": "e3efabffe71e97d2aa618b85c73e4b75df411d712677cdf7e9f74547d9b137d7",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_033",
+      "width": 884,
+      "height": 1334,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 34,
+      "source_image": "images/train/000034.jpg",
+      "source_label": "labels/train/000034.txt",
+      "source_image_sha256": "4ce1a559750e13b9de33b60fe59fb1fd317ccccfba0bc8ac563ce475de4b71dd",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_034",
+      "width": 2000,
+      "height": 1500,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 35,
+      "source_image": "images/train/000035.jpg",
+      "source_label": "labels/train/000035.txt",
+      "source_image_sha256": "4d827b26cb1c5df2f501043ada463a5ef930c3a6468bd8c23f2fe63cf9cabba8",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_035",
+      "width": 600,
+      "height": 400,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 36,
+      "source_image": "images/train/000036.jpg",
+      "source_label": "labels/train/000036.txt",
+      "source_image_sha256": "b8c89f1f53c2c1e87d30ffe26336dc7d52569947972b885f8ede739eb390da6e",
+      "source_label_sha256": "f1bd4b8585351f24e3c9bb4d47b7ceab37499c8bdee9f609eaf69a0eb93f14c5",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_036",
+      "width": 1024,
+      "height": 683,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.1953125,
+          0.7057101024890191,
+          0.373046875,
+          0.9809663250366032
+        ],
+        [
+          0.5205078125,
+          0.5168374816983894,
+          0.5693359375,
+          0.6281112737920937
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.1953125,
+          0.7057101024890191,
+          0.373046875,
+          0.9809663250366032
+        ],
+        [
+          0.5205078125,
+          0.5168374816983894,
+          0.5693359375,
+          0.6281112737920937
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 37,
+      "source_image": "images/train/000037.jpg",
+      "source_label": "labels/train/000037.txt",
+      "source_image_sha256": "1d5930903ee8534ae58a34f4b5efb143ecd4a868cf76f15e2101a96cb85a0e41",
+      "source_label_sha256": "a1a9772a49fdfaaf982c3529aa57d29a1486e9c0490541ecd2940df37d02a77a",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_037",
+      "width": 1280,
+      "height": 853,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.4423828125,
+          0.7473681125439625,
+          0.5537109375,
+          0.9334759671746776
+        ],
+        [
+          0.8017617187500001,
+          0.5656506447831184,
+          0.9023476562500001,
+          0.6828839390386869
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.4423828125,
+          0.7473681125439625,
+          0.5537109375,
+          0.9334759671746776
+        ],
+        [
+          0.8017617187500001,
+          0.5656506447831184,
+          0.9023476562500001,
+          0.6828839390386869
+        ]
+      ],
+      "decision": "exclude",
+      "product_class_complete": false,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Low floor containers and trolley structures have ambiguous carry-basket versus rolling-container scope."
+    },
+    {
+      "index": 38,
+      "source_image": "images/train/000038.jpg",
+      "source_label": "labels/train/000038.txt",
+      "source_image_sha256": "3bbd021f300b5d92607acd9372ab0c573362391903c88cfe55539db1f75eb179",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_038",
+      "width": 856,
+      "height": 1024,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 39,
+      "source_image": "images/train/000039.jpg",
+      "source_label": "labels/train/000039.txt",
+      "source_image_sha256": "a815d98125d05f4ce2fc4b702a4cb3290dd9303419e1ae8e3db36a7692586bf4",
+      "source_label_sha256": "5765b76cdf817e698268bdfaddeec7a704f3333bcd7dd96c6a20185954ba0956",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_039",
+      "width": 3000,
+      "height": 2003,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.405,
+          0.17099350973539684,
+          0.8708333333333333,
+          0.9236145781328008
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.405,
+          0.17099350973539684,
+          0.8708333333333333,
+          0.9236145781328008
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 40,
+      "source_image": "images/train/000040.jpg",
+      "source_label": "labels/train/000040.txt",
+      "source_image_sha256": "7676027aa823c10bcba08c51ef5e45ee5ae36ad4b0aec9b3ddc32b5295456aa9",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_040",
+      "width": 1200,
+      "height": 1200,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 41,
+      "source_image": "images/train/000041.jpg",
+      "source_label": "labels/train/000041.txt",
+      "source_image_sha256": "72f5d309394b408be616c749d8cd67206030911458981404728ea5927b32ad55",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_041",
+      "width": 430,
+      "height": 584,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 42,
+      "source_image": "images/train/000042.jpg",
+      "source_label": "labels/train/000042.txt",
+      "source_image_sha256": "df7d1e1e85c99227b993927dbbb4c25aca170d6a4128a05fbf85ae24686cf5e9",
+      "source_label_sha256": "cf5fb3cf8f3aa2d1cf171ab398081e1e93563423a2ec9e5ab88a6b506e2c49a1",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_042",
+      "width": 1800,
+      "height": 1201,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.17129444444444442,
+          0.04857202331390509,
+          0.8490722222222222,
+          1.0
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.17129444444444442,
+          0.04857202331390509,
+          0.8490722222222222,
+          1.0
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 43,
+      "source_image": "images/train/000043.jpg",
+      "source_label": "labels/train/000043.txt",
+      "source_image_sha256": "9d5d530a387b322225d9aec3b6e13fe4eb50bdfa2f7ad881164418006aecdca3",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_043",
+      "width": 650,
+      "height": 605,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 44,
+      "source_image": "images/train/000044.jpg",
+      "source_label": "labels/train/000044.txt",
+      "source_image_sha256": "2df16d47a88d4ccd9c1903ab56a76966b6218e2a7f1c72c0434c8dfcbf0dc001",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_044",
+      "width": 900,
+      "height": 900,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 45,
+      "source_image": "images/train/000045.jpg",
+      "source_label": "labels/train/000045.txt",
+      "source_image_sha256": "186cbbbc307af0f96e73e45506ea2256b943163006de7070d465889263ad7286",
+      "source_label_sha256": "a1208d6397189524b5b269de0db4a8b222e89da267fc8ff639ae169c473ac8b4",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_045",
+      "width": 807,
+      "height": 538,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.21827757125154898,
+          0.16442379182156142,
+          0.6929739776951673,
+          0.9851301115241635
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.21827757125154898,
+          0.16442379182156142,
+          0.6929739776951673,
+          0.9851301115241635
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 46,
+      "source_image": "images/train/000046.jpg",
+      "source_label": "labels/train/000046.txt",
+      "source_image_sha256": "593c94adb93362bdcdbf6a234c484bff656df1f429b9f504dc42b7e987688df2",
+      "source_label_sha256": "3ffec6c066d7fa37274e65540c4b6ac85c592a020f496811505d6b0a43cc5ab1",
+      "original_split": "train",
+      "split": "train",
+      "group": "duplicate_wire_basket_001_046",
+      "width": 981,
+      "height": 672,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.05096330275229355,
+          0.013519345238095282,
+          0.9832262996941896,
+          0.9997247023809523
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.05096330275229355,
+          0.013519345238095282,
+          0.9832262996941896,
+          0.9997247023809523
+        ]
+      ],
+      "decision": "exclude",
+      "product_class_complete": false,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Near-duplicate of test image1, confirmed visually and by perceptual hash distance2. Remove training copy rather than leak the test source."
+    },
+    {
+      "index": 47,
+      "source_image": "images/train/000047.jpg",
+      "source_label": "labels/train/000047.txt",
+      "source_image_sha256": "a988ac94728d0bca031e292523e43e068e5a642d997c5264429b93efc2f7df76",
+      "source_label_sha256": "87998eae892a53e3011a1eef96d081e3968c236d2aeee0818b1e7c1404381965",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_047",
+      "width": 1200,
+      "height": 630,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.09317916666666659,
+          0.0,
+          0.8772708333333332,
+          0.9653650793650793
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.09317916666666659,
+          0.0,
+          0.8772708333333332,
+          0.9653650793650793
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 48,
+      "source_image": "images/train/000048.jpg",
+      "source_label": "labels/train/000048.txt",
+      "source_image_sha256": "fc1494b48dd4752a1a362a49c567e689249566320aaa66a065b8be8777444c30",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_048",
+      "width": 403,
+      "height": 320,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 49,
+      "source_image": "images/train/000049.jpg",
+      "source_label": "labels/train/000049.txt",
+      "source_image_sha256": "d9284a3fe9af63f950343e17aa048597862dc32d2b6bfd2d1b9ec9561ea555a2",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_049",
+      "width": 800,
+      "height": 534,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 50,
+      "source_image": "images/train/000050.jpg",
+      "source_label": "labels/train/000050.txt",
+      "source_image_sha256": "42134d5db2a3d1056e6dff42dd436f15a8b486337b20fe627cfd8d96b2e15ef5",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_050",
+      "width": 600,
+      "height": 454,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 51,
+      "source_image": "images/train/000051.jpg",
+      "source_label": "labels/train/000051.txt",
+      "source_image_sha256": "59ae463454146f64eac837c4bd3f2496bfe72770809b36a60d7e8e4fe9bcb3e3",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_051",
+      "width": 1280,
+      "height": 720,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "exclude",
+      "product_class_complete": false,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Stacked plastic crates and wicker display container; portable shopping-basket target scope uncertain."
+    },
+    {
+      "index": 52,
+      "source_image": "images/train/000052.jpg",
+      "source_label": "labels/train/000052.txt",
+      "source_image_sha256": "db4236c210a7301ed9b68283412bed281f7b1358cd44907964722ac7a9f51743",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_052",
+      "width": 574,
+      "height": 430,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 53,
+      "source_image": "images/train/000053.jpg",
+      "source_label": "labels/train/000053.txt",
+      "source_image_sha256": "775c194de4795a51248df33beb6d44661a7ab1360a71ec4b5e25e90e3ee4a935",
+      "source_label_sha256": "98bde18a30e725e446fc49901b5e53283ea5fcb57a2100edc34b1854aed7b2f5",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_053",
+      "width": 720,
+      "height": 720,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.1499999999999999,
+          0.31527777777777777,
+          0.8222222222222222,
+          0.9027777777777777
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.15,
+          0.3075,
+          0.8225,
+          0.8975
+        ]
+      ],
+      "decision": "correct_boxes",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Tightened reference to visible basket body and carry handles; protruding groceries/background excluded from extent."
+    },
+    {
+      "index": 54,
+      "source_image": "images/train/000054.jpg",
+      "source_label": "labels/train/000054.txt",
+      "source_image_sha256": "6ac224b5f05c51ecbe0feff2fc69f4c53b467df8e78a206815ef67967c8ae325",
+      "source_label_sha256": "e67e7e22bca34386beaeaade809acf6d083dfee62c5f0dc62e6c7f1b4e21f8f5",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_054",
+      "width": 1000,
+      "height": 668,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.47455,
+          0.6450823353293413,
+          0.58091,
+          0.7879715568862276
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.47455,
+          0.6450823353293413,
+          0.58091,
+          0.7879715568862276
+        ]
+      ],
+      "decision": "exclude",
+      "product_class_complete": false,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Rolling plastic container with trolley handle; excluded from this handheld-basket pilot rather than assigned a misleading negative."
+    },
+    {
+      "index": 55,
+      "source_image": "images/train/000055.jpg",
+      "source_label": "labels/train/000055.txt",
+      "source_image_sha256": "cde7e8b9155c0421d6a6d178fbda5dfcfb9e47b04be007a7cc84bd9c628d35a4",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_055",
+      "width": 720,
+      "height": 1280,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 56,
+      "source_image": "images/train/000056.jpg",
+      "source_label": "labels/train/000056.txt",
+      "source_image_sha256": "e643ae445cbd5b8cea29340e027fc75c80dc6cb615f8eedd7fd62dcf49bad617",
+      "source_label_sha256": "9e284ce3e72388e7097f974ce6b0725182ac965010aa0c323a9604d43162209b",
+      "original_split": "train",
+      "split": "train",
+      "group": "conservative_checkout_produce_photo_group_014_056",
+      "width": 1000,
+      "height": 665,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.36727,
+          0.4524962406015036,
+          0.6409099999999999,
+          0.7928872180451128
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.36727,
+          0.4524962406015036,
+          0.6409099999999999,
+          0.7928872180451128
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 57,
+      "source_image": "images/train/000057.jpg",
+      "source_label": "labels/train/000057.txt",
+      "source_image_sha256": "a6687864dcbc540a1cce8e12a811225306a6c8e49ed596c6f01b183402965cf9",
+      "source_label_sha256": "5cd61a6c03fe24ef8ce6a9f143ed22f50e257cb3257a3c2699b9139c2aa64f02",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_057",
+      "width": 1200,
+      "height": 719,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.1975,
+          0.03894297635605004,
+          0.9199999999999999,
+          1.0
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.1975,
+          0.03894297635605004,
+          0.9199999999999999,
+          1.0
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 58,
+      "source_image": "images/train/000058.jpg",
+      "source_label": "labels/train/000058.txt",
+      "source_image_sha256": "1dced40677ad054431028966daafab489d42fe78c36dc12818ed0cf299636c00",
+      "source_label_sha256": "5852b3773dee135c1349fff49ab3fd32cd0d76cbd2f413df9e6f83dc8b93b0c8",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_058",
+      "width": 1200,
+      "height": 797,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.43981250000000005,
+          0.28997490589711417,
+          0.6222208333333333,
+          0.575771643663739
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.43981250000000005,
+          0.28997490589711417,
+          0.6222208333333333,
+          0.575771643663739
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 59,
+      "source_image": "images/train/000059.jpg",
+      "source_label": "labels/train/000059.txt",
+      "source_image_sha256": "8592a1e2eb6cab4a930e3b2d421de6970d024e13c48b578f24c81fa921c2b520",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_059",
+      "width": 741,
+      "height": 552,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 60,
+      "source_image": "images/train/000060.jpg",
+      "source_label": "labels/train/000060.txt",
+      "source_image_sha256": "db0ab58f43f485d2f932156bc26032a0252e459a3a12fc55630cbb0949ba1953",
+      "source_label_sha256": "a1e38c427c0b593073a06b4432287e30b65faad1d9e041935197d49bd0622a84",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_060",
+      "width": 2000,
+      "height": 1125,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.31999999999999995,
+          0.23111111111111104,
+          0.955,
+          1.0
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.325,
+          0.315,
+          0.965,
+          1.0
+        ]
+      ],
+      "decision": "correct_boxes",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Tightened reference to visible basket body and carry handles; protruding groceries/background excluded from extent."
+    },
+    {
+      "index": 61,
+      "source_image": "images/train/000061.jpg",
+      "source_label": "labels/train/000061.txt",
+      "source_image_sha256": "ecd93ca1242d7ed8f1df5cdd6fa7340ffacd79de8e7835769978f85b1592a296",
+      "source_label_sha256": "83879ce10cfd6d2304efade57b1b9c8f720391244e8685abbea443b9eda5d1b4",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_061",
+      "width": 960,
+      "height": 640,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.08049479166666673,
+          0.1590859375,
+          0.7935677083333333,
+          0.8891953125000001
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.09,
+          0.16,
+          0.77,
+          0.8875
+        ]
+      ],
+      "decision": "correct_boxes",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Tightened reference to visible basket body and carry handles; protruding groceries/background excluded from extent."
+    },
+    {
+      "index": 62,
+      "source_image": "images/train/000062.jpg",
+      "source_label": "labels/train/000062.txt",
+      "source_image_sha256": "49b9b5e20d832af5a812a753b05a07eaa13b9143d475450cb1184a5e9e6fd84a",
+      "source_label_sha256": "a830856bd66199f4aeb8b3f2a33067b8edc38a4b0b0475343e2a7276c0408c3e",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_062",
+      "width": 320,
+      "height": 320,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.009953124999999896,
+          0.017046875000000017,
+          0.9971718749999999,
+          0.9928906249999999
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.009953124999999896,
+          0.017046875000000017,
+          0.9971718749999999,
+          0.9928906249999999
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 63,
+      "source_image": "images/train/000063.jpg",
+      "source_label": "labels/train/000063.txt",
+      "source_image_sha256": "b6efe650d6db63f9aa6ea420760a8d0268e5af09916ec7ed352a4bf2841d6aeb",
+      "source_label_sha256": "4fda24af8fa123b3b139fa9adfb63f0402241cbbd29735193ff4febb51e7f605",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_063",
+      "width": 1600,
+      "height": 900,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.55234375,
+          0.6916666666666667,
+          0.75234375,
+          1.0
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.55234375,
+          0.6916666666666667,
+          0.75234375,
+          1.0
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 64,
+      "source_image": "images/train/000064.jpg",
+      "source_label": "labels/train/000064.txt",
+      "source_image_sha256": "1c0c04523ef6c7779ec757014a1b7ea0a9844eef01f5af22df85f30070c8f32e",
+      "source_label_sha256": "3b633d1909e25f75fe8681e8a8a8728ea461b09247bcdbbdbc60e6b00d0f2991",
+      "original_split": "train",
+      "split": "train",
+      "group": "image_064",
+      "width": 1536,
+      "height": 1024,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.2511165364583334,
+          0.49247070312499996,
+          0.338544921875,
+          0.6947558593750001
+        ],
+        [
+          0.32831054687500005,
+          0.6110498046874999,
+          0.4640983072916667,
+          0.7784619140625
+        ],
+        [
+          0.4743326822916667,
+          0.6236035156249999,
+          0.6166308593750001,
+          0.767294921875
+        ],
+        [
+          0.6184863281249999,
+          0.5747705078125,
+          0.7784537760416665,
+          0.8035693359375
+        ],
+        [
+          0.7747428385416666,
+          0.7728857421875001,
+          0.936572265625,
+          0.9570361328125
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.2513020833333333,
+          0.501953125,
+          0.3430989583333333,
+          0.724609375
+        ],
+        [
+          0.3287760416666667,
+          0.5546875,
+          0.462890625,
+          0.78125
+        ],
+        [
+          0.4641927083333333,
+          0.556640625,
+          0.6158854166666666,
+          0.7890625
+        ],
+        [
+          0.6158854166666666,
+          0.578125,
+          0.78515625,
+          0.814453125
+        ],
+        [
+          0.7727864583333334,
+          0.796875,
+          0.9309895833333334,
+          0.9404296875
+        ]
+      ],
+      "decision": "correct_boxes",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Five distinct baskets reboxed around body and handles; one box per visible carry basket, including floor basket."
+    },
+    {
+      "index": 65,
+      "source_image": "images/val/000065.jpg",
+      "source_label": "labels/val/000065.txt",
+      "source_image_sha256": "af27d64ab2c0c05dce598cbb471f03321a9f0947f329436b7877f6895e0c559b",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "val",
+      "split": "val",
+      "group": "image_065",
+      "width": 800,
+      "height": 534,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 66,
+      "source_image": "images/val/000066.jpg",
+      "source_label": "labels/val/000066.txt",
+      "source_image_sha256": "7f959f00cdd93a9aac882d4b3ce441753b8318dfd34f0ec0a9a163bab81336cb",
+      "source_label_sha256": "4a3b949df6bdcd6549cbb26d8d97a5d0b6c3ec88a4101bdbaf32201dd4e5155a",
+      "original_split": "val",
+      "split": "val",
+      "group": "image_066",
+      "width": 800,
+      "height": 533,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.12788124999999995,
+          0.11545966228893056,
+          0.66249375,
+          1.0
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.12788124999999995,
+          0.11545966228893056,
+          0.66249375,
+          1.0
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 67,
+      "source_image": "images/val/000067.jpg",
+      "source_label": "labels/val/000067.txt",
+      "source_image_sha256": "e7ef3adc5df285e37c0af15ab720ba3ea844e4d138179b285a54d112eabd0f00",
+      "source_label_sha256": "6d84865b78519c6fa441b457826ee32389e99dcec6e1c51005892308291a656d",
+      "original_split": "val",
+      "split": "val",
+      "group": "image_067",
+      "width": 999,
+      "height": 667,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.5041441441441441,
+          0.5928860569715142,
+          0.7543943943943945,
+          1.0
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.5041441441441441,
+          0.5928860569715142,
+          0.7543943943943945,
+          1.0
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 68,
+      "source_image": "images/val/000068.jpg",
+      "source_label": "labels/val/000068.txt",
+      "source_image_sha256": "e06dfef418127ac5e02585d90871a9649ce8464891ff893672d85e9bbafcc7fb",
+      "source_label_sha256": "6f2fa52f61d172779a10b2fcb61409602d9626215492fc5c8b3603b424dabfa3",
+      "original_split": "val",
+      "split": "val",
+      "group": "conservative_red_basket_aisle_photo_group_010_068",
+      "width": 800,
+      "height": 534,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.25191874999999997,
+          0.3860486891385767,
+          0.5903812500000001,
+          0.8542134831460674
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.25191874999999997,
+          0.3860486891385767,
+          0.5903812500000001,
+          0.8542134831460674
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 69,
+      "source_image": "images/val/000069.jpg",
+      "source_label": "labels/val/000069.txt",
+      "source_image_sha256": "1f5dd110bf7a431eb11d85ab971538efe5d25c726351888149aa0c8ae1480a0c",
+      "source_label_sha256": "9358b3b3b3899beb583fdb4cd07d434e026eaa42ba27718ec826840c8051528d",
+      "original_split": "val",
+      "split": "val",
+      "group": "image_069",
+      "width": 1024,
+      "height": 682,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.087890625,
+          0.32258064516129026,
+          0.6796875,
+          0.9868035190615836
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.087890625,
+          0.32258064516129026,
+          0.6796875,
+          0.9868035190615836
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 70,
+      "source_image": "images/val/000070.jpg",
+      "source_label": "labels/val/000070.txt",
+      "source_image_sha256": "f67480f74522edc122e26182854c92cfc2ca15794e7ccbe5739614424d234018",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "val",
+      "split": "val",
+      "group": "image_070",
+      "width": 461,
+      "height": 320,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 71,
+      "source_image": "images/val/000071.jpg",
+      "source_label": "labels/val/000071.txt",
+      "source_image_sha256": "b630063da68e56c2e072edcc8b3810878bbbb506f2340d5c898af41f170385dd",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "val",
+      "split": "val",
+      "group": "image_071",
+      "width": 570,
+      "height": 379,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 72,
+      "source_image": "images/val/000072.jpg",
+      "source_label": "labels/val/000072.txt",
+      "source_image_sha256": "efe9730ac7472e00052ba43815a81e4831086ef0fb05649ddf33272c057b39ad",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "val",
+      "split": "val",
+      "group": "image_072",
+      "width": 537,
+      "height": 420,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 73,
+      "source_image": "images/val/000073.jpg",
+      "source_label": "labels/val/000073.txt",
+      "source_image_sha256": "c89e7c6a1ba540b1ef0e60d2c1acbfc6db2b48dad44ece640484e4dde4d34dda",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "val",
+      "split": "val",
+      "group": "image_073",
+      "width": 909,
+      "height": 550,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 74,
+      "source_image": "images/val/000074.jpg",
+      "source_label": "labels/val/000074.txt",
+      "source_image_sha256": "9457f41d1b9dbd4d8c2df2b6af7eee7a627d9d1fdc391f7b5b25897961a83feb",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "val",
+      "split": "val",
+      "group": "image_074",
+      "width": 800,
+      "height": 800,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 75,
+      "source_image": "images/val/000075.jpg",
+      "source_label": "labels/val/000075.txt",
+      "source_image_sha256": "23aaed394d7f8a12107be30e6234e277c3605160df648d7784b68065095f2bdd",
+      "source_label_sha256": "d95aca31af18ecb202279a07ad4ea20395658d9352da5894148d63acb1dd848f",
+      "original_split": "val",
+      "split": "val",
+      "group": "image_075",
+      "width": 1500,
+      "height": 1273,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.041113333333333335,
+          0.06415161036920658,
+          0.9611133333333333,
+          0.9609858601728201
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.041113333333333335,
+          0.06415161036920658,
+          0.9611133333333333,
+          0.9609858601728201
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 76,
+      "source_image": "images/val/000076.jpg",
+      "source_label": "labels/val/000076.txt",
+      "source_image_sha256": "75eceaea29682ea22089bbdefd4731713b1b984a85af92140520262c363cd9ea",
+      "source_label_sha256": "913482544a979777260a0a7e50e4089b2d01b10ed0800ea3e4191a18a2957432",
+      "original_split": "val",
+      "split": "val",
+      "group": "image_076",
+      "width": 900,
+      "height": 506,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.2380944444444444,
+          0.09740118577075108,
+          0.83175,
+          0.9980138339920948
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.2380944444444444,
+          0.09740118577075108,
+          0.83175,
+          0.9980138339920948
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 77,
+      "source_image": "images/val/000077.jpg",
+      "source_label": "labels/val/000077.txt",
+      "source_image_sha256": "bab2f55897e9dee3c2d419980e6e0d71dc33ee70ab3bac1b7152e2fa58901160",
+      "source_label_sha256": "d96a0d27a37d1dbd0de229bb2a8e083786656a42eb6bd00c53e3eec69643f0a4",
+      "original_split": "val",
+      "split": "val",
+      "group": "image_077",
+      "width": 433,
+      "height": 320,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.2855311778290993,
+          0.045453125000000094,
+          0.976270207852194,
+          0.9999843749999999
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.2855311778290993,
+          0.045453125000000094,
+          0.976270207852194,
+          0.9999843749999999
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 78,
+      "source_image": "images/val/000078.jpg",
+      "source_label": "labels/val/000078.txt",
+      "source_image_sha256": "7a091f0bffb0f07deba70e9425f53131b2523ca1909c1f17a78050a1a79d3ad2",
+      "source_label_sha256": "2881b4a0e98b6b6647401bd1c903344300f8442a5410acd31ac09b07cfa34e90",
+      "original_split": "val",
+      "split": "val",
+      "group": "image_078",
+      "width": 207,
+      "height": 320,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.469927536231884,
+          0.508515625,
+          1.0,
+          0.880671875
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.469927536231884,
+          0.508515625,
+          1.0,
+          0.880671875
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 79,
+      "source_image": "images/val/000079.jpg",
+      "source_label": "labels/val/000079.txt",
+      "source_image_sha256": "7f02a1cf0d9426b8d483afd717cf3abf9f921c6efbbbdf5dba47b82c8eebbed1",
+      "source_label_sha256": "ba733ad316a5db6d4bd84e1382ce69035ed1e25e9eb485eb9ffa19a2990ddedb",
+      "original_split": "val",
+      "split": "val",
+      "group": "image_079",
+      "width": 1000,
+      "height": 750,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.37,
+          0.5822266666666667,
+          0.64444,
+          0.88148
+        ],
+        [
+          0.279995,
+          0.2874133333333333,
+          0.476665,
+          0.39408
+        ],
+        [
+          0.280005,
+          0.36147999999999997,
+          0.481115,
+          0.43556
+        ],
+        [
+          0.278885,
+          0.41481999999999997,
+          0.479995,
+          0.4800066666666667
+        ],
+        [
+          0.285555,
+          0.4592533333333333,
+          0.478885,
+          0.56592
+        ],
+        [
+          0.48,
+          0.3955533333333333,
+          0.6799999999999999,
+          0.5999933333333333
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.37,
+          0.5822266666666667,
+          0.64444,
+          0.88148
+        ],
+        [
+          0.279995,
+          0.2874133333333333,
+          0.476665,
+          0.39408
+        ],
+        [
+          0.280005,
+          0.36147999999999997,
+          0.481115,
+          0.43556
+        ],
+        [
+          0.278885,
+          0.41481999999999997,
+          0.479995,
+          0.4800066666666667
+        ],
+        [
+          0.285555,
+          0.4592533333333333,
+          0.478885,
+          0.56592
+        ],
+        [
+          0.48,
+          0.3955533333333333,
+          0.6799999999999999,
+          0.5999933333333333
+        ]
+      ],
+      "decision": "exclude",
+      "product_class_complete": false,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Nested stacks plus rolling basket and hand basket; per-instance count/occluded extents ambiguous."
+    },
+    {
+      "index": 80,
+      "source_image": "images/val/000080.jpg",
+      "source_label": "labels/val/000080.txt",
+      "source_image_sha256": "f5102ce0a2b64a9921bf7e81fd0977beb2f61c9baf32d2a78e17ad1a9d350877",
+      "source_label_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_split": "val",
+      "split": "val",
+      "group": "image_080",
+      "width": 183,
+      "height": 275,
+      "original_boxes_xyxy_normalized": [],
+      "boxes_xyxy_normalized": [],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed whole image: no distinguishable target handheld shopping basket; fixed carts/fixtures remain background."
+    },
+    {
+      "index": 81,
+      "source_image": "images/val/000081.jpg",
+      "source_label": "labels/val/000081.txt",
+      "source_image_sha256": "55917af231b8a1e18c722a3d3f0ae52b5196fc392003c3b572f7d6adaa2f0a46",
+      "source_label_sha256": "161634b1be110247baffc79dd5157b56c85d4d50c508c44e4da0a0e560cccfff",
+      "original_split": "val",
+      "split": "val",
+      "group": "image_081",
+      "width": 612,
+      "height": 408,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.24510620915032666,
+          0.13551470588235293,
+          0.9304166666666667,
+          0.8419852941176471
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.24510620915032666,
+          0.13551470588235293,
+          0.9304166666666667,
+          0.8419852941176471
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    },
+    {
+      "index": 82,
+      "source_image": "images/val/000082.jpg",
+      "source_label": "labels/val/000082.txt",
+      "source_image_sha256": "3553796c486072c0e8bd4c8a1909949d6a346ff2097a3d84393187ece5d94153",
+      "source_label_sha256": "5fd6b375edb56cacc2f4c7915f9b53e0a9323cc7bf31a03e308d45c76ad69ca1",
+      "original_split": "val",
+      "split": "val",
+      "group": "image_082",
+      "width": 225,
+      "height": 225,
+      "original_boxes_xyxy_normalized": [
+        [
+          0.5204222222222222,
+          0.6193555555555555,
+          0.8028666666666667,
+          0.8702444444444445
+        ]
+      ],
+      "boxes_xyxy_normalized": [
+        [
+          0.5204222222222222,
+          0.6193555555555555,
+          0.8028666666666667,
+          0.8702444444444445
+        ]
+      ],
+      "decision": "retain",
+      "product_class_complete": true,
+      "ai_reviewed": true,
+      "human_verified": false,
+      "review_basis": "Whole-image contact-sheet review; native resolution for flagged semantics, corrections and uncertain cases.",
+      "note": "Reviewed complete image on indexed contact sheet; source visible basket references retained."
+    }
+  ],
+  "scope": "AI annotation curation, not human-certified labels or independent evaluation. Original external data preserved. No training in this stage."
+}

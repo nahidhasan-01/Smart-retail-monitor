@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1793288843990,
+      "tag": "0000_flawless_toad",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1793291031643,
+      "tag": "0001_nasty_night_nurse",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1793793515462,
+      "tag": "0002_messy_songbird",
+      "breakpoints": true
+    }
+  ]
+}

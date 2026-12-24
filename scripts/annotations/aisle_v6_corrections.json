@@ -1,0 +1,17 @@
+{
+  "source_dataset": "/home/abbas/Sigmoix AI Project/data/retail/aisle_products_v5",
+  "scope": "Individual visible products within [0,330,920,680] only",
+  "corrections": [
+    {
+      "image": "images/val/24_1_f001310.jpg",
+      "added_box_xyxy": [
+        627,
+        137,
+        655,
+        168
+      ],
+      "reason": "Separate yellow packet below forearm, confirmed with raw source frames 784,1000,1280,1300,1310,1320,1340,1400; only visible portion boxed",
+      "label_status": "AI visual re-audit; independent human review pending"
+    }
+  ]
+}

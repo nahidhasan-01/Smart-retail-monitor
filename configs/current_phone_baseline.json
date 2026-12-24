@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "status": "development_baseline",
+  "product_model": "outputs/experiments/real_product_runtime_v4/training/weights/last.pt",
+  "product_sha256": "cea69466098e4eff1e34d592d286c25e6f4a1980a606bfda09ae780877c70ece",
+  "person_model": "yolo11n.pt",
+  "person_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "person_imgsz": 640,
+  "product_imgsz": 480,
+  "crop_memory_frames": 0,
+  "confidence": 0.25,
+  "nms_iou": 0.5,
+  "baskets_enabled": false,
+  "ownership_recognition": false,
+  "placement_recognition": false,
+  "alerts_enabled": false,
+  "source_registry": "data/retail/real_products_pilot/sources.json",
+  "evidence": "outputs/real_store_video_runs/run_10d0c16e/summary.json",
+  "note": "Pinned V4 baseline for the existing five phone videos. Not production validated; new candidates require explicit promotion after review."
+}

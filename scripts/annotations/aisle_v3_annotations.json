@@ -1,0 +1,1613 @@
+{
+  "policy": "Individual visible carried product extents in aisle ROI; no hands, inferred hidden extents, shelf groups or model-generated labels",
+  "source_sampling": "Uniform plus action interval midpoints; no model predictions used for annotation",
+  "rows": [
+    {
+      "index": 0,
+      "group": "17",
+      "split": "train",
+      "frame": 0,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 0.0,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 1,
+      "group": "17",
+      "split": "train",
+      "frame": 171,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 5.7,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 2,
+      "group": "17",
+      "split": "train",
+      "frame": 342,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 11.4,
+      "boxes_xyxy": [
+        [
+          630,
+          0,
+          683,
+          44
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible extent clipped by top ROI boundary."
+    },
+    {
+      "index": 3,
+      "group": "17",
+      "split": "train",
+      "frame": 513,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 17.1,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 4,
+      "group": "17",
+      "split": "train",
+      "frame": 685,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 22.833333333333332,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 5,
+      "group": "17",
+      "split": "train",
+      "frame": 856,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 28.533333333333335,
+      "boxes_xyxy": [
+        [
+          358,
+          15,
+          398,
+          55
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 6,
+      "group": "17",
+      "split": "train",
+      "frame": 1027,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 34.233333333333334,
+      "boxes_xyxy": [
+        [
+          350,
+          0,
+          400,
+          44
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible extent clipped by top ROI boundary."
+    },
+    {
+      "index": 7,
+      "group": "17",
+      "split": "train",
+      "frame": 1199,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 39.96666666666667,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 8,
+      "group": "17",
+      "split": "train",
+      "frame": 1370,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 45.666666666666664,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 9,
+      "group": "17",
+      "split": "train",
+      "frame": 1541,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 51.36666666666667,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 10,
+      "group": "17",
+      "split": "train",
+      "frame": 1713,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 57.1,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 11,
+      "group": "17",
+      "split": "train",
+      "frame": 1884,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 62.8,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 12,
+      "group": "17",
+      "split": "train",
+      "frame": 2055,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 68.5,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 13,
+      "group": "17",
+      "split": "train",
+      "frame": 2226,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 74.2,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 14,
+      "group": "17",
+      "split": "train",
+      "frame": 2398,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 79.93333333333334,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 15,
+      "group": "17",
+      "split": "train",
+      "frame": 2569,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 85.63333333333334,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 16,
+      "group": "17",
+      "split": "train",
+      "frame": 2740,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 91.33333333333333,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 17,
+      "group": "17",
+      "split": "train",
+      "frame": 2912,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 97.06666666666666,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 18,
+      "group": "17",
+      "split": "train",
+      "frame": 3083,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 102.76666666666667,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 19,
+      "group": "17",
+      "split": "train",
+      "frame": 3254,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 108.46666666666667,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 20,
+      "group": "17",
+      "split": "train",
+      "frame": 3426,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 114.2,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 21,
+      "group": "17",
+      "split": "train",
+      "frame": 3597,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 119.9,
+      "boxes_xyxy": [
+        [
+          690,
+          14,
+          738,
+          56
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 22,
+      "group": "17",
+      "split": "train",
+      "frame": 3768,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 125.6,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 23,
+      "group": "17",
+      "split": "train",
+      "frame": 3940,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 131.33333333333334,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 24,
+      "group": "18",
+      "split": "train",
+      "frame": 0,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 0.0,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": true,
+      "reason": "Severe exposure transient; excluding from expansion, not treating as a reliable negative."
+    },
+    {
+      "index": 25,
+      "group": "18",
+      "split": "train",
+      "frame": 169,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 5.633333333333334,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 26,
+      "group": "18",
+      "split": "train",
+      "frame": 338,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 11.266666666666667,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 27,
+      "group": "18",
+      "split": "train",
+      "frame": 507,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 16.9,
+      "boxes_xyxy": [
+        [
+          427,
+          5,
+          453,
+          44
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 28,
+      "group": "18",
+      "split": "train",
+      "frame": 677,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 22.566666666666666,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 29,
+      "group": "18",
+      "split": "train",
+      "frame": 846,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 28.2,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 30,
+      "group": "18",
+      "split": "train",
+      "frame": 1015,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 33.833333333333336,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 31,
+      "group": "18",
+      "split": "train",
+      "frame": 1185,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 39.5,
+      "boxes_xyxy": [
+        [
+          413,
+          119,
+          446,
+          164
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 32,
+      "group": "18",
+      "split": "train",
+      "frame": 1354,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 45.13333333333333,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 33,
+      "group": "18",
+      "split": "train",
+      "frame": 1523,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 50.766666666666666,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": true,
+      "note": "Tiny visible portion or strong occlusion; provisional localization needs independent audit.",
+      "reason": "Possible package fragment near chin cannot be distinguished confidently from hand/skin."
+    },
+    {
+      "index": 34,
+      "group": "18",
+      "split": "train",
+      "frame": 1693,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 56.43333333333333,
+      "boxes_xyxy": [
+        [
+          466,
+          0,
+          503,
+          50
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible extent clipped by top ROI boundary."
+    },
+    {
+      "index": 35,
+      "group": "18",
+      "split": "train",
+      "frame": 1862,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 62.06666666666667,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 36,
+      "group": "18",
+      "split": "train",
+      "frame": 2031,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 67.7,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 37,
+      "group": "18",
+      "split": "train",
+      "frame": 2200,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 73.33333333333333,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 38,
+      "group": "18",
+      "split": "train",
+      "frame": 2370,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 79.0,
+      "boxes_xyxy": [
+        [
+          499,
+          120,
+          525,
+          184
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 39,
+      "group": "18",
+      "split": "train",
+      "frame": 2539,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 84.63333333333334,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 40,
+      "group": "18",
+      "split": "train",
+      "frame": 2708,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 90.26666666666667,
+      "boxes_xyxy": [
+        [
+          590,
+          78,
+          636,
+          121
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 41,
+      "group": "18",
+      "split": "train",
+      "frame": 2878,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 95.93333333333334,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 42,
+      "group": "18",
+      "split": "train",
+      "frame": 3047,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 101.56666666666666,
+      "boxes_xyxy": [
+        [
+          556,
+          59,
+          607,
+          98
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 43,
+      "group": "18",
+      "split": "train",
+      "frame": 3216,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 107.2,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 44,
+      "group": "18",
+      "split": "train",
+      "frame": 3386,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 112.86666666666666,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 45,
+      "group": "18",
+      "split": "train",
+      "frame": 3555,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 118.5,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 46,
+      "group": "18",
+      "split": "train",
+      "frame": 3724,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 124.13333333333334,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 47,
+      "group": "18",
+      "split": "train",
+      "frame": 3894,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 129.8,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": true,
+      "reason": "Severe exposure transient; excluding from expansion, not treating as a reliable negative."
+    },
+    {
+      "index": 48,
+      "group": "19",
+      "split": "val",
+      "frame": 0,
+      "source": "data/MERL_Shopping_Dataset/videos/19_1_crop.mp4",
+      "time_seconds": 0.0,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 49,
+      "group": "19",
+      "split": "val",
+      "frame": 260,
+      "source": "data/MERL_Shopping_Dataset/videos/19_1_crop.mp4",
+      "time_seconds": 8.666666666666666,
+      "boxes_xyxy": [
+        [
+          544,
+          26,
+          568,
+          51
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Tiny visible portion or strong occlusion; provisional localization needs independent audit."
+    },
+    {
+      "index": 50,
+      "group": "19",
+      "split": "val",
+      "frame": 521,
+      "source": "data/MERL_Shopping_Dataset/videos/19_1_crop.mp4",
+      "time_seconds": 17.366666666666667,
+      "boxes_xyxy": [
+        [
+          511,
+          195,
+          540,
+          236
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 51,
+      "group": "19",
+      "split": "val",
+      "frame": 782,
+      "source": "data/MERL_Shopping_Dataset/videos/19_1_crop.mp4",
+      "time_seconds": 26.066666666666666,
+      "boxes_xyxy": [
+        [
+          592,
+          22,
+          613,
+          46
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Tiny visible portion or strong occlusion; provisional localization needs independent audit."
+    },
+    {
+      "index": 52,
+      "group": "19",
+      "split": "val",
+      "frame": 1042,
+      "source": "data/MERL_Shopping_Dataset/videos/19_1_crop.mp4",
+      "time_seconds": 34.733333333333334,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 53,
+      "group": "19",
+      "split": "val",
+      "frame": 1303,
+      "source": "data/MERL_Shopping_Dataset/videos/19_1_crop.mp4",
+      "time_seconds": 43.43333333333333,
+      "boxes_xyxy": [
+        [
+          428,
+          117,
+          461,
+          175
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 54,
+      "group": "19",
+      "split": "val",
+      "frame": 1564,
+      "source": "data/MERL_Shopping_Dataset/videos/19_1_crop.mp4",
+      "time_seconds": 52.13333333333333,
+      "boxes_xyxy": [
+        [
+          551,
+          29,
+          603,
+          77
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 55,
+      "group": "19",
+      "split": "val",
+      "frame": 1825,
+      "source": "data/MERL_Shopping_Dataset/videos/19_1_crop.mp4",
+      "time_seconds": 60.833333333333336,
+      "boxes_xyxy": [
+        [
+          360,
+          162,
+          403,
+          207
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 56,
+      "group": "19",
+      "split": "val",
+      "frame": 2085,
+      "source": "data/MERL_Shopping_Dataset/videos/19_1_crop.mp4",
+      "time_seconds": 69.5,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 57,
+      "group": "19",
+      "split": "val",
+      "frame": 2346,
+      "source": "data/MERL_Shopping_Dataset/videos/19_1_crop.mp4",
+      "time_seconds": 78.2,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 58,
+      "group": "19",
+      "split": "val",
+      "frame": 2607,
+      "source": "data/MERL_Shopping_Dataset/videos/19_1_crop.mp4",
+      "time_seconds": 86.9,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 59,
+      "group": "19",
+      "split": "val",
+      "frame": 2868,
+      "source": "data/MERL_Shopping_Dataset/videos/19_1_crop.mp4",
+      "time_seconds": 95.6,
+      "boxes_xyxy": [
+        [
+          598,
+          30,
+          635,
+          91
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 60,
+      "group": "19",
+      "split": "val",
+      "frame": 3128,
+      "source": "data/MERL_Shopping_Dataset/videos/19_1_crop.mp4",
+      "time_seconds": 104.26666666666667,
+      "boxes_xyxy": [
+        [
+          604,
+          20,
+          640,
+          52
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 61,
+      "group": "19",
+      "split": "val",
+      "frame": 3389,
+      "source": "data/MERL_Shopping_Dataset/videos/19_1_crop.mp4",
+      "time_seconds": 112.96666666666667,
+      "boxes_xyxy": [
+        [
+          591,
+          25,
+          618,
+          52
+        ],
+        [
+          623,
+          20,
+          664,
+          56
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Multiple individually distinguishable packages; overlapping visible extents boxed separately."
+    },
+    {
+      "index": 62,
+      "group": "19",
+      "split": "val",
+      "frame": 3650,
+      "source": "data/MERL_Shopping_Dataset/videos/19_1_crop.mp4",
+      "time_seconds": 121.66666666666667,
+      "boxes_xyxy": [
+        [
+          369,
+          75,
+          405,
+          128
+        ],
+        [
+          398,
+          65,
+          437,
+          110
+        ],
+        [
+          401,
+          108,
+          450,
+          148
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Multiple individually distinguishable packages; overlapping visible extents boxed separately."
+    },
+    {
+      "index": 63,
+      "group": "19",
+      "split": "val",
+      "frame": 3911,
+      "source": "data/MERL_Shopping_Dataset/videos/19_1_crop.mp4",
+      "time_seconds": 130.36666666666667,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": true,
+      "reason": "Severe exposure transient; excluding from expansion, not treating as a reliable negative."
+    },
+    {
+      "index": 64,
+      "group": "17",
+      "split": "train",
+      "frame": 135,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 4.5,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 65,
+      "group": "17",
+      "split": "train",
+      "frame": 287,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 9.566666666666666,
+      "boxes_xyxy": [
+        [
+          625,
+          0,
+          678,
+          33
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible extent clipped by top ROI boundary."
+    },
+    {
+      "index": 66,
+      "group": "17",
+      "split": "train",
+      "frame": 461,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 15.366666666666667,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 67,
+      "group": "17",
+      "split": "train",
+      "frame": 616,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 20.533333333333335,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 68,
+      "group": "17",
+      "split": "train",
+      "frame": 900,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 30.0,
+      "boxes_xyxy": [
+        [
+          362,
+          16,
+          400,
+          49
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 69,
+      "group": "17",
+      "split": "train",
+      "frame": 1196,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 39.86666666666667,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 70,
+      "group": "17",
+      "split": "train",
+      "frame": 1453,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 48.43333333333333,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 71,
+      "group": "17",
+      "split": "train",
+      "frame": 2044,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 68.13333333333334,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 72,
+      "group": "17",
+      "split": "train",
+      "frame": 2215,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 73.83333333333333,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 73,
+      "group": "17",
+      "split": "train",
+      "frame": 2570,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 85.66666666666667,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 74,
+      "group": "17",
+      "split": "train",
+      "frame": 2820,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 94.0,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 75,
+      "group": "17",
+      "split": "train",
+      "frame": 3002,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 100.06666666666666,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 76,
+      "group": "17",
+      "split": "train",
+      "frame": 3102,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 103.4,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 77,
+      "group": "17",
+      "split": "train",
+      "frame": 3272,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 109.06666666666666,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 78,
+      "group": "17",
+      "split": "train",
+      "frame": 3540,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 118.0,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 79,
+      "group": "17",
+      "split": "train",
+      "frame": 3710,
+      "source": "data/MERL_Shopping_Dataset/videos/17_1_crop.mp4",
+      "time_seconds": 123.66666666666667,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 80,
+      "group": "18",
+      "split": "train",
+      "frame": 179,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 5.966666666666667,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 81,
+      "group": "18",
+      "split": "train",
+      "frame": 300,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 10.0,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 82,
+      "group": "18",
+      "split": "train",
+      "frame": 441,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 14.7,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 83,
+      "group": "18",
+      "split": "train",
+      "frame": 651,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 21.7,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 84,
+      "group": "18",
+      "split": "train",
+      "frame": 787,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 26.233333333333334,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 85,
+      "group": "18",
+      "split": "train",
+      "frame": 1051,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 35.03333333333333,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 86,
+      "group": "18",
+      "split": "train",
+      "frame": 1243,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 41.43333333333333,
+      "boxes_xyxy": [
+        [
+          375,
+          107,
+          405,
+          152
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 87,
+      "group": "18",
+      "split": "train",
+      "frame": 1491,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 49.7,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 88,
+      "group": "18",
+      "split": "train",
+      "frame": 1671,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 55.7,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 89,
+      "group": "18",
+      "split": "train",
+      "frame": 2176,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 72.53333333333333,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 90,
+      "group": "18",
+      "split": "train",
+      "frame": 2512,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 83.73333333333333,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 91,
+      "group": "18",
+      "split": "train",
+      "frame": 2701,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 90.03333333333333,
+      "boxes_xyxy": [
+        [
+          603,
+          81,
+          636,
+          132
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 92,
+      "group": "18",
+      "split": "train",
+      "frame": 2894,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 96.46666666666667,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 93,
+      "group": "18",
+      "split": "train",
+      "frame": 3194,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 106.46666666666667,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 94,
+      "group": "18",
+      "split": "train",
+      "frame": 3391,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 113.03333333333333,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 95,
+      "group": "18",
+      "split": "train",
+      "frame": 3719,
+      "source": "data/MERL_Shopping_Dataset/videos/18_1_crop.mp4",
+      "time_seconds": 123.96666666666667,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 96,
+      "group": "21",
+      "split": "train",
+      "frame": 448,
+      "source": "data/MERL_Shopping_Dataset/videos/21_1_crop.mp4",
+      "time_seconds": 14.933333333333334,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 97,
+      "group": "21",
+      "split": "train",
+      "frame": 532,
+      "source": "data/MERL_Shopping_Dataset/videos/21_1_crop.mp4",
+      "time_seconds": 17.733333333333334,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 98,
+      "group": "21",
+      "split": "train",
+      "frame": 636,
+      "source": "data/MERL_Shopping_Dataset/videos/21_1_crop.mp4",
+      "time_seconds": 21.2,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 99,
+      "group": "21",
+      "split": "train",
+      "frame": 763,
+      "source": "data/MERL_Shopping_Dataset/videos/21_1_crop.mp4",
+      "time_seconds": 25.433333333333334,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 100,
+      "group": "21",
+      "split": "train",
+      "frame": 931,
+      "source": "data/MERL_Shopping_Dataset/videos/21_1_crop.mp4",
+      "time_seconds": 31.033333333333335,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 101,
+      "group": "21",
+      "split": "train",
+      "frame": 1036,
+      "source": "data/MERL_Shopping_Dataset/videos/21_1_crop.mp4",
+      "time_seconds": 34.53333333333333,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 102,
+      "group": "21",
+      "split": "train",
+      "frame": 1691,
+      "source": "data/MERL_Shopping_Dataset/videos/21_1_crop.mp4",
+      "time_seconds": 56.36666666666667,
+      "boxes_xyxy": [
+        [
+          523,
+          51,
+          566,
+          105
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 103,
+      "group": "21",
+      "split": "train",
+      "frame": 2363,
+      "source": "data/MERL_Shopping_Dataset/videos/21_1_crop.mp4",
+      "time_seconds": 78.76666666666667,
+      "boxes_xyxy": [
+        [
+          536,
+          90,
+          552,
+          121
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Tiny visible portion or strong occlusion; provisional localization needs independent audit."
+    },
+    {
+      "index": 104,
+      "group": "21",
+      "split": "train",
+      "frame": 2669,
+      "source": "data/MERL_Shopping_Dataset/videos/21_1_crop.mp4",
+      "time_seconds": 88.96666666666667,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 105,
+      "group": "21",
+      "split": "train",
+      "frame": 2886,
+      "source": "data/MERL_Shopping_Dataset/videos/21_1_crop.mp4",
+      "time_seconds": 96.2,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 106,
+      "group": "21",
+      "split": "train",
+      "frame": 3123,
+      "source": "data/MERL_Shopping_Dataset/videos/21_1_crop.mp4",
+      "time_seconds": 104.1,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 107,
+      "group": "21",
+      "split": "train",
+      "frame": 3371,
+      "source": "data/MERL_Shopping_Dataset/videos/21_1_crop.mp4",
+      "time_seconds": 112.36666666666666,
+      "boxes_xyxy": [
+        [
+          566,
+          98,
+          602,
+          132
+        ],
+        [
+          603,
+          108,
+          645,
+          134
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Multiple individually distinguishable packages; overlapping visible extents boxed separately."
+    },
+    {
+      "index": 108,
+      "group": "21",
+      "split": "train",
+      "frame": 3646,
+      "source": "data/MERL_Shopping_Dataset/videos/21_1_crop.mp4",
+      "time_seconds": 121.53333333333333,
+      "boxes_xyxy": [
+        [
+          650,
+          8,
+          682,
+          55
+        ],
+        [
+          717,
+          0,
+          754,
+          24
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Multiple individually distinguishable packages; overlapping visible extents boxed separately."
+    },
+    {
+      "index": 109,
+      "group": "21",
+      "split": "train",
+      "frame": 3777,
+      "source": "data/MERL_Shopping_Dataset/videos/21_1_crop.mp4",
+      "time_seconds": 125.9,
+      "boxes_xyxy": [
+        [
+          636,
+          14,
+          665,
+          59
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 110,
+      "group": "21",
+      "split": "train",
+      "frame": 3864,
+      "source": "data/MERL_Shopping_Dataset/videos/21_1_crop.mp4",
+      "time_seconds": 128.8,
+      "boxes_xyxy": [
+        [
+          588,
+          19,
+          622,
+          59
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    },
+    {
+      "index": 111,
+      "group": "21",
+      "split": "train",
+      "frame": 3984,
+      "source": "data/MERL_Shopping_Dataset/videos/21_1_crop.mp4",
+      "time_seconds": 132.8,
+      "boxes_xyxy": [
+        [
+          592,
+          33,
+          624,
+          68
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex visual review; independent human audit pending",
+      "excluded": false
+    }
+  ]
+}

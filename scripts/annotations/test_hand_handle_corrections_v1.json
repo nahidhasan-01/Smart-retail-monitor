@@ -1,0 +1,220 @@
+{
+  "reviewer_kind": "AI",
+  "human_verified": false,
+  "source": "data/raw/Test.mp4",
+  "source_sha256": "fd5df55d3449c5d1fe9d85c78a1ba03d3e5a7474cf4c83043281bdbfb009d5d2",
+  "coordinate_system": "1280x720 xyxy",
+  "scope": "related-clip development, not independent",
+  "frames": [
+    {
+      "frame": 6,
+      "role": "training",
+      "status": "accepted",
+      "boxes": [],
+      "note": "Both visible hands carry no retail product; one bent arm/hand is adjacent to the black basket handles. Explicit empty-hand/handle negative. Red basket, black handles and stocked shelves are background."
+    },
+    {
+      "frame": 12,
+      "role": "development_check",
+      "status": "accepted",
+      "boxes": [],
+      "note": "Both visible hands carry no retail product; one bent arm/hand is adjacent to the black basket handles. Explicit empty-hand/handle negative. Red basket, black handles and stocked shelves are background."
+    },
+    {
+      "frame": 18,
+      "role": "training",
+      "status": "accepted",
+      "boxes": [],
+      "note": "Both visible hands carry no retail product; one bent arm/hand is adjacent to the black basket handles. Explicit empty-hand/handle negative. Red basket, black handles and stocked shelves are background."
+    },
+    {
+      "frame": 24,
+      "role": "development_check",
+      "status": "accepted",
+      "boxes": [],
+      "note": "Both visible hands carry no retail product; one bent arm/hand is adjacent to the black basket handles. Explicit empty-hand/handle negative. Red basket, black handles and stocked shelves are background."
+    },
+    {
+      "frame": 30,
+      "role": "training",
+      "status": "accepted",
+      "boxes": [],
+      "note": "Both visible hands carry no retail product; one bent arm/hand is adjacent to the black basket handles. Explicit empty-hand/handle negative. Red basket, black handles and stocked shelves are background."
+    },
+    {
+      "frame": 36,
+      "role": "development_check",
+      "status": "accepted",
+      "boxes": [],
+      "note": "Both visible hands carry no retail product; one bent arm/hand is adjacent to the black basket handles. Explicit empty-hand/handle negative. Red basket, black handles and stocked shelves are background."
+    },
+    {
+      "frame": 42,
+      "role": "training",
+      "status": "accepted",
+      "boxes": [],
+      "note": "Both visible hands carry no retail product; one bent arm/hand is adjacent to the black basket handles. Explicit empty-hand/handle negative. Red basket, black handles and stocked shelves are background."
+    },
+    {
+      "frame": 54,
+      "role": "training",
+      "status": "accepted",
+      "boxes": [],
+      "note": "Extended hand reaches toward the right shelf without a separately held product; the other visible hand is empty. Basket and handles are background. This is a visible reach, not an assumed pickup."
+    },
+    {
+      "frame": 66,
+      "role": "training",
+      "status": "uncertain",
+      "boxes": [],
+      "note": "Fingers contact the right-shelf carton while the carton still aligns with shelf stock. Held-versus-stock status at this instant is uncertain; exclude the whole candidate, not a negative."
+    },
+    {
+      "frame": 78,
+      "role": "training",
+      "status": "accepted",
+      "boxes": [
+        [
+          761,
+          307,
+          848,
+          385
+        ]
+      ],
+      "note": "One complete light-colored carton visibly lifted clear of the right shelf and grasped in the extended hand; visible carton extent only. Empty other hand, basket, handles and shelf stock are background."
+    },
+    {
+      "frame": 90,
+      "role": "training",
+      "status": "accepted",
+      "boxes": [
+        [
+          696,
+          353,
+          784,
+          428
+        ]
+      ],
+      "note": "One light-colored carton visibly supported and inspected with both hands. Single product box encloses its visible package extents; the hands are not separate product targets."
+    },
+    {
+      "frame": 102,
+      "role": "training",
+      "status": "accepted",
+      "boxes": [
+        [
+          686,
+          355,
+          771,
+          429
+        ]
+      ],
+      "note": "One light-colored carton visibly held and inspected. Box encloses the visible carton including its tilted side; stocked shelf cartons and basket handles excluded."
+    },
+    {
+      "frame": 114,
+      "role": "training",
+      "status": "accepted",
+      "boxes": [
+        [
+          609,
+          419,
+          694,
+          496
+        ]
+      ],
+      "note": "One carton is still visibly grasped above the basket before insertion. Box encloses only the visible carton body; hand occlusion is retained within its rectangular visible-extents envelope."
+    },
+    {
+      "frame": 126,
+      "role": "training",
+      "status": "uncertain",
+      "boxes": [],
+      "note": "Hand is inside the basket during the carton placement interval. Any grasped carton is occluded by the hand and basket body; held-versus-released status cannot be bounded reliably. Exclude, not a negative."
+    },
+    {
+      "frame": 138,
+      "role": "training",
+      "status": "accepted",
+      "boxes": [],
+      "note": "One hand grips black basket handles while the other rests across the torso, with no separately held product. Visible carton inside the red basket is basket contents and is background."
+    },
+    {
+      "frame": 150,
+      "role": "training",
+      "status": "accepted",
+      "boxes": [],
+      "note": "One hand visibly grips basket handles while the other empty hand reaches toward the left shelf. The carton already inside the basket and all stocked products are background."
+    },
+    {
+      "frame": 162,
+      "role": "training",
+      "status": "uncertain",
+      "boxes": [],
+      "note": "Extended hand contacts an object among the left shelf bottles/packets. Separation from stocked inventory and held state cannot be established reliably in this frame. Exclude, not a negative."
+    },
+    {
+      "frame": 174,
+      "role": "training",
+      "status": "accepted",
+      "boxes": [
+        [
+          375,
+          268,
+          416,
+          345
+        ]
+      ],
+      "note": "One transparent blue-cap bottle is visibly withdrawn from the shelf and held in the extended hand. Bottle body has motion blur but is separable from shelf stock; box encloses visible bottle extents."
+    },
+    {
+      "frame": 186,
+      "role": "training",
+      "status": "accepted",
+      "boxes": [
+        [
+          425,
+          309,
+          465,
+          408
+        ]
+      ],
+      "note": "One transparent blue-cap bottle is visibly grasped near its neck above the basket. Include the visible bottle body and cap; exclude the empty basket-holding hand, black handles and shelf stock."
+    },
+    {
+      "frame": 198,
+      "role": "training",
+      "status": "uncertain",
+      "boxes": [],
+      "note": "Hand overlaps the bottle body at the basket opening while lowering/releasing it. The bottle is partly inside the basket and exact held-versus-resting state is uncertain. Exclude, not a negative."
+    },
+    {
+      "frame": 204,
+      "role": "development_check",
+      "status": "uncertain",
+      "boxes": [],
+      "note": "A visible hand passes immediately above/alongside the bottle cap inside the basket. The single frame does not establish whether fingertip contact is a remaining grasp or release. Exclude, not a negative."
+    },
+    {
+      "frame": 210,
+      "role": "training",
+      "status": "accepted",
+      "boxes": [],
+      "note": "Shopper carries the red basket while turning/walking away. Visible products are resting inside the basket, with no separately held retail product. Empty-hand/handle and basket-contents negative; do not label basket contents as held products."
+    },
+    {
+      "frame": 222,
+      "role": "training",
+      "status": "accepted",
+      "boxes": [],
+      "note": "Shopper carries the red basket while turning/walking away. Visible products are resting inside the basket, with no separately held retail product. Empty-hand/handle and basket-contents negative; do not label basket contents as held products."
+    },
+    {
+      "frame": 234,
+      "role": "training",
+      "status": "accepted",
+      "boxes": [],
+      "note": "Shopper carries the red basket while turning/walking away. Visible products are resting inside the basket, with no separately held retail product. Empty-hand/handle and basket-contents negative; do not label basket contents as held products."
+    }
+  ]
+}

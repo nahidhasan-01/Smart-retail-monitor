@@ -1,0 +1,554 @@
+{
+  "group": "20",
+  "sampling": "32 uniform frames including endpoints; selected before model predictions",
+  "scope": "Visible individual carried products in ROI [0,330,920,680]",
+  "label_status": "Provisional AI visual annotations; independent human audit pending",
+  "rows": [
+    {
+      "index": 0,
+      "group": "20",
+      "frame": 0,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 0.0,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "excluded": true,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending",
+      "reason": "Severe exposure transient; same exclusion policy as expansion."
+    },
+    {
+      "index": 1,
+      "group": "20",
+      "frame": 132,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 4.4,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 2,
+      "group": "20",
+      "frame": 265,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 8.833333333333334,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 3,
+      "group": "20",
+      "frame": 398,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 13.266666666666667,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 4,
+      "group": "20",
+      "frame": 531,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 17.7,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 5,
+      "group": "20",
+      "frame": 664,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 22.133333333333333,
+      "boxes_xyxy": [
+        [
+          488,
+          58,
+          510,
+          97
+        ]
+      ],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 6,
+      "group": "20",
+      "frame": 797,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 26.566666666666666,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 7,
+      "group": "20",
+      "frame": 930,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 31.0,
+      "boxes_xyxy": [
+        [
+          499,
+          101,
+          533,
+          160
+        ]
+      ],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 8,
+      "group": "20",
+      "frame": 1063,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 35.43333333333333,
+      "boxes_xyxy": [
+        [
+          518,
+          83,
+          543,
+          145
+        ],
+        [
+          568,
+          86,
+          600,
+          125
+        ]
+      ],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 9,
+      "group": "20",
+      "frame": 1196,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 39.86666666666667,
+      "boxes_xyxy": [
+        [
+          530,
+          82,
+          557,
+          146
+        ],
+        [
+          585,
+          97,
+          605,
+          132
+        ]
+      ],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 10,
+      "group": "20",
+      "frame": 1329,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 44.3,
+      "boxes_xyxy": [
+        [
+          555,
+          37,
+          586,
+          75
+        ]
+      ],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending",
+      "note": "Blur, partial visibility or overlapping hands increase localization uncertainty."
+    },
+    {
+      "index": 11,
+      "group": "20",
+      "frame": 1461,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 48.7,
+      "boxes_xyxy": [
+        [
+          346,
+          35,
+          368,
+          94
+        ],
+        [
+          401,
+          47,
+          442,
+          87
+        ]
+      ],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 12,
+      "group": "20",
+      "frame": 1594,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 53.13333333333333,
+      "boxes_xyxy": [
+        [
+          388,
+          86,
+          413,
+          150
+        ],
+        [
+          377,
+          104,
+          391,
+          151
+        ]
+      ],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending",
+      "note": "Blur, partial visibility or overlapping hands increase localization uncertainty."
+    },
+    {
+      "index": 13,
+      "group": "20",
+      "frame": 1727,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 57.56666666666667,
+      "boxes_xyxy": [
+        [
+          350,
+          21,
+          375,
+          79
+        ]
+      ],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 14,
+      "group": "20",
+      "frame": 1860,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 62.0,
+      "boxes_xyxy": [
+        [
+          330,
+          94,
+          351,
+          152
+        ],
+        [
+          374,
+          115,
+          411,
+          169
+        ]
+      ],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending",
+      "note": "Blur, partial visibility or overlapping hands increase localization uncertainty."
+    },
+    {
+      "index": 15,
+      "group": "20",
+      "frame": 1993,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 66.43333333333334,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 16,
+      "group": "20",
+      "frame": 2126,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 70.86666666666666,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 17,
+      "group": "20",
+      "frame": 2259,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 75.3,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 18,
+      "group": "20",
+      "frame": 2392,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 79.73333333333333,
+      "boxes_xyxy": [
+        [
+          531,
+          9,
+          561,
+          40
+        ]
+      ],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 19,
+      "group": "20",
+      "frame": 2525,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 84.16666666666667,
+      "boxes_xyxy": [
+        [
+          518,
+          20,
+          553,
+          53
+        ]
+      ],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 20,
+      "group": "20",
+      "frame": 2658,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 88.6,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 21,
+      "group": "20",
+      "frame": 2790,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 93.0,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 22,
+      "group": "20",
+      "frame": 2923,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 97.43333333333334,
+      "boxes_xyxy": [
+        [
+          446,
+          39,
+          474,
+          68
+        ]
+      ],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 23,
+      "group": "20",
+      "frame": 3056,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 101.86666666666666,
+      "boxes_xyxy": [
+        [
+          426,
+          69,
+          454,
+          101
+        ]
+      ],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 24,
+      "group": "20",
+      "frame": 3189,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 106.3,
+      "boxes_xyxy": [
+        [
+          412,
+          29,
+          438,
+          57
+        ]
+      ],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 25,
+      "group": "20",
+      "frame": 3322,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 110.73333333333333,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 26,
+      "group": "20",
+      "frame": 3455,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 115.16666666666667,
+      "boxes_xyxy": [
+        [
+          493,
+          86,
+          526,
+          150
+        ],
+        [
+          523,
+          118,
+          547,
+          156
+        ]
+      ],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 27,
+      "group": "20",
+      "frame": 3588,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 119.6,
+      "boxes_xyxy": [
+        [
+          591,
+          74,
+          624,
+          137
+        ],
+        [
+          615,
+          83,
+          642,
+          125
+        ]
+      ],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    },
+    {
+      "index": 28,
+      "group": "20",
+      "frame": 3721,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 124.03333333333333,
+      "boxes_xyxy": [
+        [
+          315,
+          28,
+          344,
+          67
+        ]
+      ],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending",
+      "note": "Blur, partial visibility or overlapping hands increase localization uncertainty."
+    },
+    {
+      "index": 29,
+      "group": "20",
+      "frame": 3854,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 128.46666666666667,
+      "boxes_xyxy": [
+        [
+          435,
+          108,
+          480,
+          156
+        ],
+        [
+          455,
+          143,
+          481,
+          174
+        ]
+      ],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending",
+      "note": "Blur, partial visibility or overlapping hands increase localization uncertainty."
+    },
+    {
+      "index": 30,
+      "group": "20",
+      "frame": 3987,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 132.9,
+      "boxes_xyxy": [
+        [
+          716,
+          185,
+          751,
+          248
+        ],
+        [
+          799,
+          288,
+          834,
+          319
+        ]
+      ],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending",
+      "note": "Blur, partial visibility or overlapping hands increase localization uncertainty."
+    },
+    {
+      "index": 31,
+      "group": "20",
+      "frame": 4120,
+      "source": "data/MERL_Shopping_Dataset/videos/20_1_crop.mp4",
+      "time_seconds": 137.33333333333334,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "excluded": false,
+      "reviewer": "Codex raw-image review before predictions; independent human audit pending"
+    }
+  ]
+}

@@ -1,0 +1,1208 @@
+{
+  "schema_version": 1,
+  "reviewer": "Codex visual review of all28 native full-frame coordinate views; prior event labels not treated as contact truth",
+  "indexing": "Zero-based decoded raw frame, xyxy full-frame pixel boxes",
+  "classes": {
+    "visible_hand": "Visible fingers/palm up to wrist; do not draw forearms as hands or infer hidden extent.",
+    "handled_product": "Visible, separable manipulated item; shelf stock is outside this class. Uncertain counts/bounds excluded from product export."
+  },
+  "contact_definitions": {
+    "confirmed_contact": "Direct visible contact of manipulated product with shelf surface; proximity and projected overlap are insufficient.",
+    "no_contact_visible": "Visible handled product clearly away from shelf; not a negative release/outcome label.",
+    "unknown": "Shelf/contact boundary hidden, blurred, overlapping, or uncertain.",
+    "not_applicable": "No separable handled product visible; not a contact negative."
+  },
+  "split_scope": "Subject32 training pilot;33/34 seen-subject checks. Adjacent phases from same video never cross split. Not independent evaluation.",
+  "annotation_limitations": [
+    "Boxes approximate AI-reviewed visible extents, not human ground truth.",
+    "No cross-frame hand identity or anatomical handedness claims.",
+    "Partial labels must not become detector backgrounds.",
+    "Samples cannot establish exact release times or all outcomes."
+  ],
+  "rows": [
+    {
+      "subject": "32",
+      "split": "train_pilot",
+      "frame": 2440,
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "image": "raw/32_002440.jpg",
+      "image_sha256": "6e1d055a8b93501379d8b750b04a36620f1277e7e3b035f6cf1c5d7f02329c7f",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [
+        {
+          "id": "h1",
+          "box": [
+            479,
+            323,
+            498,
+            355
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        }
+      ],
+      "products": [],
+      "hand_annotation_complete": false,
+      "product_annotation_complete": false,
+      "observed_phase": "approach",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "Second hand/product hidden by body; reaching hand blurred.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "32",
+      "split": "train_pilot",
+      "frame": 2460,
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "image": "raw/32_002460.jpg",
+      "image_sha256": "82e5f27223393680db0f964f900a69452e82ccc8307628087b5e5d1b01d41070",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [],
+      "products": [],
+      "hand_annotation_complete": false,
+      "product_annotation_complete": false,
+      "observed_phase": "occluded_at_shelf",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "Only forearm edge at shelf; distal hand boundary hidden. Small skin fragment near lower body not reliably a hand.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "32",
+      "split": "train_pilot",
+      "frame": 2475,
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "image": "raw/32_002475.jpg",
+      "image_sha256": "82bfeb838a83221f1f04d119b364fe6c123ed4d59db3f6273e27896aae3d5c30",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [
+        {
+          "id": "h1",
+          "box": [
+            454,
+            350,
+            482,
+            382
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        }
+      ],
+      "products": [],
+      "hand_annotation_complete": false,
+      "product_annotation_complete": false,
+      "observed_phase": "withdrawal",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "Other hand and orange item partly hidden by head; tiny object at retracting hand unclear.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "32",
+      "split": "train_pilot",
+      "frame": 2490,
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "image": "raw/32_002490.jpg",
+      "image_sha256": "8d3af1d307a6c5c80016ba2c585b907ab54d9bdbbea93a01bd38bdbfaeafe3f0",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [
+        {
+          "id": "h1",
+          "box": [
+            404,
+            377,
+            425,
+            409
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        },
+        {
+          "id": "h2",
+          "box": [
+            430,
+            366,
+            456,
+            394
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        }
+      ],
+      "products": [],
+      "hand_annotation_complete": true,
+      "product_annotation_complete": false,
+      "observed_phase": "away",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "Two hands visible; overlapping orange and round blue/gray objects not reliably separated. Objects are away from shelf, but no confident individual product box is available for contact supervision.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "32",
+      "split": "train_pilot",
+      "frame": 2535,
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "image": "raw/32_002535.jpg",
+      "image_sha256": "7614343744a84bd40c2100ccfe2ac0493116ea71e90232574aa5760379109e4d",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [],
+      "products": [
+        {
+          "id": "p1",
+          "box": [
+            417,
+            322,
+            447,
+            367
+          ],
+          "class_name": "handled_product",
+          "status": "partial_or_count_uncertain"
+        }
+      ],
+      "hand_annotation_complete": false,
+      "product_annotation_complete": false,
+      "observed_phase": "occluded_at_shelf",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "Reaching hand hidden under shelf; other hand hidden by held objects/head. Visible blue object box is partial and product count unclear.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "32",
+      "split": "train_pilot",
+      "frame": 2570,
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "image": "raw/32_002570.jpg",
+      "image_sha256": "4feb822205ad8eef66ea848d7ced364c2cd13853b1f1be37ef40a5b8be1e8592",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [],
+      "products": [],
+      "hand_annotation_complete": false,
+      "product_annotation_complete": false,
+      "observed_phase": "occluded_at_shelf",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "Hand and product surfaces at shelf hidden; orange fragment above head not safely separable.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "32",
+      "split": "train_pilot",
+      "frame": 2605,
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "image": "raw/32_002605.jpg",
+      "image_sha256": "c9547bcce0888329d1913e90d69814f41a576bc8d45fcf10ebc701923d4278fa",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [
+        {
+          "id": "h1",
+          "box": [
+            413,
+            303,
+            440,
+            328
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        }
+      ],
+      "products": [
+        {
+          "id": "p1",
+          "box": [
+            400,
+            314,
+            431,
+            359
+          ],
+          "class_name": "handled_product",
+          "status": "partial_or_count_uncertain"
+        }
+      ],
+      "hand_annotation_complete": false,
+      "product_annotation_complete": false,
+      "observed_phase": "withdrawal",
+      "product_shelf_contact": "no_contact_visible",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "One hand at top of visible blue object; second hand and possible overlapping orange item unresolved.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "32",
+      "split": "train_pilot",
+      "frame": 2635,
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "image": "raw/32_002635.jpg",
+      "image_sha256": "c87fe3a4904f0681b8d87a8e609a383500ab7b9cc2f3e697a3ca6c1a4b12c462",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [
+        {
+          "id": "h1",
+          "box": [
+            326,
+            355,
+            351,
+            386
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        }
+      ],
+      "products": [
+        {
+          "id": "p1",
+          "box": [
+            307,
+            328,
+            344,
+            367
+          ],
+          "class_name": "handled_product",
+          "status": "partial_or_count_uncertain"
+        }
+      ],
+      "hand_annotation_complete": false,
+      "product_annotation_complete": false,
+      "observed_phase": "away",
+      "product_shelf_contact": "no_contact_visible",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "Blue object visible; other hand near head partly hidden and adjacent orange extent unclear.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "33",
+      "split": "check_pilot",
+      "frame": 380,
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "image": "raw/33_000380.jpg",
+      "image_sha256": "d38ad9bd4ae0e77e1eaafd76ead508333a3e50a03c9c6f9417b8646b8aee8358",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [
+        {
+          "id": "h1",
+          "box": [
+            731,
+            276,
+            754,
+            323
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        },
+        {
+          "id": "h2",
+          "box": [
+            605,
+            378,
+            630,
+            410
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        }
+      ],
+      "products": [
+        {
+          "id": "p1",
+          "box": [
+            698,
+            265,
+            751,
+            315
+          ],
+          "class_name": "handled_product",
+          "status": "reviewed_visible_extent"
+        }
+      ],
+      "hand_annotation_complete": true,
+      "product_annotation_complete": true,
+      "observed_phase": "near_shelf",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "Packet moves toward shelf; image overlap does not establish physical shelf contact.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "33",
+      "split": "check_pilot",
+      "frame": 395,
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "image": "raw/33_000395.jpg",
+      "image_sha256": "cd4df42f51f676723953783feca481bf6dd492918794e66a8b008241b21b3f7a",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [],
+      "products": [],
+      "hand_annotation_complete": false,
+      "product_annotation_complete": false,
+      "observed_phase": "occluded_at_shelf",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "Reaching hand and packet merge into/behind shelf lip; second hand boundary against clothing uncertain.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "33",
+      "split": "check_pilot",
+      "frame": 410,
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "image": "raw/33_000410.jpg",
+      "image_sha256": "dacb8e4d14abfb36ca409fd2c411d5325f9e8ece9376ad4c2101f85c1e89ef6d",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [
+        {
+          "id": "h1",
+          "box": [
+            666,
+            338,
+            702,
+            383
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        },
+        {
+          "id": "h2",
+          "box": [
+            603,
+            433,
+            626,
+            461
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        }
+      ],
+      "products": [],
+      "hand_annotation_complete": true,
+      "product_annotation_complete": true,
+      "observed_phase": "withdrawal",
+      "product_shelf_contact": "not_applicable",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "Empty hands visible; no separable handled product. Withdrawal does not locate the earlier release.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "33",
+      "split": "check_pilot",
+      "frame": 450,
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "image": "raw/33_000450.jpg",
+      "image_sha256": "06b651c1e8b629ce1a99f71d805953d4d3399991a3fa48155013dc6f23878359",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [
+        {
+          "id": "h1",
+          "box": [
+            638,
+            316,
+            654,
+            342
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        },
+        {
+          "id": "h2",
+          "box": [
+            584,
+            397,
+            602,
+            422
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        }
+      ],
+      "products": [],
+      "hand_annotation_complete": true,
+      "product_annotation_complete": false,
+      "observed_phase": "near_shelf",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "Small reaching hand visible below lip; manipulated item, if any, hidden.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "33",
+      "split": "check_pilot",
+      "frame": 465,
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "image": "raw/33_000465.jpg",
+      "image_sha256": "8e2098194c46c50b020d34ab489b3afb9007ffd26f36626be983f1a6418f7492",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [
+        {
+          "id": "h1",
+          "box": [
+            639,
+            313,
+            654,
+            338
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        },
+        {
+          "id": "h2",
+          "box": [
+            579,
+            401,
+            595,
+            423
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        }
+      ],
+      "products": [],
+      "hand_annotation_complete": true,
+      "product_annotation_complete": false,
+      "observed_phase": "near_shelf",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "Reaching hand partially visible; no separable item boundary at shelf.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "33",
+      "split": "check_pilot",
+      "frame": 480,
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "image": "raw/33_000480.jpg",
+      "image_sha256": "131c33601477beea24dcbf804d29c6c7e27d1026583693444d1e18c8ed69f989",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [
+        {
+          "id": "h1",
+          "box": [
+            589,
+            347,
+            606,
+            372
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        },
+        {
+          "id": "h2",
+          "box": [
+            616,
+            345,
+            640,
+            367
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        }
+      ],
+      "products": [
+        {
+          "id": "p1",
+          "box": [
+            598,
+            310,
+            646,
+            353
+          ],
+          "class_name": "handled_product",
+          "status": "partial_or_count_uncertain"
+        },
+        {
+          "id": "p2",
+          "box": [
+            581,
+            331,
+            605,
+            352
+          ],
+          "class_name": "handled_product",
+          "status": "partial_or_count_uncertain"
+        }
+      ],
+      "hand_annotation_complete": true,
+      "product_annotation_complete": false,
+      "observed_phase": "away",
+      "product_shelf_contact": "no_contact_visible",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "Red/white and orange surfaces may be two overlapping items or packet faces; proposed product boxes excluded from export.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "33",
+      "split": "check_pilot",
+      "frame": 570,
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "image": "raw/33_000570.jpg",
+      "image_sha256": "3354f5b15635319df46bfa374a8a8adcfadbdfc0709fd414b315291a67c1dd77",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [
+        {
+          "id": "h1",
+          "box": [
+            600,
+            329,
+            619,
+            353
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        },
+        {
+          "id": "h2",
+          "box": [
+            631,
+            316,
+            649,
+            344
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        }
+      ],
+      "products": [
+        {
+          "id": "p1",
+          "box": [
+            603,
+            312,
+            640,
+            339
+          ],
+          "class_name": "handled_product",
+          "status": "reviewed_visible_extent"
+        }
+      ],
+      "hand_annotation_complete": true,
+      "product_annotation_complete": true,
+      "observed_phase": "near_shelf",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "Orange packet and hands visible immediately below lip; release/contact not visible.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "33",
+      "split": "check_pilot",
+      "frame": 590,
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "image": "raw/33_000590.jpg",
+      "image_sha256": "78778743c3487cd1c6e78b70069cd9c7854ac5e007253da9df6ead4c19d45389",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [
+        {
+          "id": "h1",
+          "box": [
+            606,
+            327,
+            625,
+            352
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        },
+        {
+          "id": "h2",
+          "box": [
+            634,
+            313,
+            650,
+            335
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        }
+      ],
+      "products": [],
+      "hand_annotation_complete": true,
+      "product_annotation_complete": false,
+      "observed_phase": "occluded_at_shelf",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "One hand below lip and one partly under it; earlier packet cannot be separated from stock.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "33",
+      "split": "check_pilot",
+      "frame": 650,
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "image": "raw/33_000650.jpg",
+      "image_sha256": "ff01bd3734117268c950935872a4332d982c53f1aef740fd886c097aac93ed82",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [
+        {
+          "id": "h1",
+          "box": [
+            577,
+            368,
+            597,
+            398
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        }
+      ],
+      "products": [],
+      "hand_annotation_complete": false,
+      "product_annotation_complete": false,
+      "observed_phase": "occluded_at_shelf",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "Other distal hand under shelf lip; no safe manipulated-product box.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "33",
+      "split": "check_pilot",
+      "frame": 675,
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "image": "raw/33_000675.jpg",
+      "image_sha256": "89bbd7a23aaf20a74cd8c49796497b9972f142414a924e16847de07abed8f2eb",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [
+        {
+          "id": "h1",
+          "box": [
+            548,
+            333,
+            568,
+            360
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        },
+        {
+          "id": "h2",
+          "box": [
+            556,
+            317,
+            578,
+            342
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        }
+      ],
+      "products": [
+        {
+          "id": "p1",
+          "box": [
+            537,
+            309,
+            567,
+            336
+          ],
+          "class_name": "handled_product",
+          "status": "reviewed_visible_extent"
+        }
+      ],
+      "hand_annotation_complete": true,
+      "product_annotation_complete": true,
+      "observed_phase": "near_shelf",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "Small yellow/blue package separated below shelf; hand-product handling visible, shelf contact not established.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "33",
+      "split": "check_pilot",
+      "frame": 690,
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "image": "raw/33_000690.jpg",
+      "image_sha256": "8ce2b09ac7e11c93bbfc529b5d4c4202fbb09fa1775bd8d08e4895665a8d5d39",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [
+        {
+          "id": "h1",
+          "box": [
+            548,
+            327,
+            568,
+            350
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        }
+      ],
+      "products": [
+        {
+          "id": "p1",
+          "box": [
+            537,
+            313,
+            564,
+            339
+          ],
+          "class_name": "handled_product",
+          "status": "partial_or_count_uncertain"
+        }
+      ],
+      "hand_annotation_complete": false,
+      "product_annotation_complete": false,
+      "observed_phase": "occluded_at_shelf",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "One held item visible, second hand at shelf hidden; possible additional product unknown.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "33",
+      "split": "check_pilot",
+      "frame": 710,
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "image": "raw/33_000710.jpg",
+      "image_sha256": "fc2b14d39308126fe6aed1b52c6bafa311b1c7338780e1a425a35b3a18ea03e0",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [
+        {
+          "id": "h1",
+          "box": [
+            552,
+            398,
+            576,
+            426
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        },
+        {
+          "id": "h2",
+          "box": [
+            566,
+            311,
+            592,
+            333
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        }
+      ],
+      "products": [
+        {
+          "id": "p1",
+          "box": [
+            541,
+            337,
+            581,
+            404
+          ],
+          "class_name": "handled_product",
+          "status": "partial_or_count_uncertain"
+        }
+      ],
+      "hand_annotation_complete": true,
+      "product_annotation_complete": false,
+      "observed_phase": "near_shelf",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "Large striped bag visible; shelf-side hand/product count unresolved. Do not assume single-item transfer.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "34",
+      "split": "check_pilot",
+      "frame": 2330,
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "image": "raw/34_002330.jpg",
+      "image_sha256": "df9ff70f7a1880e9ea0c13c33a2a2a85e8a71694da3ed96eaeea3f8c4f600e9e",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [],
+      "products": [],
+      "hand_annotation_complete": false,
+      "product_annotation_complete": false,
+      "observed_phase": "occluded_at_shelf",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "Distal reaching hand behind lip; other hand fragment by head not clearly bounded.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "34",
+      "split": "check_pilot",
+      "frame": 2345,
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "image": "raw/34_002345.jpg",
+      "image_sha256": "121047a133b3bb2e642972e7e261a0ece9c0cddf1f42d12b4d3ef457d296034d",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [
+        {
+          "id": "h1",
+          "box": [
+            352,
+            346,
+            375,
+            378
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        }
+      ],
+      "products": [],
+      "hand_annotation_complete": true,
+      "product_annotation_complete": false,
+      "observed_phase": "occluded_at_shelf",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "One hand by head visible; reaching hand fully hidden, visible segment is forearm.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "34",
+      "split": "check_pilot",
+      "frame": 2360,
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "image": "raw/34_002360.jpg",
+      "image_sha256": "f36b3aef9503f758cb42edbb3712d5348692edfce155970e5df2b9a49256125a",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [
+        {
+          "id": "h1",
+          "box": [
+            363,
+            317,
+            386,
+            347
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        },
+        {
+          "id": "h2",
+          "box": [
+            409,
+            299,
+            438,
+            333
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        }
+      ],
+      "products": [],
+      "hand_annotation_complete": true,
+      "product_annotation_complete": false,
+      "observed_phase": "withdrawal",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "Hands emerging below shelf; product and stock boundary unresolved at this instant.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "34",
+      "split": "check_pilot",
+      "frame": 2375,
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "image": "raw/34_002375.jpg",
+      "image_sha256": "0cabd5d992fa5e37d80a34ca322e0b2b43abd2779b62963d70355dfc6e94ca8d",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [
+        {
+          "id": "h1",
+          "box": [
+            432,
+            352,
+            459,
+            380
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        }
+      ],
+      "products": [
+        {
+          "id": "p1",
+          "box": [
+            418,
+            364,
+            447,
+            380
+          ],
+          "class_name": "handled_product",
+          "status": "reviewed_visible_extent"
+        }
+      ],
+      "hand_annotation_complete": false,
+      "product_annotation_complete": true,
+      "observed_phase": "away",
+      "product_shelf_contact": "no_contact_visible",
+      "visible_release": "not_observed",
+      "contact_training_eligible": true,
+      "review_note": "Small red packet visibly handled away from shelf; second hand boundary occluded by head/product.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "34",
+      "split": "check_pilot",
+      "frame": 2545,
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "image": "raw/34_002545.jpg",
+      "image_sha256": "3a63fab7099601ffe8e7013ea4675ddfe6f5d5fb564da155f2a0ad1ce85a442d",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [
+        {
+          "id": "h1",
+          "box": [
+            364,
+            306,
+            391,
+            340
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        },
+        {
+          "id": "h2",
+          "box": [
+            411,
+            299,
+            439,
+            329
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        }
+      ],
+      "products": [
+        {
+          "id": "p1",
+          "box": [
+            382,
+            300,
+            417,
+            320
+          ],
+          "class_name": "handled_product",
+          "status": "reviewed_visible_extent"
+        }
+      ],
+      "hand_annotation_complete": true,
+      "product_annotation_complete": true,
+      "observed_phase": "near_shelf",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "Yellow/orange packet surface visible between hands near lower tray; contact plane uncertain.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "34",
+      "split": "check_pilot",
+      "frame": 2560,
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "image": "raw/34_002560.jpg",
+      "image_sha256": "086084948e94b52ee60bfdadbb33373ee6a1824aa79e537f9c943baba87ee84c",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [
+        {
+          "id": "h1",
+          "box": [
+            355,
+            346,
+            382,
+            377
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        }
+      ],
+      "products": [],
+      "hand_annotation_complete": true,
+      "product_annotation_complete": false,
+      "observed_phase": "occluded_at_shelf",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "One hand away from shelf; reaching hand and product hidden by lip.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "34",
+      "split": "check_pilot",
+      "frame": 2580,
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "image": "raw/34_002580.jpg",
+      "image_sha256": "d813cf66647ca817e54aa550cfe63c7b6feab0b2d05096a190899bd562df9948",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [],
+      "products": [],
+      "hand_annotation_complete": false,
+      "product_annotation_complete": false,
+      "observed_phase": "occluded_at_shelf",
+      "product_shelf_contact": "unknown",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "Forearm entering shelf, distal hand hidden; other hand not safely separable from body.",
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "subject": "34",
+      "split": "check_pilot",
+      "frame": 2600,
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "image": "raw/34_002600.jpg",
+      "image_sha256": "5ab3ee541d3959b843b2368158a2fa68eb9f3f0296f37c34f2c37a6310620837",
+      "width": 920,
+      "height": 680,
+      "indexing": "zero_based_decoded_frame",
+      "hands": [
+        {
+          "id": "h1",
+          "box": [
+            357,
+            360,
+            385,
+            390
+          ],
+          "visibility": "visible_extent",
+          "anatomical_side": "unassigned"
+        }
+      ],
+      "products": [],
+      "hand_annotation_complete": false,
+      "product_annotation_complete": true,
+      "observed_phase": "away",
+      "product_shelf_contact": "not_applicable",
+      "visible_release": "not_observed",
+      "contact_training_eligible": false,
+      "review_note": "Retracted hand near chest visible; other hand partially occluded. No visible handled product; not a release timestamp.",
+      "ai_reviewed": true,
+      "human_verified": false
+    }
+  ],
+  "prior_event_annotation_caution": "Subject33 frame480 has unresolved orange/red product-instance count; prior coarse pickup outcome does not certify a single product or hand contact. Historical event labels/results remain preserved."
+}

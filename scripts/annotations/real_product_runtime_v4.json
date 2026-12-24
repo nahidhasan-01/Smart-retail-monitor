@@ -1,0 +1,129 @@
+{
+  "reviewer": "Codex",
+  "human_verified": false,
+  "rows": [
+    {
+      "index": 0,
+      "boxes": [
+        [
+          287,
+          230,
+          384,
+          310
+        ]
+      ],
+      "note": "One visibly held rice packet; label entire visible packet.",
+      "excluded": false
+    },
+    {
+      "index": 1,
+      "boxes": [],
+      "note": "Excluded: hands occluded, distant held-object ambiguity or unsuitable view. Do not infer negative from occlusion.",
+      "excluded": true
+    },
+    {
+      "index": 2,
+      "boxes": [],
+      "note": "Excluded: hands occluded, distant held-object ambiguity or unsuitable view. Do not infer negative from occlusion.",
+      "excluded": true
+    },
+    {
+      "index": 3,
+      "boxes": [],
+      "note": "Excluded: hands occluded, distant held-object ambiguity or unsuitable view. Do not infer negative from occlusion.",
+      "excluded": true
+    },
+    {
+      "index": 4,
+      "boxes": [
+        [
+          282,
+          278,
+          384,
+          351
+        ],
+        [
+          288,
+          190,
+          365,
+          239
+        ]
+      ],
+      "note": "Two distinct held packets; full visible instance extents.",
+      "excluded": false
+    },
+    {
+      "index": 5,
+      "boxes": [
+        [
+          282,
+          108,
+          384,
+          181
+        ],
+        [
+          288,
+          20,
+          365,
+          69
+        ]
+      ],
+      "note": "Same two held packets in second actual runtime window.",
+      "excluded": false
+    },
+    {
+      "index": 6,
+      "boxes": [],
+      "note": "Excluded: hands occluded, distant held-object ambiguity or unsuitable view. Do not infer negative from occlusion.",
+      "excluded": true
+    },
+    {
+      "index": 7,
+      "boxes": [],
+      "note": "Excluded: hands occluded, distant held-object ambiguity or unsuitable view. Do not infer negative from occlusion.",
+      "excluded": true
+    },
+    {
+      "index": 8,
+      "boxes": [],
+      "note": "Excluded: hands occluded, distant held-object ambiguity or unsuitable view. Do not infer negative from occlusion.",
+      "excluded": true
+    },
+    {
+      "index": 9,
+      "boxes": [],
+      "note": "No identifiable held product visible; legs, tablecloth and chair are background.",
+      "excluded": false
+    },
+    {
+      "index": 10,
+      "boxes": [],
+      "note": "Excluded: hands occluded, distant held-object ambiguity or unsuitable view. Do not infer negative from occlusion.",
+      "excluded": true
+    },
+    {
+      "index": 11,
+      "boxes": [],
+      "note": "No identifiable held product visible; stocked shelf packets and tablecloth are background.",
+      "excluded": false
+    },
+    {
+      "index": 12,
+      "boxes": [],
+      "note": "Both visible hands are empty; shelf packets are background.",
+      "excluded": false
+    },
+    {
+      "index": 13,
+      "boxes": [],
+      "note": "No identifiable held product visible; visible shelf stock is background.",
+      "excluded": false
+    },
+    {
+      "index": 14,
+      "boxes": [],
+      "note": "Visible hand is empty; stocked shelf packets are background.",
+      "excluded": false
+    }
+  ]
+}

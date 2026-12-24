@@ -1,0 +1,449 @@
+{
+  "reviewer_kind": "ai",
+  "human_verified": false,
+  "class_name": "held_product",
+  "coordinate_system": "saved 480x480 crop xyxy",
+  "rows": [
+    {
+      "index": 0,
+      "boxes": [],
+      "excluded": false,
+      "note": "Tablecloth, bag and chair only; no held product."
+    },
+    {
+      "index": 1,
+      "boxes": [],
+      "excluded": false,
+      "note": "Tablecloth and chair; confirmed visible negative crop."
+    },
+    {
+      "index": 2,
+      "boxes": [],
+      "excluded": false,
+      "note": "Table/bag scene; no visible held item."
+    },
+    {
+      "index": 3,
+      "boxes": [
+        [
+          218,
+          206,
+          350,
+          284
+        ]
+      ],
+      "excluded": false,
+      "note": "Proposed negative actually contains clearly held orange box; corrected to positive."
+    },
+    {
+      "index": 4,
+      "boxes": [],
+      "excluded": false,
+      "note": "Tablecloth/chair, person fragment at edge; no held product visible within crop."
+    },
+    {
+      "index": 5,
+      "boxes": [],
+      "excluded": false,
+      "note": "Table/bag/chair crop; no visible held product."
+    },
+    {
+      "index": 6,
+      "boxes": [],
+      "excluded": false,
+      "note": "Stocked shelf items are not held_product targets."
+    },
+    {
+      "index": 7,
+      "boxes": [],
+      "excluded": false,
+      "note": "Stocked shelves only."
+    },
+    {
+      "index": 8,
+      "boxes": [],
+      "excluded": false,
+      "note": "Stocked shelves only."
+    },
+    {
+      "index": 9,
+      "boxes": [],
+      "excluded": false,
+      "note": "Stocked shelves only."
+    },
+    {
+      "index": 10,
+      "boxes": [],
+      "excluded": false,
+      "note": "Stocked shelves only."
+    },
+    {
+      "index": 11,
+      "boxes": [],
+      "excluded": false,
+      "note": "Stocked shelves only."
+    },
+    {
+      "index": 12,
+      "boxes": [],
+      "excluded": false,
+      "note": "Fridge edge and stocked shelf, no held products."
+    },
+    {
+      "index": 13,
+      "boxes": [],
+      "excluded": false,
+      "note": "Stocked shelves and fridge, no people in crop."
+    },
+    {
+      "index": 14,
+      "boxes": [],
+      "excluded": false,
+      "note": "Stocked shelves and fridge, no held products."
+    },
+    {
+      "index": 15,
+      "boxes": [],
+      "excluded": false,
+      "note": "Bag, tablecloth and chair are not held_product targets."
+    },
+    {
+      "index": 16,
+      "boxes": [],
+      "excluded": false,
+      "note": "Tablecloth/bag, no held retail item."
+    },
+    {
+      "index": 17,
+      "boxes": [],
+      "excluded": true,
+      "note": "Proposed negative contains a held packet cut off at image boundary and motion blurred. Excluded, not a negative."
+    },
+    {
+      "index": 18,
+      "boxes": [
+        [
+          240,
+          234,
+          279,
+          262
+        ]
+      ],
+      "excluded": false,
+      "note": "Small green held item; crouched shopper."
+    },
+    {
+      "index": 19,
+      "boxes": [
+        [
+          225,
+          203,
+          275,
+          245
+        ]
+      ],
+      "excluded": false,
+      "note": "Green packet between crouching shopper's hands."
+    },
+    {
+      "index": 20,
+      "boxes": [],
+      "excluded": true,
+      "note": "Green item visible below, other hand overlaps stocked jar; complete held count unclear."
+    },
+    {
+      "index": 21,
+      "boxes": [
+        [
+          204,
+          119,
+          242,
+          151
+        ],
+        [
+          218,
+          174,
+          282,
+          220
+        ]
+      ],
+      "excluded": false,
+      "note": "Black-lid jar visibly grasped in raised hand plus green packet below."
+    },
+    {
+      "index": 22,
+      "boxes": [
+        [
+          216,
+          165,
+          303,
+          213
+        ],
+        [
+          221,
+          198,
+          273,
+          231
+        ]
+      ],
+      "excluded": false,
+      "note": "Separate gold/red packet above green packet while crouching."
+    },
+    {
+      "index": 23,
+      "boxes": [
+        [
+          224,
+          66,
+          316,
+          108
+        ],
+        [
+          240,
+          96,
+          302,
+          116
+        ]
+      ],
+      "excluded": false,
+      "note": "Gold packet with a separate partially occluded green packet beneath."
+    },
+    {
+      "index": 24,
+      "boxes": [],
+      "excluded": true,
+      "note": "One hand holds a small item, other hand contacts stocked jars. Complete held count unclear."
+    },
+    {
+      "index": 25,
+      "boxes": [],
+      "excluded": true,
+      "note": "Hands hidden behind head/torso; no negative label inferred."
+    },
+    {
+      "index": 26,
+      "boxes": [],
+      "excluded": true,
+      "note": "Hands overlap stocked rice; cannot reliably separate held extent from shelf packet."
+    },
+    {
+      "index": 27,
+      "boxes": [
+        [
+          224,
+          119,
+          298,
+          164
+        ],
+        [
+          199,
+          172,
+          300,
+          254
+        ]
+      ],
+      "excluded": false,
+      "note": "Red packet and white rice packet in separate hands."
+    },
+    {
+      "index": 28,
+      "boxes": [
+        [
+          221,
+          122,
+          301,
+          163
+        ],
+        [
+          196,
+          184,
+          302,
+          248
+        ]
+      ],
+      "excluded": false,
+      "note": "Red packet and rotated white rice packet; whole visible rice packet is one target."
+    },
+    {
+      "index": 29,
+      "boxes": [],
+      "excluded": true,
+      "note": "Back/arm occlusion at shelf; count unclear."
+    },
+    {
+      "index": 30,
+      "boxes": [],
+      "excluded": true,
+      "note": "Hands and items partly hidden by body/shelf; no reliable complete labels."
+    },
+    {
+      "index": 31,
+      "boxes": [
+        [
+          226,
+          128,
+          321,
+          185
+        ],
+        [
+          264,
+          198,
+          354,
+          240
+        ]
+      ],
+      "excluded": false,
+      "note": "Gold packet and separate blue/white rice packet."
+    },
+    {
+      "index": 32,
+      "boxes": [
+        [
+          221,
+          116,
+          320,
+          169
+        ],
+        [
+          252,
+          183,
+          354,
+          225
+        ]
+      ],
+      "excluded": false,
+      "note": "Gold packet and blue/white rice packet in separate hands."
+    },
+    {
+      "index": 33,
+      "boxes": [],
+      "excluded": true,
+      "note": "Upper shelf grasp outside crop edge; complete count unclear."
+    },
+    {
+      "index": 34,
+      "boxes": [
+        [
+          252,
+          154,
+          331,
+          184
+        ],
+        [
+          249,
+          185,
+          331,
+          217
+        ]
+      ],
+      "excluded": true,
+      "note": "Overlapping dark, blue/white and gold material: possible third held packet; exclude until instance count is clear."
+    },
+    {
+      "index": 35,
+      "boxes": [
+        [
+          211,
+          136,
+          281,
+          180
+        ],
+        [
+          205,
+          226,
+          305,
+          287
+        ]
+      ],
+      "excluded": false,
+      "note": "Regression: one red packet and one white rice packet, not rice fragments."
+    },
+    {
+      "index": 36,
+      "boxes": [
+        [
+          246,
+          269,
+          310,
+          307
+        ]
+      ],
+      "excluded": false,
+      "note": "Regression: orange box in hand."
+    },
+    {
+      "index": 37,
+      "boxes": [
+        [
+          217,
+          199,
+          255,
+          227
+        ]
+      ],
+      "excluded": false,
+      "note": "Regression: small green packet held by crouching shopper."
+    },
+    {
+      "index": 38,
+      "boxes": [],
+      "excluded": true,
+      "note": "Regression crop remains heavily occluded at shelf; exclude rather than invent complete held labels."
+    },
+    {
+      "index": 39,
+      "boxes": [
+        [
+          277,
+          250,
+          342,
+          304
+        ]
+      ],
+      "excluded": false,
+      "note": "Regression: blue/white rice in raised hand. Lower hand contacts stocked rice, no clearly lifted product inferred."
+    },
+    {
+      "index": 40,
+      "boxes": [],
+      "excluded": true,
+      "note": "Regression: green item visible but lower hand/stocked rice count and crop boundary are unclear. Excluded."
+    },
+    {
+      "index": 41,
+      "boxes": [],
+      "excluded": false,
+      "note": "Regression: tablecloth false-positive region contains no held retail product."
+    },
+    {
+      "index": 42,
+      "boxes": [],
+      "excluded": false,
+      "note": "Regression: table/bag/chair context contains no held item within crop."
+    },
+    {
+      "index": 43,
+      "boxes": [],
+      "excluded": false,
+      "note": "Regression: stocked packet behind shopper is not held."
+    },
+    {
+      "index": 44,
+      "boxes": [],
+      "excluded": false,
+      "note": "Regression: stocked bottles are not held."
+    },
+    {
+      "index": 45,
+      "boxes": [],
+      "excluded": false,
+      "note": "Regression: fridge/shelf scene contains no held products."
+    },
+    {
+      "index": 46,
+      "boxes": [],
+      "excluded": false,
+      "note": "Regression: stocked shelves only."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "video": {
+    "duration_seconds": 10.0,
+    "fps": 24.0,
+    "width": 1280,
+    "height": 720,
+    "total_frames": 240
+  },
+  "models": {
+    "person": {
+      "name": "YOLO11n"
+    },
+    "held_product": {
+      "name": "Hand/handle correction + duplicate filter",
+      "experimental": true,
+      "postprocessing_note": "A fixed duplicate-fragment filter suppresses a much smaller, lower-confidence box almost entirely inside a stronger box of the same class. A real small product projected inside another box can also be suppressed; overlapping-item reliability needs separate evaluation."
+    },
+    "shopping_basket": {
+      "name": "Basket v1",
+      "experimental": true
+    }
+  },
+  "summary": {
+    "median_inference_ms": 35.18,
+    "mean_confidence": {
+      "person": 0.8948763810098171,
+      "held_product": 0.7130071205505426,
+      "shopping_basket": 0.9326419066299092
+    },
+    "detection_count": {
+      "person": 240,
+      "held_product": 69,
+      "shopping_basket": 220
+    }
+  },
+  "evaluation": {
+    "scope": "Person/basket: original ten frames. Held products: original ten plus four additional reviewed frames. Same-clip training was used; provisional development references, not independent or human verified.",
+    "human_verified": false,
+    "independent_accuracy": false,
+    "match_iou": 0.5,
+    "classes": {
+      "person": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "reviewed_frames": 10,
+        "reference_instances": 10,
+        "excluded_frames": 0
+      },
+      "held_product": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "reviewed_frames": 10,
+        "reference_instances": 2,
+        "excluded_frames": 4
+      },
+      "shopping_basket": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.9,
+        "reviewed_frames": 10,
+        "reference_instances": 10,
+        "excluded_frames": 0
+      }
+    },
+    "held_product_excluded_frames": [
+      120,
+      168,
+      192,
+      204
+    ],
+    "confidence_threshold": 0.25,
+    "notes": "Precision: matched predictions / all predictions. Recall: matched references / all references. One-to-one IoU>=0.5. Frames are related; stocked shelf products are background for held_product. Pose, ownership and basket-placement events are not scored. Correction training includes other frames from the supplied clip and historical phone recordings; these checks are consumed development evidence."
+  },
+  "capabilities": {
+    "baskets_experimental": true,
+    "ownership": false,
+    "placement_recognition": false,
+    "alerts": false
+  },
+  "performance_note": "CPU inference wall time for person+product+basket passes, including tracking/crop/merge. Median excludes first five warmup frames. Excludes render/encode/browser. Not end-to-end live FPS.",
+  "source_note": "Supplied Test.mp4; original recording or generation provenance not provided.",
+  "source_sha256": "fd5df55d3449c5d1fe9d85c78a1ba03d3e5a7474cf4c83043281bdbfb009d5d2",
+  "annotation_sha256": "3d16132325dfb6c38e4fd38844ab77313b8aa3f3d100d1ccd4597ff5a8ce28b6",
+  "correction_report_sha256": "9bbb912fe554a743f8edc3ec4f0bfe19754c3853233b5aa8cd30a1d3c2b51120"
+}

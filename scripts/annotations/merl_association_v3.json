@@ -1,0 +1,1269 @@
+{
+  "scope": "AI-reviewed single-shopper relationship development sample; no human verification, no multi-shopper or independent accuracy claim",
+  "reviewer": "Codex",
+  "human_verified": false,
+  "rows": [
+    {
+      "index": 0,
+      "sequence": "32_560",
+      "subject": "32",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "frame": 550,
+      "image": "32_560_550.jpg",
+      "image_sha256": "132e8e8beadf6b36fd3a4b64ac0b5dd16663ba35c2be87f5b75b308c97a61cee",
+      "role": "development",
+      "status": "uncertain",
+      "note": "Clipped/occluded hands or unclear tiny held object; excluded, not negative",
+      "people": [],
+      "products": [],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 1,
+      "sequence": "32_560",
+      "subject": "32",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "frame": 560,
+      "image": "32_560_560.jpg",
+      "image_sha256": "f3310a8cbcca3c58c78cf7c14bb6c29597089a543aa10a79d885c82a55f8d759",
+      "role": "development",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            292,
+            309,
+            499,
+            488
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_560_item1",
+          "box": [
+            346,
+            334,
+            382,
+            379
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 2,
+      "sequence": "32_560",
+      "subject": "32",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "frame": 570,
+      "image": "32_560_570.jpg",
+      "image_sha256": "3562045812e43d774a1b07a5eed5fa059ea6a9c5a958cbdea699ff46095f76aa",
+      "role": "development",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            309,
+            311,
+            501,
+            488
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_560_item1",
+          "box": [
+            378,
+            333,
+            411,
+            380
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 3,
+      "sequence": "32_1120",
+      "subject": "32",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "frame": 1110,
+      "image": "32_1120_1110.jpg",
+      "image_sha256": "c0f6041c2da22122db7c0e6068a43da485df7fafa00eddc4f50a4001409b0ded",
+      "role": "development",
+      "status": "uncertain",
+      "note": "Uncertain overlapping product count; excluded rather than guessing instances",
+      "people": [],
+      "products": [],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 4,
+      "sequence": "32_1120",
+      "subject": "32",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "frame": 1120,
+      "image": "32_1120_1120.jpg",
+      "image_sha256": "e27169055305825a6eba84f7c82d4bcff7976e619d7a7d175c47a5074135297f",
+      "role": "development",
+      "status": "uncertain",
+      "note": "Uncertain overlapping product count; excluded rather than guessing instances",
+      "people": [],
+      "products": [],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 5,
+      "sequence": "32_1120",
+      "subject": "32",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "frame": 1130,
+      "image": "32_1120_1130.jpg",
+      "image_sha256": "8f18152c1b8bd02e03c388f3ac5646e730512f8989aad2f4ccefc9e23f900ea5",
+      "role": "development",
+      "status": "uncertain",
+      "note": "Uncertain overlapping product count; excluded rather than guessing instances",
+      "people": [],
+      "products": [],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 6,
+      "sequence": "32_1960",
+      "subject": "32",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "frame": 1950,
+      "image": "32_1960_1950.jpg",
+      "image_sha256": "342eed2c7feb2cbfa714b36c92859b5a294f5c0825592cd23565b32b56c8440a",
+      "role": "development",
+      "status": "uncertain",
+      "note": "Clipped/occluded hands or unclear tiny held object; excluded, not negative",
+      "people": [],
+      "products": [],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 7,
+      "sequence": "32_1960",
+      "subject": "32",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "frame": 1960,
+      "image": "32_1960_1960.jpg",
+      "image_sha256": "13d8034d9e15ff6f80adfe60a685839d88454ac2899428ad7e69b73dc1360dfc",
+      "role": "development",
+      "status": "uncertain",
+      "note": "Clipped/occluded hands or unclear tiny held object; excluded, not negative",
+      "people": [],
+      "products": [],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 8,
+      "sequence": "32_1960",
+      "subject": "32",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "frame": 1970,
+      "image": "32_1960_1970.jpg",
+      "image_sha256": "5a86d1e06021ee36d3ed2a89dc7644afc6ff1aa1569d877708e5c8f18294625b",
+      "role": "development",
+      "status": "uncertain",
+      "note": "Clipped/occluded hands or unclear tiny held object; excluded, not negative",
+      "people": [],
+      "products": [],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 9,
+      "sequence": "33_514",
+      "subject": "33",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "frame": 504,
+      "image": "33_514_504.jpg",
+      "image_sha256": "087604e8c9f7f9f3038b79752a98405e67751054672e216f4fa10148abbbecfb",
+      "role": "check",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            315,
+            682,
+            495
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_item1",
+          "box": [
+            584,
+            317,
+            626,
+            365
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 10,
+      "sequence": "33_514",
+      "subject": "33",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "frame": 514,
+      "image": "33_514_514.jpg",
+      "image_sha256": "d24ce3fd09d89244933c12be59bd7b48d6e583e72a874026571cf3d09d7f3ef8",
+      "role": "check",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            319,
+            682,
+            494
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_item1",
+          "box": [
+            595,
+            320,
+            632,
+            364
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 11,
+      "sequence": "33_514",
+      "subject": "33",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "frame": 524,
+      "image": "33_514_524.jpg",
+      "image_sha256": "acbb43cc018564e73adfb69c8892777d57c9f057e669db1627e9eccb9ffa4420",
+      "role": "check",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            314,
+            681,
+            494
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_item1",
+          "box": [
+            602,
+            313,
+            639,
+            365
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 12,
+      "sequence": "33_1287",
+      "subject": "33",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "frame": 1277,
+      "image": "33_1287_1277.jpg",
+      "image_sha256": "3dcf7fdd17fcfb97ddd27bf2d0060744b5258cbf3c7aeab997651494c91ee87c",
+      "role": "check",
+      "status": "uncertain",
+      "note": "Clipped/occluded hands or unclear tiny held object; excluded, not negative",
+      "people": [],
+      "products": [],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 13,
+      "sequence": "33_1287",
+      "subject": "33",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "frame": 1287,
+      "image": "33_1287_1287.jpg",
+      "image_sha256": "2b93b3ed87d84845be5e7abedba719b2fcd128834ddf1f1743c5f498abc7ac3d",
+      "role": "check",
+      "status": "uncertain",
+      "note": "Clipped/occluded hands or unclear tiny held object; excluded, not negative",
+      "people": [],
+      "products": [],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 14,
+      "sequence": "33_1287",
+      "subject": "33",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "frame": 1297,
+      "image": "33_1287_1297.jpg",
+      "image_sha256": "961e8a8e097a64d8052b7ab6713dd4c9d73bfd80ef21fd40ea111f7c1702f762",
+      "role": "check",
+      "status": "uncertain",
+      "note": "Clipped/occluded hands or unclear tiny held object; excluded, not negative",
+      "people": [],
+      "products": [],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 15,
+      "sequence": "33_2316",
+      "subject": "33",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "frame": 2306,
+      "image": "33_2316_2306.jpg",
+      "image_sha256": "f19fe383c76ef902d6567ff681213242fce09c6bfbf53361129bf1b382969ebc",
+      "role": "check",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            205,
+            345,
+            462,
+            519
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_2316_item1",
+          "box": [
+            331,
+            341,
+            368,
+            395
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 16,
+      "sequence": "33_2316",
+      "subject": "33",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "frame": 2316,
+      "image": "33_2316_2316.jpg",
+      "image_sha256": "0dfd226e2a91a50ac9774dcb7a86a82706b9ec033b85fbffc3d064551d0c969c",
+      "role": "check",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            205,
+            348,
+            463,
+            524
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_2316_item1",
+          "box": [
+            331,
+            342,
+            367,
+            395
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 17,
+      "sequence": "33_2316",
+      "subject": "33",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "frame": 2326,
+      "image": "33_2316_2326.jpg",
+      "image_sha256": "961ee1c24fdb437567d91e6a29d98d936a969dd7f8eed39f0af2f8d84c44b0a8",
+      "role": "check",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            204,
+            351,
+            464,
+            527
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_2316_item1",
+          "box": [
+            330,
+            342,
+            368,
+            398
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 18,
+      "sequence": "33_3088",
+      "subject": "33",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "frame": 3078,
+      "image": "33_3088_3078.jpg",
+      "image_sha256": "7dd49a9b62fa8ef61d3dbf0da6212aba1dcf2ef35a1955ab8fbf050e79840a82",
+      "role": "check",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            477,
+            367,
+            632,
+            549
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_3088_item1",
+          "box": [
+            511,
+            374,
+            551,
+            411
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        },
+        {
+          "instance_id": "33_3088_item2",
+          "box": [
+            525,
+            405,
+            550,
+            432
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 19,
+      "sequence": "33_3088",
+      "subject": "33",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "frame": 3088,
+      "image": "33_3088_3088.jpg",
+      "image_sha256": "02e8de7470d27807c022c46e7d64fee6122da55e915d08ad920a3b865639c975",
+      "role": "check",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            453,
+            371,
+            617,
+            539
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_3088_item1",
+          "box": [
+            500,
+            374,
+            535,
+            412
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        },
+        {
+          "instance_id": "33_3088_item2",
+          "box": [
+            517,
+            406,
+            542,
+            427
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 20,
+      "sequence": "33_3088",
+      "subject": "33",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "frame": 3098,
+      "image": "33_3088_3098.jpg",
+      "image_sha256": "c6b85fc73f2d88ea91358cac198b3f693f599c68c09299bdb5b551c89cc28863",
+      "role": "check",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            457,
+            367,
+            617,
+            522
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_3088_item1",
+          "box": [
+            509,
+            366,
+            544,
+            406
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        },
+        {
+          "instance_id": "33_3088_item2",
+          "box": [
+            523,
+            398,
+            549,
+            421
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 21,
+      "sequence": "34_1062",
+      "subject": "34",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "frame": 1052,
+      "image": "34_1062_1052.jpg",
+      "image_sha256": "ce89e4724a29e0fe1b0024829b6ba95153c289505fa415b20953ca4a8769edbb",
+      "role": "check",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            311,
+            278,
+            511,
+            459
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_1062_item1",
+          "box": [
+            428,
+            303,
+            454,
+            338
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 22,
+      "sequence": "34_1062",
+      "subject": "34",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "frame": 1062,
+      "image": "34_1062_1062.jpg",
+      "image_sha256": "72953ef1d6113e3883d2fcdb43cdcc5ee5f70dac62b4695cd928aef6950d6df9",
+      "role": "check",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            305,
+            296,
+            511,
+            471
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_1062_item1",
+          "box": [
+            420,
+            309,
+            446,
+            349
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 23,
+      "sequence": "34_1062",
+      "subject": "34",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "frame": 1072,
+      "image": "34_1062_1072.jpg",
+      "image_sha256": "59b257a3691b9999fb863749cc6b23f6e63fde8ffac68e92a39bc856b93ad5a7",
+      "role": "check",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            305,
+            309,
+            512,
+            474
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_1062_item1",
+          "box": [
+            411,
+            313,
+            442,
+            349
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 24,
+      "sequence": "34_1328",
+      "subject": "34",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "frame": 1318,
+      "image": "34_1328_1318.jpg",
+      "image_sha256": "9b7cd170af87e97e9a603461debc6c8c854a4bbf8309216e6ee4fa0600fec52d",
+      "role": "check",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            402,
+            362,
+            559,
+            558
+          ]
+        }
+      ],
+      "products": [],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 25,
+      "sequence": "34_1328",
+      "subject": "34",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "frame": 1328,
+      "image": "34_1328_1328.jpg",
+      "image_sha256": "f075c4a072dbd77ccc6fa866c48f9b3b89d83c9a995595944d522d5b2e0ac8bb",
+      "role": "check",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            391,
+            365,
+            559,
+            559
+          ]
+        }
+      ],
+      "products": [],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 26,
+      "sequence": "34_1328",
+      "subject": "34",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "frame": 1338,
+      "image": "34_1328_1338.jpg",
+      "image_sha256": "cf7ee746ac71fe862977771cdb4a654bc7b7e73005678aa3d38bce616e7b506c",
+      "role": "check",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            390,
+            372,
+            560,
+            562
+          ]
+        }
+      ],
+      "products": [],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 27,
+      "sequence": "34_2391",
+      "subject": "34",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "frame": 2381,
+      "image": "34_2391_2381.jpg",
+      "image_sha256": "03e364afaea40051cd1caae310ae98e6e2c663fbb88b9a674dc02cdca16ea900",
+      "role": "check",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            350,
+            353,
+            518,
+            508
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_item1",
+          "box": [
+            408,
+            362,
+            440,
+            383
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 28,
+      "sequence": "34_2391",
+      "subject": "34",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "frame": 2391,
+      "image": "34_2391_2391.jpg",
+      "image_sha256": "cf63743201062a4fc8ced724ca406c65bbe80329622b08828f029d7005253f9c",
+      "role": "check",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            341,
+            347,
+            515,
+            510
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_item1",
+          "box": [
+            402,
+            353,
+            425,
+            396
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 29,
+      "sequence": "34_2391",
+      "subject": "34",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "frame": 2401,
+      "image": "34_2391_2401.jpg",
+      "image_sha256": "b4463f78469da096158163d07d218a12a3aedc33bdffbfa2a4e296f70b628ad2",
+      "role": "check",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            340,
+            346,
+            514,
+            512
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_item1",
+          "box": [
+            397,
+            360,
+            432,
+            394
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 30,
+      "sequence": "34_2922",
+      "subject": "34",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "frame": 2912,
+      "image": "34_2922_2912.jpg",
+      "image_sha256": "aabb986a7e853a5d0b7e0d5c5e4ff8037c1216023906fa4e09fc0dddb5167d57",
+      "role": "check",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            519,
+            387,
+            689,
+            578
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2922_item1",
+          "box": [
+            615,
+            386,
+            671,
+            449
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 31,
+      "sequence": "34_2922",
+      "subject": "34",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "frame": 2922,
+      "image": "34_2922_2922.jpg",
+      "image_sha256": "6c9c75132167094f13f4f169e750e5b01b99307fb78f337060bf1d4dbdc83437",
+      "role": "check",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            519,
+            388,
+            690,
+            579
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2922_item1",
+          "box": [
+            614,
+            387,
+            668,
+            448
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 32,
+      "sequence": "34_2922",
+      "subject": "34",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "frame": 2932,
+      "image": "34_2922_2932.jpg",
+      "image_sha256": "9b6f95614f955d04ad7f14a80e72f36c98fb713f5e5439c4e0de74bfb882ee14",
+      "role": "check",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            517,
+            386,
+            690,
+            580
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2922_item1",
+          "box": [
+            614,
+            387,
+            670,
+            449
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 33,
+      "sequence": "32_2240",
+      "subject": "32",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "frame": 2230,
+      "image": "32_2240_2230.jpg",
+      "image_sha256": "57fe90ab37120100da50febe75279c7d3ff36868978947cc7ab7944adc1bea70",
+      "role": "development",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            285,
+            445,
+            475,
+            680
+          ]
+        }
+      ],
+      "products": [],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 34,
+      "sequence": "32_2240",
+      "subject": "32",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "frame": 2240,
+      "image": "32_2240_2240.jpg",
+      "image_sha256": "99da8a8b82618592233760a1f611c8144ec09f1bf708e34aec0ace14a04917a5",
+      "role": "development",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            331,
+            374,
+            498,
+            613
+          ]
+        }
+      ],
+      "products": [],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 35,
+      "sequence": "32_2240",
+      "subject": "32",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "frame": 2250,
+      "image": "32_2240_2250.jpg",
+      "image_sha256": "0a2677e6b3bbeed0d4f41b13c843b12760c2e665c2f92673ee718d966fc313ab",
+      "role": "development",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            383,
+            356,
+            547,
+            566
+          ]
+        }
+      ],
+      "products": [],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 36,
+      "sequence": "32_2520",
+      "subject": "32",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "frame": 2510,
+      "image": "32_2520_2510.jpg",
+      "image_sha256": "96a37398a736d35db84f20d2bc1db933888fb44c5ae2bf735f0bf5d0193baf14",
+      "role": "development",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            351,
+            337,
+            516,
+            537
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_item1",
+          "box": [
+            420,
+            374,
+            446,
+            418
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 37,
+      "sequence": "32_2520",
+      "subject": "32",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "frame": 2520,
+      "image": "32_2520_2520.jpg",
+      "image_sha256": "0a4f6f003e6a498a4baef661d06d69952108bd1e3c9b6663610bd8027ccf0850",
+      "role": "development",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            357,
+            341,
+            518,
+            514
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_item1",
+          "box": [
+            421,
+            355,
+            446,
+            397
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false
+    },
+    {
+      "index": 38,
+      "sequence": "32_2520",
+      "subject": "32",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "frame": 2530,
+      "image": "32_2520_2530.jpg",
+      "image_sha256": "e3a08b7d0aca12488552050d57daac06a1a15cc5a7bdb8d6fd9e430ea1fdcfae",
+      "role": "development",
+      "status": "reviewed",
+      "note": "Raw adjacent frames visually reviewed; actor and object IDs local to this sequence. Visible held objects only; shelf stock excluded.",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            368,
+            294,
+            528,
+            492
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_item1",
+          "box": [
+            417,
+            326,
+            446,
+            376
+          ],
+          "held_by": "actor1",
+          "relationship": "visibly_held"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false
+    }
+  ]
+}

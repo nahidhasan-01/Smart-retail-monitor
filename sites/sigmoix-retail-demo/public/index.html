@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10110f">
+  <meta name="description" content="Explore Sigmoix AI's retail vision prototype through a supplied supermarket video, interactive detection overlays, and transparent evaluation results.">
+  <title>Sigmoix AI — See the shopping journey.</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%23c9fb69'/%3E%3Cpath d='M12 18v-6h6m12 0h6v6m0 12v6h-6m-12 0h-6v-6' stroke='%2310110f' stroke-width='3' fill='none'/%3E%3Ccircle cx='24' cy='24' r='5' fill='%2310110f'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+  <script src="video-sections.js" defer></script>
+  <script src="uploaded-analysis.js" defer></script>
+  <script src="placement-review.js" defer></script>
+  <script src="saved-bag-demo.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header">
+    <a class="brand" href="#" aria-label="Sigmoix AI home">
+      <svg class="brand-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M3 11V3h8m10 0h8v8m0 10v8h-8m-10 0H3v-8" stroke="currentColor" stroke-width="2.5"/><circle cx="16" cy="16" r="4" fill="currentColor"/></svg>
+      <span>SIGMOIX<span class="brand-ai">AI</span></span>
+    </a>
+    <nav aria-label="Main navigation"><a href="#live">Live video</a><a href="#pre-recorded">Pre-recorded video</a><a href="#evidence">The evidence</a></nav>
+    <a class="header-cta" href="#demo">Open demo <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="eyebrow"><span class="status-dot"></span> Retail vision, made visible <span class="hero-edition">DEVELOPMENT DEMO / 01</span></div>
+      <h1 id="hero-title">See the shopping<br>journey. <span>Clearly.</span></h1>
+      <div class="hero-bottom"><p>From the shelf to the shopper.<br>A closer look at people, products, and the moments in between.</p><a class="button button-lime" href="#demo">Explore the demo <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section id="demo" class="demo-section wrap" aria-labelledby="demo-title">
+      <div class="video-workspace-heading"><div><span class="eyebrow">VIDEO WORKSPACE</span><h2 id="demo-title">Choose your view.</h2></div><p>Explore the recorded supermarket demo or open a live preview from your camera.</p></div>
+      <div class="video-tabs" role="tablist" aria-label="Video sections">
+        <button id="recorded-tab" class="video-tab" type="button" role="tab" aria-selected="true" aria-controls="pre-recorded" data-video-tab="pre-recorded">Pre-recorded Video <span>01</span></button>
+        <button id="live-tab" class="video-tab" type="button" role="tab" aria-selected="false" aria-controls="live" tabindex="-1" data-video-tab="live">Live Video <span>02</span></button>
+      </div>
+      <div id="pre-recorded" role="tabpanel" aria-labelledby="recorded-tab" tabindex="0">
+      <section id="bag-placement-demo" class="saved-bag-demo" aria-labelledby="bag-demo-title">
+        <div class="saved-bag-heading"><div><span class="small-mono">NEW · SAVED DEVELOPMENT DEMO</span><h3 id="bag-demo-title">Product to personal bag.</h3></div><span class="saved-bag-tag">10 seconds · sound included</span></div>
+        <p class="saved-bag-intro">Watch the product and personal-bag boxes, followed by a visual warning and review sound at <strong>8.875 seconds</strong>. The earlier basket placement stays quiet.</p>
+        <video id="bag-alarm-video" controls playsinline preload="metadata" poster="assets/bag-placement-poster.jpg" aria-label="Ten-second personal-bag placement development demo with a recorded review alarm" aria-describedby="bag-demo-scope"><source src="assets/bag-placement-review.mp4" type="video/mp4">Your browser does not support embedded video. <a href="assets/bag-placement-review.mp4">Open the bag-placement demo.</a></video>
+        <div class="saved-bag-actions"><button id="bag-alarm-jump" class="button button-lime" type="button" disabled>Watch alarm moment <span aria-hidden="true">↗</span></button><a class="camera-stop" href="assets/bag-placement-review.mp4" download="sigmoix-bag-placement-demo.mp4">Download this video ↓</a><span id="bag-alarm-status" role="status">Play with sound to hear the recorded review cue.</span></div>
+        <p id="bag-demo-scope" class="saved-bag-scope">This clip contributed training data, so it demonstrates development behavior rather than accuracy on new footage. The warning requests staff review; it does not establish theft. This saved demo uses an experimental candidate; uploaded videos continue with the website’s current analysis model.</p>
+      </section>
+      <div id="recorded-dropzone" class="recorded-upload" role="group" aria-label="Open a recorded video">
+        <div class="recorded-upload-copy"><span class="small-mono">YOUR RECORDINGS</span><h3>Add your own video.</h3><p id="recorded-upload-help">Choose a video or drop it here. Preview it, then select Run Analysis to detect people, products and baskets.</p><p class="recorded-upload-privacy">Analysis supports recordings up to 1 GB and five minutes. Private results are available for seven days. Product and basket detection are experimental.</p></div>
+        <div class="recorded-upload-actions"><button id="upload-recorded-video" class="button button-lime" type="button">Upload Video <span aria-hidden="true">↑</span></button><button id="use-sample-video" class="camera-stop" type="button" disabled>Use sample demo</button><input id="recorded-file" type="file" accept="video/*,.mp4,.mov,.webm,.m4v,.mkv,.avi,.ogv,.mpeg,.mpg,.3gp" aria-label="Choose a recorded video" aria-describedby="recorded-upload-help" hidden></div>
+        <p id="recorded-upload-status" class="recorded-upload-status" role="status" aria-live="polite">Showing the sample demo, Test.mp4.</p>
+      </div>
+      <div class="analysis-workflow" aria-label="Uploaded video analysis">
+        <div class="analysis-actions"><button id="run-analysis" class="button button-lime" type="button" disabled>Run Analysis <span aria-hidden="true">↗</span></button><button id="cancel-analysis" class="camera-stop" type="button" hidden>Cancel analysis</button><span id="processor-availability" class="processor-availability" role="status">Checking analysis availability…</span></div>
+        <div id="analysis-progress-panel" hidden><div class="analysis-progress-heading"><strong id="analysis-stage">Waiting</strong><span id="analysis-progress-text">0%</span></div><progress id="analysis-progress" max="100" value="0" aria-label="Analysis progress"></progress><p id="analysis-job-message" role="status" aria-live="polite"></p></div>
+        <div id="analysis-results" hidden><p id="analysis-summary"></p><div class="analysis-downloads"><a id="download-analysis-video" class="camera-stop" download>Download annotated video ↓</a><a id="download-analysis-data" class="camera-stop" download>Download detections JSON ↓</a></div><p class="analysis-limitation">Counts are per-frame detections, not unique objects. Confidence is a model score; accuracy requires reviewed reference labels.</p></div>
+      </div>
+      <div class="section-top recorded-source-heading"><h3 class="video-section-title"><span class="status-dot"></span> Pre-recorded Video <span id="recorded-source-name" class="source-name">Test.mp4</span></h3><span id="recorded-source-info" class="small-mono">10 SEC <span class="dim">/</span> 720P <span class="dim">/</span> 24 FPS</span></div>
+      <p id="recorded-analysis-note" class="recorded-analysis-note" hidden>Your video is ready for preview. Select Run Analysis to generate its detections.</p>
+      <div class="console">
+        <div class="video-column">
+          <div class="video-stage" id="video-stage">
+            <video id="review-video" controls playsinline preload="metadata" poster="assets/poster.jpg" aria-label="Ten-second supermarket demonstration video"><source src="assets/test.mp4" type="video/mp4">Your browser does not support embedded video. <a href="assets/test.mp4">Open the source video.</a></video>
+            <canvas id="overlay" aria-hidden="true"></canvas>
+            <div class="video-badge" id="video-badge"><span class="status-dot"></span> DETECTION REVIEW</div>
+            <div id="recorded-preview-unavailable" class="recorded-preview-unavailable" hidden><strong>Preview unavailable for this format.</strong><p>Select Run Analysis to validate the file and convert a supported recording for playback.</p></div>
+          </div>
+          <div class="video-footer"><span id="recorded-source-tag"><span class="record-dot"></span> SUPERMARKET SAMPLE</span><span id="frame-clock">00:00.00 <span class="dim">/</span> 00:10.00</span><button id="replay" class="text-button" type="button" aria-label="Restart video">↺ Replay</button></div>
+        </div>
+        <aside class="controls" aria-label="Detection review controls">
+          <div class="controls-title"><span class="small-mono">YOUR VIEW</span><span class="control-icon" aria-hidden="true">⌘</span></div>
+          <div class="mode-switch" role="group" aria-label="Video view"><button type="button" class="mode active" data-mode="detections" aria-pressed="true">Detections</button><button type="button" class="mode" data-mode="original" aria-pressed="false">Original</button></div>
+          <fieldset class="class-options"><legend>Visible layers</legend>
+            <label class="class-option"><span><span class="class-dot person"></span>Person</span><input type="checkbox" name="class" value="person" checked><span class="check-ui" aria-hidden="true"></span></label>
+            <label class="class-option"><span><span class="class-dot product"></span>Product <small>Experimental</small></span><input type="checkbox" name="class" value="product" checked><span class="check-ui" aria-hidden="true"></span></label>
+            <label id="bag-layer" class="class-option" hidden><span><span class="class-dot bag"></span>Bag <small>Sampled · experimental</small></span><input type="checkbox" name="class" value="bag" checked><span class="check-ui" aria-hidden="true"></span></label>
+            <label class="class-option"><span><span class="class-dot basket"></span>Basket <small>Experimental</small></span><input type="checkbox" name="class" value="basket" checked><span class="check-ui" aria-hidden="true"></span></label>
+          </fieldset>
+          <div class="threshold-group"><label for="confidence">Minimum confidence <output id="confidence-value" for="confidence">25%</output></label><input id="confidence" type="range" min="0.25" max="0.95" step="0.01" value="0.25"><div class="range-labels"><span>More candidates</span><span>More selective</span></div></div>
+          <div class="frame-summary"><span class="small-mono">BOXES IN THIS FRAME</span><strong id="box-count">—</strong><p id="box-description">Loading detection data…</p></div>
+          <div class="speed-control"><label for="speed">Playback speed</label><select id="speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></div>
+          <p class="control-note">Confidence is a model score. It does not measure accuracy.</p>
+        </aside>
+      </div>
+      <p class="demo-caption"><span id="recorded-caption-index" class="caption-index">01 / INTERACTIVE REVIEW</span><span id="recorded-caption-text">Play or scrub the video. Filter the recorded predictions to explore what the prototype sees.</span><a id="recorded-annotated-link" href="assets/annotated.mp4" target="_blank" rel="noopener">Open annotated video ↗</a></p>
+      <div id="data-message" class="data-message" role="status" hidden></div>
+      <section id="placement-review" class="placement-review" aria-labelledby="placement-review-title" hidden>
+        <div class="placement-heading"><div><span class="small-mono">INTERACTION REVIEW</span><h3 id="placement-review-title">Bag &amp; pocket moments.</h3></div><span class="placement-status">Experimental · staff review</span></div>
+        <p class="placement-explanation">Review sequences where a held product approaches a bag or an estimated pocket region. Occlusion and detection errors can look similar. These moments do not establish insertion or theft.</p>
+        <p id="placement-assessment" role="status">Loading this recording’s event review…</p>
+        <div class="placement-tools"><label class="placement-sound"><input id="placement-sound" type="checkbox" disabled> Sound for bag review candidates during playback</label><button id="placement-test-sound" class="camera-stop" type="button">Test sound</button><button id="placement-mark" class="camera-stop" type="button">Mark a moment</button><button id="placement-export" class="camera-stop" type="button" disabled>Export review notes</button></div>
+        <p class="placement-footnote">Pocket regions are estimated from body landmarks and stay uncertain. Sounds are optional review cues; operational alerts have not been validated.</p>
+        <div id="placement-notice" class="placement-notice" role="status" hidden></div>
+        <div id="placement-events" class="placement-events"></div>
+        <form id="placement-review-form" class="placement-review-form" hidden>
+          <h4 id="placement-form-title">Review a moment</h4>
+          <div class="placement-form-grid"><label>Start (seconds)<input id="placement-start" type="number" min="0" step="0.01" required></label><label>End (seconds)<input id="placement-end" type="number" min="0" step="0.01" required></label><label>What is visible?<select id="placement-verdict" required><option value="uncertain">Uncertain</option><option value="observed_bag_placement">Bag placement visible</option><option value="observed_pocket_placement">Pocket placement visible</option><option value="basket_placement">Basket placement</option><option value="shelf_return">Shelf return</option><option value="empty_hand">Empty hand / clothing movement</option><option value="occlusion">Occluded / cannot see</option></select></label><label>Reviewer name<input id="placement-reviewer" type="text" minlength="2" maxlength="80" autocomplete="name" required></label></div>
+          <label>Evidence or uncertainty<textarea id="placement-notes" rows="2" maxlength="1000" placeholder="Describe what is visible in the raw recording."></textarea></label>
+          <div class="placement-tools"><button id="placement-save" class="button button-lime" type="submit">Save review</button><button id="placement-close-form" class="camera-stop" type="button">Cancel</button></div><p id="placement-save-status" role="status"></p>
+        </form><div id="placement-saved-reviews" class="placement-saved-reviews"></div>
+      </section>
+      <dialog id="placement-clip-dialog" class="placement-dialog"><div class="placement-heading"><h3 id="placement-clip-title">Review evidence</h3><button id="placement-close-clip" class="camera-stop" type="button" autofocus>Close</button></div><p>Review proposal · insertion and intent are unverified.</p><video id="placement-clip" controls playsinline preload="metadata" aria-label="Interaction evidence clip"></video><a id="placement-download-clip" class="camera-stop" download>Download evidence clip</a></dialog>
+      <div class="recent-analyses"><div class="recent-analyses-heading"><h3>Recent analyses</h3><button id="refresh-analyses" class="text-button" type="button">Refresh ↻</button></div><p id="recent-analyses-message">Loading your saved analyses…</p><div id="recent-analyses-list"></div></div>
+      </div>
+      <div id="live" role="tabpanel" aria-labelledby="live-tab" tabindex="0" hidden>
+        <div class="section-top"><h3 class="video-section-title"><span class="status-dot"></span> Live Video</h3><span class="small-mono">CAMERA PREVIEW</span></div>
+        <div class="live-console">
+          <div class="live-stage">
+            <video id="live-video" autoplay muted playsinline aria-label="Live preview from your selected camera"></video>
+            <div id="camera-placeholder" class="camera-placeholder"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect x="8" y="18" width="34" height="29" rx="4"/><path d="m42 27 14-8v27l-14-8M20 10h10"/></svg><h4>Your camera, live.</h4><p>Start your camera to preview the view here.</p></div>
+            <span id="camera-badge" class="camera-badge" hidden><span class="status-dot"></span> LIVE PREVIEW</span>
+          </div>
+          <aside class="live-controls" aria-label="Live camera controls">
+            <span class="small-mono">CAMERA CONTROLS</span>
+            <div class="camera-status"><span id="camera-indicator" class="camera-indicator"></span><span id="camera-state">Camera off</span></div>
+            <label class="camera-label" for="camera-select">Camera</label>
+            <select id="camera-select"><option value="">Default camera</option></select>
+            <button id="start-camera" class="button button-lime" type="button">Start camera <span aria-hidden="true">↗</span></button>
+            <button id="stop-camera" class="camera-stop" type="button" disabled>Stop preview</button>
+            <dl class="camera-details"><div><dt>Resolution</dt><dd id="camera-resolution">—</dd></div><div><dt>AI analysis</dt><dd>Not connected</dd></div></dl>
+            <p id="camera-message" class="camera-message" role="status" aria-live="polite">Camera access starts only when you select Start camera. Video stays in this browser.</p>
+          </aside>
+        </div>
+        <p class="live-analysis-note"><strong>Live camera preview only.</strong> Live AI detection is not connected. Detection boxes, confidence filters and evaluation results belong to the Pre-recorded Video demo.</p>
+      </div>
+    </section>
+
+    <section id="capabilities" class="capability-section wrap" aria-labelledby="capabilities-title">
+      <div class="section-kicker">THE TECHNOLOGY <span>01—03</span></div>
+      <div class="section-heading"><h2 id="capabilities-title">Small details.<br>A bigger picture.</h2><p>Three visual layers bring the aisle into focus. Explore each one directly in the video above.</p></div>
+      <div class="capability-grid">
+        <article class="capability-card"><div class="card-top"><span class="small-mono">01 / PERSON</span><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 20V8h12m24 0h12v12m0 24v12H44m-24 0H8V44"/><circle cx="32" cy="23" r="7"/><path d="M20 48v-5a12 12 0 0 1 24 0v5"/></svg></div><h3>Keep the shopper<br>in view.</h3><p>Locate people in the scene and follow their visible movement through the aisle.</p><span class="card-label person-label">Person detection</span></article>
+        <article class="capability-card"><div class="card-top"><span class="small-mono">02 / PRODUCT</span><svg viewBox="0 0 64 64" aria-hidden="true"><path d="m32 9 20 11v24L32 55 12 44V20L32 9Zm0 23 20-12M32 32 12 20m20 12v23m-10-40 20 11"/></svg></div><h3>Look closer at<br>each product.</h3><p>Inspect individual product candidates, including the difficult moments when items overlap.</p><span class="card-label product-label">Product detection</span></article>
+        <article class="capability-card"><div class="card-top"><span class="small-mono">03 / BASKET</span><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M9 26h46l-6 27H15L9 26Zm10 0 8-16m18 16L37 10M25 34v11m14-11v11M7 26h50"/></svg></div><h3>Explore the next<br>part of the journey.</h3><p>Review basket candidates as an experimental layer. Reliable basket placement recognition is still in development.</p><span class="card-label basket-label">Experimental</span></article>
+      </div>
+    </section>
+
+    <section class="journey-section wrap" aria-labelledby="journey-title"><div class="journey-intro"><div class="section-kicker">SCENARIO GUIDE · AI-REVIEWED</div><h2 id="journey-title">One aisle.<br>A familiar routine.</h2><p>Jump to a moment in the sample. These AI-reviewed descriptions are separate from the model’s object predictions. Basket placement is not automatically recognized.</p></div><ol class="journey-list" id="journey-list"><li><button class="journey-step" type="button" data-seek="0" aria-label="Watch browsing at zero seconds"><span class="journey-number">00:00</span><span><strong>Browse the shelf</strong><span>A shopper considers the products on display.</span></span><span aria-hidden="true">↗</span></button></li><li><button class="journey-step" type="button" data-seek="2" aria-label="Watch carton inspection at two seconds"><span class="journey-number">00:02</span><span><strong>Inspect a carton</strong><span>The shopper selects and examines a shelf item.</span></span><span aria-hidden="true">↗</span></button></li><li><button class="journey-step" type="button" data-seek="5.4" aria-label="Watch the basket interaction at five point four seconds"><span class="journey-number">00:05</span><span><strong>Review the basket moment</strong><span>The hand and item enter the basket region.</span></span><span aria-hidden="true">↗</span></button></li><li><button class="journey-step" type="button" data-seek="6.3" aria-label="Watch selection of another item at six point three seconds"><span class="journey-number">00:06</span><span><strong>Consider another item</strong><span>The shopper handles another product from the shelf.</span></span><span aria-hidden="true">↗</span></button></li></ol></section>
+
+    <section id="evidence" class="evidence-section" aria-labelledby="evidence-title"><div class="wrap"><div class="section-kicker">THE EVIDENCE <span>MEASURED, NOT ASSUMED</span></div><div class="section-heading"><h2 id="evidence-title">A demo you can<br>look into.</h2><p>Visible boxes are only part of the story. Precision and recall show how the predictions compare with reviewed reference boxes.</p></div><p class="sample-finding" id="sample-finding" hidden></p><div id="metric-cards" class="metric-grid" aria-live="polite"><div class="metric-placeholder">Loading evaluation results…</div></div><div class="evidence-key"><p><strong>Precision</strong> — how many predicted boxes match a reference.</p><p><strong>Recall</strong> — how many reference objects were found.</p></div><p class="evaluation-scope" id="evaluation-scope">Evaluation details are loading.</p><details class="methodology"><summary>How this demonstration was evaluated <span aria-hidden="true">+</span></summary><div id="methodology-content"><p>Evaluation results use reviewed reference boxes and fixed matching settings. The confidence control above filters the playback overlays; it does not rerun the evaluation.</p><p>This is a development demonstration. Object detection does not establish product ownership, completed placement, concealment, or theft.</p></div></details></div></section>
+
+    <section class="closing-section wrap"><span class="eyebrow">SEE IT FOR YOURSELF</span><h2>A clearer view<br>starts here<span>.</span></h2><div class="closing-bottom"><p>Watch the demonstration, explore the predictions,<br>and see where the technology stands.</p><a class="button button-lime" href="assets/sigmoix-demo.mp4" download>Download demo <span aria-hidden="true">↓</span></a></div></section>
+  </main>
+  <footer class="footer wrap"><a class="brand" href="#" aria-label="Back to top"><svg class="brand-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M3 11V3h8m10 0h8v8m0 10v8h-8m-10 0H3v-8" stroke="currentColor" stroke-width="2.5"/><circle cx="16" cy="16" r="4" fill="currentColor"/></svg><span>SIGMOIX<span class="brand-ai">AI</span></span></a><p>Retail vision development demo.<br>Sample provenance is unconfirmed. No theft or intent classification.</p><a class="back-top" href="#">Back to top ↑</a></footer>
+</body>
+</html>

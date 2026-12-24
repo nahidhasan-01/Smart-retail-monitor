@@ -1,0 +1,344 @@
+[
+  {
+    "image": "14_1_f000000.jpg",
+    "group": "14",
+    "source": "/home/abbas/Sigmoix AI Project/data/MERL_Shopping_Dataset/videos/14_1_crop.mp4",
+    "frame": 0,
+    "time_seconds": 0.0,
+    "width": 920,
+    "height": 350,
+    "crop_xyxy": [
+      0,
+      330,
+      920,
+      680
+    ],
+    "split": "train",
+    "reviewed": false,
+    "boxes": []
+  },
+  {
+    "image": "14_1_f000546.jpg",
+    "group": "14",
+    "source": "/home/abbas/Sigmoix AI Project/data/MERL_Shopping_Dataset/videos/14_1_crop.mp4",
+    "frame": 546,
+    "time_seconds": 18.2,
+    "width": 920,
+    "height": 350,
+    "crop_xyxy": [
+      0,
+      330,
+      920,
+      680
+    ],
+    "split": "train",
+    "reviewed": false,
+    "boxes": []
+  },
+  {
+    "image": "14_1_f001071.jpg",
+    "group": "14",
+    "source": "/home/abbas/Sigmoix AI Project/data/MERL_Shopping_Dataset/videos/14_1_crop.mp4",
+    "frame": 1071,
+    "time_seconds": 35.7,
+    "width": 920,
+    "height": 350,
+    "crop_xyxy": [
+      0,
+      330,
+      920,
+      680
+    ],
+    "split": "train",
+    "reviewed": false,
+    "boxes": []
+  },
+  {
+    "image": "14_1_f001486.jpg",
+    "group": "14",
+    "source": "/home/abbas/Sigmoix AI Project/data/MERL_Shopping_Dataset/videos/14_1_crop.mp4",
+    "frame": 1486,
+    "time_seconds": 49.53333333333333,
+    "width": 920,
+    "height": 350,
+    "crop_xyxy": [
+      0,
+      330,
+      920,
+      680
+    ],
+    "split": "train",
+    "reviewed": false,
+    "boxes": []
+  },
+  {
+    "image": "14_1_f002533.jpg",
+    "group": "14",
+    "source": "/home/abbas/Sigmoix AI Project/data/MERL_Shopping_Dataset/videos/14_1_crop.mp4",
+    "frame": 2533,
+    "time_seconds": 84.43333333333334,
+    "width": 920,
+    "height": 350,
+    "crop_xyxy": [
+      0,
+      330,
+      920,
+      680
+    ],
+    "split": "train",
+    "reviewed": false,
+    "boxes": []
+  },
+  {
+    "image": "14_1_f002876.jpg",
+    "group": "14",
+    "source": "/home/abbas/Sigmoix AI Project/data/MERL_Shopping_Dataset/videos/14_1_crop.mp4",
+    "frame": 2876,
+    "time_seconds": 95.86666666666666,
+    "width": 920,
+    "height": 350,
+    "crop_xyxy": [
+      0,
+      330,
+      920,
+      680
+    ],
+    "split": "train",
+    "reviewed": false,
+    "boxes": []
+  },
+  {
+    "image": "14_1_f002972.jpg",
+    "group": "14",
+    "source": "/home/abbas/Sigmoix AI Project/data/MERL_Shopping_Dataset/videos/14_1_crop.mp4",
+    "frame": 2972,
+    "time_seconds": 99.06666666666666,
+    "width": 920,
+    "height": 350,
+    "crop_xyxy": [
+      0,
+      330,
+      920,
+      680
+    ],
+    "split": "train",
+    "reviewed": false,
+    "boxes": []
+  },
+  {
+    "image": "14_1_f003175.jpg",
+    "group": "14",
+    "source": "/home/abbas/Sigmoix AI Project/data/MERL_Shopping_Dataset/videos/14_1_crop.mp4",
+    "frame": 3175,
+    "time_seconds": 105.83333333333333,
+    "width": 920,
+    "height": 350,
+    "crop_xyxy": [
+      0,
+      330,
+      920,
+      680
+    ],
+    "split": "train",
+    "reviewed": false,
+    "boxes": []
+  },
+  {
+    "image": "14_1_f003800.jpg",
+    "group": "14",
+    "source": "/home/abbas/Sigmoix AI Project/data/MERL_Shopping_Dataset/videos/14_1_crop.mp4",
+    "frame": 3800,
+    "time_seconds": 126.66666666666667,
+    "width": 920,
+    "height": 350,
+    "crop_xyxy": [
+      0,
+      330,
+      920,
+      680
+    ],
+    "split": "train",
+    "reviewed": false,
+    "boxes": []
+  },
+  {
+    "image": "14_1_f004140.jpg",
+    "group": "14",
+    "source": "/home/abbas/Sigmoix AI Project/data/MERL_Shopping_Dataset/videos/14_1_crop.mp4",
+    "frame": 4140,
+    "time_seconds": 138.0,
+    "width": 920,
+    "height": 350,
+    "crop_xyxy": [
+      0,
+      330,
+      920,
+      680
+    ],
+    "split": "train",
+    "reviewed": false,
+    "boxes": []
+  },
+  {
+    "image": "14_1_f004220.jpg",
+    "group": "14",
+    "source": "/home/abbas/Sigmoix AI Project/data/MERL_Shopping_Dataset/videos/14_1_crop.mp4",
+    "frame": 4220,
+    "time_seconds": 140.66666666666666,
+    "width": 920,
+    "height": 350,
+    "crop_xyxy": [
+      0,
+      330,
+      920,
+      680
+    ],
+    "split": "train",
+    "reviewed": false,
+    "boxes": []
+  },
+  {
+    "image": "14_1_f004458.jpg",
+    "group": "14",
+    "source": "/home/abbas/Sigmoix AI Project/data/MERL_Shopping_Dataset/videos/14_1_crop.mp4",
+    "frame": 4458,
+    "time_seconds": 148.6,
+    "width": 920,
+    "height": 350,
+    "crop_xyxy": [
+      0,
+      330,
+      920,
+      680
+    ],
+    "split": "train",
+    "reviewed": false,
+    "boxes": []
+  },
+  {
+    "image": "15_1_f000000.jpg",
+    "group": "15",
+    "source": "/home/abbas/Sigmoix AI Project/data/MERL_Shopping_Dataset/videos/15_1_crop.mp4",
+    "frame": 0,
+    "time_seconds": 0.0,
+    "width": 920,
+    "height": 350,
+    "crop_xyxy": [
+      0,
+      330,
+      920,
+      680
+    ],
+    "split": "train",
+    "reviewed": false,
+    "boxes": []
+  },
+  {
+    "image": "15_1_f001296.jpg",
+    "group": "15",
+    "source": "/home/abbas/Sigmoix AI Project/data/MERL_Shopping_Dataset/videos/15_1_crop.mp4",
+    "frame": 1296,
+    "time_seconds": 43.2,
+    "width": 920,
+    "height": 350,
+    "crop_xyxy": [
+      0,
+      330,
+      920,
+      680
+    ],
+    "split": "train",
+    "reviewed": false,
+    "boxes": []
+  },
+  {
+    "image": "15_1_f001330.jpg",
+    "group": "15",
+    "source": "/home/abbas/Sigmoix AI Project/data/MERL_Shopping_Dataset/videos/15_1_crop.mp4",
+    "frame": 1330,
+    "time_seconds": 44.333333333333336,
+    "width": 920,
+    "height": 350,
+    "crop_xyxy": [
+      0,
+      330,
+      920,
+      680
+    ],
+    "split": "train",
+    "reviewed": false,
+    "boxes": []
+  },
+  {
+    "image": "15_1_f001550.jpg",
+    "group": "15",
+    "source": "/home/abbas/Sigmoix AI Project/data/MERL_Shopping_Dataset/videos/15_1_crop.mp4",
+    "frame": 1550,
+    "time_seconds": 51.666666666666664,
+    "width": 920,
+    "height": 350,
+    "crop_xyxy": [
+      0,
+      330,
+      920,
+      680
+    ],
+    "split": "train",
+    "reviewed": false,
+    "boxes": []
+  },
+  {
+    "image": "15_1_f001821.jpg",
+    "group": "15",
+    "source": "/home/abbas/Sigmoix AI Project/data/MERL_Shopping_Dataset/videos/15_1_crop.mp4",
+    "frame": 1821,
+    "time_seconds": 60.7,
+    "width": 920,
+    "height": 350,
+    "crop_xyxy": [
+      0,
+      330,
+      920,
+      680
+    ],
+    "split": "train",
+    "reviewed": false,
+    "boxes": []
+  },
+  {
+    "image": "15_1_f002592.jpg",
+    "group": "15",
+    "source": "/home/abbas/Sigmoix AI Project/data/MERL_Shopping_Dataset/videos/15_1_crop.mp4",
+    "frame": 2592,
+    "time_seconds": 86.4,
+    "width": 920,
+    "height": 350,
+    "crop_xyxy": [
+      0,
+      330,
+      920,
+      680
+    ],
+    "split": "train",
+    "reviewed": false,
+    "boxes": []
+  },
+  {
+    "image": "15_1_f003889.jpg",
+    "group": "15",
+    "source": "/home/abbas/Sigmoix AI Project/data/MERL_Shopping_Dataset/videos/15_1_crop.mp4",
+    "frame": 3889,
+    "time_seconds": 129.63333333333333,
+    "width": 920,
+    "height": 350,
+    "crop_xyxy": [
+      0,
+      330,
+      920,
+      680
+    ],
+    "split": "train",
+    "reviewed": false,
+    "boxes": []
+  }
+]

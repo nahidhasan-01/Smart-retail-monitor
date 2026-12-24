@@ -1,0 +1,29 @@
+{
+  "prior_annotation_sha256": "8df969eed5b7c14d6fdea2d58dd9169b75a63c54e9706985cccbb9b53052ab92",
+  "prior_result_preserved": true,
+  "visual_error_review": [
+    "33_380: multiple hand predictions cluster on the grasping hand/packet; empty hand missed.",
+    "33_570 and33_675: duplicate/poorly localized hand boxes around packets; product class absent.",
+    "32_2490: extra hand box on held-object region.",
+    "33_480: hand boxes merge packet/hand extents; product count already uncertain.",
+    "34_2545: neither small packet nor hands detected."
+  ],
+  "excluded_prior_training": [
+    {
+      "subject": "20",
+      "frame": 1550,
+      "reason": "Overlapping bottle/pale-packet visible extents are ambiguous on re-review; remove from v2 joint training instead of redrawing unverified boxes."
+    },
+    {
+      "subject": "20",
+      "frame": 1600,
+      "reason": "Overlapping bottle/pale-packet visible extents are ambiguous on re-review; remove from v2 joint training instead of redrawing unverified boxes."
+    },
+    {
+      "subject": "20",
+      "frame": 1650,
+      "reason": "Overlapping bottle/pale-packet visible extents are ambiguous on re-review; remove from v2 joint training instead of redrawing unverified boxes."
+    }
+  ],
+  "method": "Versioned conservative exclusions only. Prior labels, weights and scores unchanged. No edits chosen using new-check predictions."
+}

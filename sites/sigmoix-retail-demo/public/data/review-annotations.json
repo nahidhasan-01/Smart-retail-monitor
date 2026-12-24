@@ -1,0 +1,274 @@
+{
+  "reviewer_kind": "AI",
+  "human_verified": false,
+  "coordinate_system": "1280x720 xyxy",
+  "frames": [
+    {
+      "frame": 0,
+      "person": [
+        [
+          558,
+          175,
+          688,
+          594
+        ]
+      ],
+      "shopping_basket": [
+        [
+          504,
+          317,
+          616,
+          425
+        ]
+      ],
+      "held_product": [],
+      "held_product_review": "accepted",
+      "note": "One fully visible shopper carries a red basket. Both visible hands have no separately held product; stocked shelves excluded."
+    },
+    {
+      "frame": 48,
+      "person": [
+        [
+          532,
+          182,
+          816,
+          720
+        ]
+      ],
+      "shopping_basket": [
+        [
+          464,
+          435,
+          660,
+          599
+        ]
+      ],
+      "held_product": [],
+      "held_product_review": "accepted",
+      "note": "Shopper reaches toward the right shelf with an empty hand; other hand is empty. Person lower legs are clipped by image edge."
+    },
+    {
+      "frame": 72,
+      "person": [
+        [
+          568,
+          185,
+          883,
+          720
+        ]
+      ],
+      "shopping_basket": [
+        [
+          491,
+          450,
+          699,
+          627
+        ]
+      ],
+      "held_product": [
+        [
+          852,
+          313,
+          924,
+          387
+        ]
+      ],
+      "held_product_review": "accepted",
+      "note": "One light-colored rectangular package is visibly grasped in the extended hand and withdrawn from the right shelf. Bounding box encloses the visible package; motion blur present."
+    },
+    {
+      "frame": 96,
+      "person": [
+        [
+          547,
+          197,
+          730,
+          720
+        ]
+      ],
+      "shopping_basket": [
+        [
+          487,
+          462,
+          693,
+          641
+        ]
+      ],
+      "held_product": [
+        [
+          689,
+          354,
+          772,
+          426
+        ]
+      ],
+      "held_product_review": "accepted",
+      "note": "One rectangular package is visibly held and inspected in front of the torso; basket handles and body included separately."
+    },
+    {
+      "frame": 120,
+      "person": [
+        [
+          527,
+          199,
+          718,
+          720
+        ]
+      ],
+      "shopping_basket": [
+        [
+          470,
+          444,
+          672,
+          617
+        ]
+      ],
+      "held_product": [],
+      "held_product_review": "uncertain",
+      "note": "Hand contacts a white package at the basket rim during placement. The package is heavily occluded by fingers/rim, and held-versus-released state and full visible bounds are uncertain. Exclude held_product class on this frame; empty list is not a negative label."
+    },
+    {
+      "frame": 144,
+      "person": [
+        [
+          509,
+          181,
+          700,
+          720
+        ]
+      ],
+      "shopping_basket": [
+        [
+          462,
+          394,
+          630,
+          558
+        ]
+      ],
+      "held_product": [],
+      "held_product_review": "accepted",
+      "note": "One hand carries basket handles and the other visible hand is empty. Visible product inside the basket is not a held product."
+    },
+    {
+      "frame": 168,
+      "person": [
+        [
+          357,
+          175,
+          634,
+          720
+        ]
+      ],
+      "shopping_basket": [
+        [
+          407,
+          377,
+          579,
+          522
+        ]
+      ],
+      "held_product": [],
+      "held_product_review": "uncertain",
+      "note": "Extended hand contacts a motion-blurred bottle at the left shelf. Separation from stocked bottles and product boundary are ambiguous in this still. Exclude held_product class on this frame; empty list is not a negative label."
+    },
+    {
+      "frame": 192,
+      "person": [
+        [
+          486,
+          181,
+          649,
+          710
+        ]
+      ],
+      "shopping_basket": [
+        [
+          424,
+          375,
+          590,
+          528
+        ]
+      ],
+      "held_product": [],
+      "held_product_review": "uncertain",
+      "note": "A bottle is visible at/inside the basket opening; a hand visibly grips the basket handle. Occlusion prevents reliable determination that the bottle is still held rather than resting inside. Exclude held_product class on this frame; empty list is not a negative label."
+    },
+    {
+      "frame": 216,
+      "person": [
+        [
+          532,
+          174,
+          705,
+          708
+        ]
+      ],
+      "shopping_basket": [
+        [
+          475,
+          355,
+          583,
+          501
+        ]
+      ],
+      "held_product": [],
+      "held_product_review": "accepted",
+      "note": "Shopper turns away carrying the basket. Visible bottles inside the basket are excluded from held_product; no separately held product is visible."
+    },
+    {
+      "frame": 239,
+      "person": [
+        [
+          559,
+          173,
+          714,
+          631
+        ]
+      ],
+      "shopping_basket": [
+        [
+          516,
+          320,
+          593,
+          430
+        ]
+      ],
+      "held_product": [],
+      "held_product_review": "accepted",
+      "note": "Shopper walks away with the basket partly occluded by the torso; box covers the visible basket body and handles. No separately held product visible."
+    },
+    {
+      "frame": 12,
+      "held_product": [],
+      "held_product_review": "accepted",
+      "note": "Both visible hands carry no retail product; one bent arm/hand is adjacent to the black basket handles. Explicit empty-hand/handle negative. Red basket, black handles and stocked shelves are background.",
+      "person_review": "not reviewed",
+      "shopping_basket_review": "not reviewed"
+    },
+    {
+      "frame": 24,
+      "held_product": [],
+      "held_product_review": "accepted",
+      "note": "Both visible hands carry no retail product; one bent arm/hand is adjacent to the black basket handles. Explicit empty-hand/handle negative. Red basket, black handles and stocked shelves are background.",
+      "person_review": "not reviewed",
+      "shopping_basket_review": "not reviewed"
+    },
+    {
+      "frame": 36,
+      "held_product": [],
+      "held_product_review": "accepted",
+      "note": "Both visible hands carry no retail product; one bent arm/hand is adjacent to the black basket handles. Explicit empty-hand/handle negative. Red basket, black handles and stocked shelves are background.",
+      "person_review": "not reviewed",
+      "shopping_basket_review": "not reviewed"
+    },
+    {
+      "frame": 204,
+      "held_product": [],
+      "held_product_review": "uncertain",
+      "note": "A visible hand passes immediately above/alongside the bottle cap inside the basket. The single frame does not establish whether fingertip contact is a remaining grasp or release. Exclude, not a negative.",
+      "person_review": "not reviewed",
+      "shopping_basket_review": "not reviewed"
+    }
+  ],
+  "scope": "Person/basket: original ten frames. Held products: original ten plus four additional reviewed frames. Same-clip training was used; provisional development references, not independent or human verified."
+}

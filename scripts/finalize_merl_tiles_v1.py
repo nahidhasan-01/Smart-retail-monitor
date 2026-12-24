@@ -1,0 +1,30 @@
+"""Create local review galleries without promoting a failed tile candidate."""
+import html,json,re
+from pathlib import Path
+from evaluate_merl_tiles_v1 import OUT,REVIEW,LABEL
+from run_real_store_videos import ROOT
+
+def table(report,cohort):
+ rows=''
+ for mode,name in [('full','Full frame'),('candidate','Full + detail crops')]:
+  s=report['results'][mode][cohort]
+  for kind in ('hands','products'):
+   r=s[kind];rows+=f'<tr><td>{name}</td><td>{kind}</td><td>{r["tp"]}</td><td>{r["fp"]}</td><td>{r["fn"]}</td></tr>'
+  small=s['small_products'];rows+=f'<tr><td>{name}</td><td>Small products</td><td>{small["matched"]}/{small["targets"]} matched</td><td>—</td><td>—</td></tr>'
+ return '<table><tr><th>Method</th><th>Class</th><th>TP</th><th>FP</th><th>FN</th></tr>'+rows+'</table>'
+
+def main():
+ report=json.loads((OUT/'report.json').read_text());verification=json.loads((OUT/'verification.json').read_text());render=json.loads((OUT/'render_report.json').read_text());labels=json.loads(LABEL.read_text())['rows']
+ if verification['status']!='passed':raise ValueError('Unverified outputs')
+ clips=''.join(f'<h2>Subject {v["subject"]}</h2><p>Raw frames {v["start_frame"]}–{v["end_frame"]}; {v["verified_frames"]} frames verified. Full frame left; crop candidate right.</p><video controls preload="metadata" width="1050" src="{v["file"]}"></video><p><a href="{v["subject"]}_detections.csv">Raw-coordinate predictions with crop provenance</a></p>' for v in render['videos'])
+ checks=''.join(f'<article><h3>S{r["subject"]} frame{r["frame"]}</h3><p>Hands complete {r["hand_complete"]}; products complete {r["product_complete"]}. {html.escape(r["note"])}</p><img loading="lazy" src="full/{r["subject"]}_{r["frame"]:06}.jpg"><img loading="lazy" src="candidate/{r["subject"]}_{r["frame"]:06}.jpg"></article>' for r in labels)
+ full_ms=1000*report['timing']['full_seconds']['median_seconds'];candidate_ms=1000*report['timing']['candidate_total_seconds']['median_seconds']
+ (OUT/'index.html').write_text(f'<!doctype html><meta charset="utf-8"><title>MERL high-detail crop inference comparison</title><style>body{{font:17px system-ui;background:#17202b;color:#eee;max-width:1100px;margin:25px auto}}img{{width:49%;max-width:100%}}video{{max-width:100%}}a{{color:#8cd0ff}}td,th{{padding:8px;border:1px solid #789}}article{{border-top:1px solid #789;padding-top:15px}}</style><h1>High-detail crop inference experiment</h1><p><strong>New check: small-product matches remain1/9; product false detections increase3→7.</strong> The relative development gate failed. Model weights and default pipeline remain unchanged. No model was retrained.</p><p>Fixed V2 joint detector, same confidence/matching settings. Full pass plus four overlapping512px crops; class-aware duplicate merging and internal-edge fragment rejection. New AI-reviewed subjects23/30/31 are excluded from joint training. Not human-verified or independent final accuracy.</p><h2>New check — primary result</h2>{table(report,"new_check")}<p>36 reviewed frames;12 hand-complete images with15 targets;20 product-complete images with18 targets. Nine small-product appearances, with correlated adjacent frames; not nine independent events.</p><h2>Older development regression — secondary only</h2>{table(report,"prior_development_regression")}<p>The older set recovers more small products but adds false detections, including5 on product-negative frames. It does not replace the failed primary result.</p><h2>Cost</h2><p>Median warmed CPU inference: {full_ms:.1f}ms full frame versus {candidate_ms:.1f}ms combined ({report["median_latency_ratio"]:.1f}×). Measured on69 review images with4 CPU threads, excluding image IO/plotting; not an end-to-end speed guarantee.</p><p><a href="report.json">Frozen results and timing</a> · <a href="plan.json">Frozen plan</a> · <a href="verification.json">Verification</a> · <a href="prediction_details.json">Candidates, rejected fragments and merged duplicates</a> · <a href="../merl_tile_review_v1/index.html">Raw annotation review</a> · <a href="../../docs/merl-tiles-v1.md">Method and decision</a></p>{clips}<h2>New check images</h2><p>Yellow outlines appear only for complete, scored classes. Uncertain proposals are not counted as negatives.</p>{checks}')
+ gallery=''.join(f'<article><h2>S{r["subject"]} frame{r["frame"]}</h2><img loading="lazy" src="annotated/{Path(r["image"]).name}"><p>{html.escape(r["note"])}</p><p>Complete hand labels {r["hand_complete"]}; complete product labels {r["product_complete"]}. <a href="{r["image"]}">Raw</a></p></article>' for r in labels)
+ (REVIEW/'index.html').write_text('<!doctype html><meta charset="utf-8"><title>MERL raw tile-study review</title><style>body{font:17px system-ui;background:#17202b;color:#eee;max-width:1050px;margin:auto}img{max-width:100%}a{color:#8cd0ff}article{border-top:1px solid #789;padding:20px}</style><h1>Tile-study annotation review</h1><p>36 raw frames individually AI-reviewed before inference. All subjects23/30/31 and all their sessions are excluded from the joint model’s training. Approximate visible boxes, no human verification or hidden contact/release labels. Six adjacent enriched frames are correlated.</p><p><a href="../../scripts/annotations/merl_tile_review_v1.json">Frozen annotations</a> · <a href="samples.json">Prediction-free selection/provenance</a></p>'+gallery)
+ (OUT/'decision.json').write_text(json.dumps(dict(status='relative_development_gate_failed',use_detail_crops_by_default=False,default_changed=False,weights_changed=False,model_retrained=False,reason='New small-product recovery unchanged; false detections increase and warmed CPU inference is about6x slower. Crop inference alone is insufficient with this checkpoint. Older-set recall gain does not establish transfer to new sequences.'),indent=2))
+ for folder in (OUT,REVIEW):
+  for href in re.findall(r'(?:href|src)="([^"]+)"',(folder/'index.html').read_text()):
+   if not href.startswith(('http:','https:')) and not (folder/href).exists():raise ValueError(f'Broken gallery link {href}')
+ print('Local comparison and annotation galleries written; defaults unchanged.')
+if __name__=='__main__':main()

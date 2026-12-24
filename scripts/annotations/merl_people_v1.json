@@ -1,0 +1,479 @@
+{
+  "reviewer_kind": "AI",
+  "reviewer": "Codex",
+  "human_verified": false,
+  "rows": [
+    {
+      "index": 0,
+      "boxes": [],
+      "excluded": true,
+      "note": "Exposure flash excluded"
+    },
+    {
+      "index": 1,
+      "boxes": [
+        [
+          572,
+          354,
+          830,
+          680
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 2,
+      "boxes": [
+        [
+          581,
+          314,
+          705,
+          569
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 3,
+      "boxes": [],
+      "excluded": true,
+      "note": "Shoe-only border sliver: uncertain person extent; excluded"
+    },
+    {
+      "index": 4,
+      "boxes": [
+        [
+          532,
+          380,
+          760,
+          626
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 5,
+      "boxes": [
+        [
+          603,
+          344,
+          840,
+          585
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 6,
+      "boxes": [],
+      "excluded": true,
+      "note": "Exposure flash excluded"
+    },
+    {
+      "index": 7,
+      "boxes": [
+        [
+          522,
+          369,
+          675,
+          576
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 8,
+      "boxes": [
+        [
+          542,
+          389,
+          691,
+          605
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 9,
+      "boxes": [
+        [
+          222,
+          343,
+          480,
+          523
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 10,
+      "boxes": [
+        [
+          366,
+          359,
+          528,
+          597
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 11,
+      "boxes": [
+        [
+          524,
+          432,
+          761,
+          680
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 12,
+      "boxes": [],
+      "excluded": true,
+      "note": "Exposure flash excluded"
+    },
+    {
+      "index": 13,
+      "boxes": [
+        [
+          344,
+          226,
+          549,
+          533
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 14,
+      "boxes": [
+        [
+          323,
+          390,
+          501,
+          569
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 15,
+      "boxes": [
+        [
+          228,
+          576,
+          403,
+          680
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 16,
+      "boxes": [
+        [
+          249,
+          280,
+          486,
+          519
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 17,
+      "boxes": [
+        [
+          311,
+          282,
+          506,
+          489
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 18,
+      "boxes": [],
+      "excluded": false,
+      "note": "Reviewed empty scene"
+    },
+    {
+      "index": 19,
+      "boxes": [
+        [
+          559,
+          350,
+          702,
+          526
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 20,
+      "boxes": [
+        [
+          357,
+          359,
+          494,
+          491
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 21,
+      "boxes": [
+        [
+          361,
+          309,
+          478,
+          495
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 22,
+      "boxes": [
+        [
+          496,
+          349,
+          606,
+          491
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 23,
+      "boxes": [
+        [
+          620,
+          439,
+          886,
+          625
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 24,
+      "boxes": [
+        [
+          365,
+          268,
+          525,
+          505
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 25,
+      "boxes": [
+        [
+          507,
+          272,
+          655,
+          553
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 26,
+      "boxes": [
+        [
+          610,
+          294,
+          861,
+          497
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 27,
+      "boxes": [
+        [
+          559,
+          268,
+          806,
+          519
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 28,
+      "boxes": [
+        [
+          230,
+          262,
+          492,
+          487
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 29,
+      "boxes": [
+        [
+          578,
+          310,
+          672,
+          499
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 30,
+      "boxes": [
+        [
+          365,
+          426,
+          531,
+          680
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 31,
+      "boxes": [
+        [
+          264,
+          280,
+          462,
+          485
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 32,
+      "boxes": [
+        [
+          520,
+          353,
+          724,
+          562
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 33,
+      "boxes": [
+        [
+          393,
+          248,
+          554,
+          485
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 34,
+      "boxes": [
+        [
+          281,
+          325,
+          492,
+          494
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 35,
+      "boxes": [
+        [
+          458,
+          277,
+          618,
+          527
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 36,
+      "boxes": [
+        [
+          196,
+          399,
+          454,
+          632
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 37,
+      "boxes": [
+        [
+          520,
+          394,
+          689,
+          583
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    },
+    {
+      "index": 38,
+      "boxes": [
+        [
+          394,
+          369,
+          561,
+          587
+        ]
+      ],
+      "excluded": false,
+      "note": "Full visible person extent including visible hands/feet; no inferred hidden body; held product itself excluded from person target"
+    }
+  ]
+}

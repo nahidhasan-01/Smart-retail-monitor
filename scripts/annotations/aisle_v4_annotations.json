@@ -1,0 +1,1720 @@
+{
+  "policy": "Individual visible carried products in aisle ROI. Raw frames only; no model-generated boxes. AI annotations require independent audit.",
+  "reserved_groups": [
+    "16",
+    "20",
+    "25"
+  ],
+  "rows": [
+    {
+      "index": 0,
+      "group": "22",
+      "split": "train",
+      "frame": 0,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 0.0,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 1,
+      "group": "22",
+      "split": "train",
+      "frame": 293,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 9.766666666666667,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "No clearly visible product in ROI"
+    },
+    {
+      "index": 2,
+      "group": "22",
+      "split": "train",
+      "frame": 461,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 15.366666666666667,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 3,
+      "group": "22",
+      "split": "train",
+      "frame": 599,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 19.966666666666665,
+      "boxes_xyxy": [
+        [
+          509,
+          65,
+          526,
+          91
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents"
+    },
+    {
+      "index": 4,
+      "group": "22",
+      "split": "train",
+      "frame": 627,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 20.9,
+      "boxes_xyxy": [
+        [
+          508,
+          56,
+          526,
+          85
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents"
+    },
+    {
+      "index": 5,
+      "group": "22",
+      "split": "train",
+      "frame": 771,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 25.7,
+      "boxes_xyxy": [
+        [
+          476,
+          74,
+          499,
+          112
+        ],
+        [
+          525,
+          74,
+          544,
+          117
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents",
+      "example_type": "two separately visible items"
+    },
+    {
+      "index": 6,
+      "group": "22",
+      "split": "train",
+      "frame": 1046,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 34.86666666666667,
+      "boxes_xyxy": [
+        [
+          536,
+          21,
+          569,
+          72
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents"
+    },
+    {
+      "index": 7,
+      "group": "22",
+      "split": "train",
+      "frame": 1255,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 41.833333333333336,
+      "boxes_xyxy": [
+        [
+          543,
+          21,
+          576,
+          58
+        ],
+        [
+          605,
+          12,
+          634,
+          45
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents",
+      "example_type": "two separately visible items"
+    },
+    {
+      "index": 8,
+      "group": "22",
+      "split": "train",
+      "frame": 1284,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 42.8,
+      "boxes_xyxy": [
+        [
+          539,
+          18,
+          575,
+          62
+        ],
+        [
+          605,
+          16,
+          634,
+          46
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents",
+      "example_type": "two separately visible items"
+    },
+    {
+      "index": 9,
+      "group": "22",
+      "split": "train",
+      "frame": 1846,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 61.53333333333333,
+      "boxes_xyxy": [
+        [
+          621,
+          24,
+          663,
+          88
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents"
+    },
+    {
+      "index": 10,
+      "group": "22",
+      "split": "train",
+      "frame": 1883,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 62.766666666666666,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 11,
+      "group": "22",
+      "split": "train",
+      "frame": 1975,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 65.83333333333333,
+      "boxes_xyxy": [
+        [
+          630,
+          17,
+          672,
+          78
+        ],
+        [
+          693,
+          22,
+          732,
+          60
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents",
+      "example_type": "two separately visible items"
+    },
+    {
+      "index": 12,
+      "group": "22",
+      "split": "train",
+      "frame": 2510,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 83.66666666666667,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 13,
+      "group": "22",
+      "split": "train",
+      "frame": 2645,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 88.16666666666667,
+      "boxes_xyxy": [
+        [
+          494,
+          63,
+          522,
+          85
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents"
+    },
+    {
+      "index": 14,
+      "group": "22",
+      "split": "train",
+      "frame": 2745,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 91.5,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 15,
+      "group": "22",
+      "split": "train",
+      "frame": 2847,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 94.9,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 16,
+      "group": "22",
+      "split": "train",
+      "frame": 3024,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 100.8,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 17,
+      "group": "22",
+      "split": "train",
+      "frame": 3138,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 104.6,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 18,
+      "group": "22",
+      "split": "train",
+      "frame": 3242,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 108.06666666666666,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 19,
+      "group": "22",
+      "split": "train",
+      "frame": 3519,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 117.3,
+      "boxes_xyxy": [
+        [
+          570,
+          73,
+          618,
+          143
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents"
+    },
+    {
+      "index": 20,
+      "group": "22",
+      "split": "train",
+      "frame": 3766,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 125.53333333333333,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 21,
+      "group": "22",
+      "split": "train",
+      "frame": 3843,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 128.1,
+      "boxes_xyxy": [
+        [
+          601,
+          3,
+          650,
+          69
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents"
+    },
+    {
+      "index": 22,
+      "group": "22",
+      "split": "train",
+      "frame": 4043,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 134.76666666666668,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 23,
+      "group": "22",
+      "split": "train",
+      "frame": 4394,
+      "source": "data/MERL_Shopping_Dataset/videos/22_1_crop.mp4",
+      "time_seconds": 146.46666666666667,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 24,
+      "group": "23",
+      "split": "train",
+      "frame": 0,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 0.0,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 25,
+      "group": "23",
+      "split": "train",
+      "frame": 305,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 10.166666666666666,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "No clearly visible product in ROI"
+    },
+    {
+      "index": 26,
+      "group": "23",
+      "split": "train",
+      "frame": 589,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 19.633333333333333,
+      "boxes_xyxy": [
+        [
+          630,
+          14,
+          670,
+          69
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents"
+    },
+    {
+      "index": 27,
+      "group": "23",
+      "split": "train",
+      "frame": 597,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 19.9,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 28,
+      "group": "23",
+      "split": "train",
+      "frame": 847,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 28.233333333333334,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "No clearly visible product in ROI"
+    },
+    {
+      "index": 29,
+      "group": "23",
+      "split": "train",
+      "frame": 1167,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 38.9,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 30,
+      "group": "23",
+      "split": "train",
+      "frame": 1195,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 39.833333333333336,
+      "boxes_xyxy": [
+        [
+          629,
+          0,
+          670,
+          53
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents"
+    },
+    {
+      "index": 31,
+      "group": "23",
+      "split": "train",
+      "frame": 1356,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 45.2,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 32,
+      "group": "23",
+      "split": "train",
+      "frame": 1660,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 55.333333333333336,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 33,
+      "group": "23",
+      "split": "train",
+      "frame": 1793,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 59.766666666666666,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 34,
+      "group": "23",
+      "split": "train",
+      "frame": 2217,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 73.9,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 35,
+      "group": "23",
+      "split": "train",
+      "frame": 2250,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 75.0,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 36,
+      "group": "23",
+      "split": "train",
+      "frame": 2332,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 77.73333333333333,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 37,
+      "group": "23",
+      "split": "train",
+      "frame": 2391,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 79.7,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 38,
+      "group": "23",
+      "split": "train",
+      "frame": 2466,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 82.2,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "No clearly visible product in ROI"
+    },
+    {
+      "index": 39,
+      "group": "23",
+      "split": "train",
+      "frame": 2671,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 89.03333333333333,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 40,
+      "group": "23",
+      "split": "train",
+      "frame": 2887,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 96.23333333333333,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 41,
+      "group": "23",
+      "split": "train",
+      "frame": 2989,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 99.63333333333334,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 42,
+      "group": "23",
+      "split": "train",
+      "frame": 3103,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 103.43333333333334,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 43,
+      "group": "23",
+      "split": "train",
+      "frame": 3343,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 111.43333333333334,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 44,
+      "group": "23",
+      "split": "train",
+      "frame": 3574,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 119.13333333333334,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 45,
+      "group": "23",
+      "split": "train",
+      "frame": 3587,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 119.56666666666666,
+      "boxes_xyxy": [
+        [
+          649,
+          66,
+          681,
+          115
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents"
+    },
+    {
+      "index": 46,
+      "group": "23",
+      "split": "train",
+      "frame": 3891,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 129.7,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 47,
+      "group": "23",
+      "split": "train",
+      "frame": 4185,
+      "source": "data/MERL_Shopping_Dataset/videos/23_1_crop.mp4",
+      "time_seconds": 139.5,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 48,
+      "group": "24",
+      "split": "val",
+      "frame": 0,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 0.0,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 49,
+      "group": "24",
+      "split": "val",
+      "frame": 400,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 13.333333333333334,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "No clearly visible product in ROI"
+    },
+    {
+      "index": 50,
+      "group": "24",
+      "split": "val",
+      "frame": 603,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 20.1,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "No clearly visible product in ROI"
+    },
+    {
+      "index": 51,
+      "group": "24",
+      "split": "val",
+      "frame": 784,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 26.133333333333333,
+      "boxes_xyxy": [
+        [
+          617,
+          87,
+          646,
+          116
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents"
+    },
+    {
+      "index": 52,
+      "group": "24",
+      "split": "val",
+      "frame": 1207,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 40.233333333333334,
+      "boxes_xyxy": [
+        [
+          631,
+          94,
+          734,
+          155
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents"
+    },
+    {
+      "index": 53,
+      "group": "24",
+      "split": "val",
+      "frame": 1310,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 43.666666666666664,
+      "boxes_xyxy": [
+        [
+          639,
+          54,
+          752,
+          167
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents"
+    },
+    {
+      "index": 54,
+      "group": "24",
+      "split": "val",
+      "frame": 1616,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 53.86666666666667,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 55,
+      "group": "24",
+      "split": "val",
+      "frame": 1811,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 60.36666666666667,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "No clearly visible product in ROI"
+    },
+    {
+      "index": 56,
+      "group": "24",
+      "split": "val",
+      "frame": 1853,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 61.766666666666666,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 57,
+      "group": "24",
+      "split": "val",
+      "frame": 2233,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 74.43333333333334,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 58,
+      "group": "24",
+      "split": "val",
+      "frame": 2386,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 79.53333333333333,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 59,
+      "group": "24",
+      "split": "val",
+      "frame": 2415,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 80.5,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "No clearly visible product in ROI"
+    },
+    {
+      "index": 60,
+      "group": "24",
+      "split": "val",
+      "frame": 2483,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 82.76666666666667,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 61,
+      "group": "24",
+      "split": "val",
+      "frame": 2590,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 86.33333333333333,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 62,
+      "group": "24",
+      "split": "val",
+      "frame": 2646,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 88.2,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 63,
+      "group": "24",
+      "split": "val",
+      "frame": 2843,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 94.76666666666667,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 64,
+      "group": "24",
+      "split": "val",
+      "frame": 3019,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 100.63333333333334,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 65,
+      "group": "24",
+      "split": "val",
+      "frame": 3034,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 101.13333333333334,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 66,
+      "group": "24",
+      "split": "val",
+      "frame": 3161,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 105.36666666666666,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "No clearly visible product in ROI"
+    },
+    {
+      "index": 67,
+      "group": "24",
+      "split": "val",
+      "frame": 3361,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 112.03333333333333,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 68,
+      "group": "24",
+      "split": "val",
+      "frame": 3541,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 118.03333333333333,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 69,
+      "group": "24",
+      "split": "val",
+      "frame": 3623,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 120.76666666666667,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 70,
+      "group": "24",
+      "split": "val",
+      "frame": 3782,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 126.06666666666666,
+      "boxes_xyxy": [
+        [
+          427,
+          102,
+          446,
+          131
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents"
+    },
+    {
+      "index": 71,
+      "group": "24",
+      "split": "val",
+      "frame": 4227,
+      "source": "data/MERL_Shopping_Dataset/videos/24_1_crop.mp4",
+      "time_seconds": 140.9,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 72,
+      "group": "26",
+      "split": "train",
+      "frame": 0,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 0.0,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "No clearly visible product in ROI"
+    },
+    {
+      "index": 73,
+      "group": "26",
+      "split": "train",
+      "frame": 300,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 10.0,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 74,
+      "group": "26",
+      "split": "train",
+      "frame": 600,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 20.0,
+      "boxes_xyxy": [
+        [
+          579,
+          0,
+          628,
+          55
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents"
+    },
+    {
+      "index": 75,
+      "group": "26",
+      "split": "train",
+      "frame": 900,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 30.0,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 76,
+      "group": "26",
+      "split": "train",
+      "frame": 1201,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 40.03333333333333,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 77,
+      "group": "26",
+      "split": "train",
+      "frame": 1501,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 50.03333333333333,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 78,
+      "group": "26",
+      "split": "train",
+      "frame": 1801,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 60.03333333333333,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 79,
+      "group": "26",
+      "split": "train",
+      "frame": 2101,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 70.03333333333333,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 80,
+      "group": "26",
+      "split": "train",
+      "frame": 2402,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 80.06666666666666,
+      "boxes_xyxy": [
+        [
+          382,
+          48,
+          402,
+          87
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents",
+      "example_type": "bottle; nearby frames are correlated"
+    },
+    {
+      "index": 81,
+      "group": "26",
+      "split": "train",
+      "frame": 2702,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 90.06666666666666,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 82,
+      "group": "26",
+      "split": "train",
+      "frame": 3002,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 100.06666666666666,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 83,
+      "group": "26",
+      "split": "train",
+      "frame": 3302,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 110.06666666666666,
+      "boxes_xyxy": [
+        [
+          568,
+          5,
+          586,
+          37
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents"
+    },
+    {
+      "index": 84,
+      "group": "26",
+      "split": "train",
+      "frame": 3603,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 120.1,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 85,
+      "group": "26",
+      "split": "train",
+      "frame": 3903,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 130.1,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 86,
+      "group": "26",
+      "split": "train",
+      "frame": 4203,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 140.1,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 87,
+      "group": "26",
+      "split": "train",
+      "frame": 4504,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 150.13333333333333,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 88,
+      "group": "27",
+      "split": "train",
+      "frame": 0,
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "time_seconds": 0.0,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 89,
+      "group": "27",
+      "split": "train",
+      "frame": 270,
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "time_seconds": 9.0,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 90,
+      "group": "27",
+      "split": "train",
+      "frame": 541,
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "time_seconds": 18.033333333333335,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "No clearly visible product in ROI"
+    },
+    {
+      "index": 91,
+      "group": "27",
+      "split": "train",
+      "frame": 812,
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "time_seconds": 27.066666666666666,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 92,
+      "group": "27",
+      "split": "train",
+      "frame": 1083,
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "time_seconds": 36.1,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 93,
+      "group": "27",
+      "split": "train",
+      "frame": 1354,
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "time_seconds": 45.13333333333333,
+      "boxes_xyxy": [
+        [
+          679,
+          0,
+          712,
+          38
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents"
+    },
+    {
+      "index": 94,
+      "group": "27",
+      "split": "train",
+      "frame": 1624,
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "time_seconds": 54.13333333333333,
+      "boxes_xyxy": [
+        [
+          686,
+          0,
+          745,
+          58
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents"
+    },
+    {
+      "index": 95,
+      "group": "27",
+      "split": "train",
+      "frame": 1895,
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "time_seconds": 63.166666666666664,
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "No clearly visible product in ROI"
+    },
+    {
+      "index": 96,
+      "group": "27",
+      "split": "train",
+      "frame": 2166,
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "time_seconds": 72.2,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 97,
+      "group": "27",
+      "split": "train",
+      "frame": 2437,
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "time_seconds": 81.23333333333333,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 98,
+      "group": "27",
+      "split": "train",
+      "frame": 2708,
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "time_seconds": 90.26666666666667,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 99,
+      "group": "27",
+      "split": "train",
+      "frame": 2978,
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "time_seconds": 99.26666666666667,
+      "boxes_xyxy": [
+        [
+          579,
+          0,
+          638,
+          60
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents"
+    },
+    {
+      "index": 100,
+      "group": "27",
+      "split": "train",
+      "frame": 3249,
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "time_seconds": 108.3,
+      "boxes_xyxy": [
+        [
+          587,
+          0,
+          623,
+          28
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents"
+    },
+    {
+      "index": 101,
+      "group": "27",
+      "split": "train",
+      "frame": 3520,
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "time_seconds": 117.33333333333333,
+      "boxes_xyxy": [
+        [
+          578,
+          0,
+          628,
+          50
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents"
+    },
+    {
+      "index": 102,
+      "group": "27",
+      "split": "train",
+      "frame": 3791,
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "time_seconds": 126.36666666666666,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 103,
+      "group": "27",
+      "split": "train",
+      "frame": 4062,
+      "source": "data/MERL_Shopping_Dataset/videos/27_1_crop.mp4",
+      "time_seconds": 135.4,
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 104,
+      "group": "26",
+      "split": "train",
+      "frame": 2250,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 75.0,
+      "sampling_note": "Correlated bottle-sequence training frames, not independent examples",
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "No clearly visible product in ROI"
+    },
+    {
+      "index": 105,
+      "group": "26",
+      "split": "train",
+      "frame": 2290,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 76.33333333333333,
+      "sampling_note": "Correlated bottle-sequence training frames, not independent examples",
+      "boxes_xyxy": [],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "No clearly visible product in ROI"
+    },
+    {
+      "index": 106,
+      "group": "26",
+      "split": "train",
+      "frame": 2330,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 77.66666666666667,
+      "sampling_note": "Correlated bottle-sequence training frames, not independent examples",
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 107,
+      "group": "26",
+      "split": "train",
+      "frame": 2370,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 79.0,
+      "sampling_note": "Correlated bottle-sequence training frames, not independent examples",
+      "boxes_xyxy": [
+        [
+          381,
+          30,
+          402,
+          81
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents",
+      "example_type": "bottle; nearby frames are correlated"
+    },
+    {
+      "index": 108,
+      "group": "26",
+      "split": "train",
+      "frame": 2440,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 81.33333333333333,
+      "sampling_note": "Correlated bottle-sequence training frames, not independent examples",
+      "boxes_xyxy": [
+        [
+          384,
+          43,
+          404,
+          86
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents",
+      "example_type": "bottle; nearby frames are correlated"
+    },
+    {
+      "index": 109,
+      "group": "26",
+      "split": "train",
+      "frame": 2480,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 82.66666666666667,
+      "sampling_note": "Correlated bottle-sequence training frames, not independent examples",
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 110,
+      "group": "26",
+      "split": "train",
+      "frame": 2520,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 84.0,
+      "sampling_note": "Correlated bottle-sequence training frames, not independent examples",
+      "boxes_xyxy": [],
+      "reviewed": false,
+      "reviewer": null,
+      "excluded": true,
+      "note": "Not retained: exposure flash, ambiguous extent, motion blur, or redundant candidate; not a reviewed negative"
+    },
+    {
+      "index": 111,
+      "group": "26",
+      "split": "train",
+      "frame": 2560,
+      "source": "data/MERL_Shopping_Dataset/videos/26_1_crop.mp4",
+      "time_seconds": 85.33333333333333,
+      "sampling_note": "Correlated bottle-sequence training frames, not independent examples",
+      "boxes_xyxy": [
+        [
+          399,
+          29,
+          427,
+          64
+        ]
+      ],
+      "reviewed": true,
+      "reviewer": "Codex raw-frame visual review; independent human audit pending",
+      "excluded": false,
+      "note": "Visible individual products; exclude hands and hidden extents",
+      "example_type": "bottle; nearby frames are correlated"
+    }
+  ],
+  "inherited_audit": {
+    "images": [
+      "10_1_f002650.jpg",
+      "10_1_f002716.jpg",
+      "10_1_f003059.jpg",
+      "10_1_f003232.jpg",
+      "10_1_f003252.jpg"
+    ],
+    "method": "Raw frames +/-20 inspected as hand-region enlargements",
+    "result": "Visible packages confirmed. Retained inherited boxes. This is a targeted audit, not an independent audit of all labels."
+  }
+}

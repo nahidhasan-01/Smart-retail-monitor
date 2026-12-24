@@ -1,0 +1,48 @@
+{
+  "schema_version": 2,
+  "profile": "sigmoix-upload-v2-placement-review",
+  "weights": {
+    "person": {
+      "path": "yolo11n.pt",
+      "sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1"
+    },
+    "held_product": {
+      "path": "outputs/experiments/hand_handle_correction_v1/training/weights/last.pt",
+      "sha256": "f1ec7435360942875bcf26cb93ebd61bc8c178c4f4ce2a18d18939318b56cf11"
+    },
+    "shopping_basket": {
+      "path": "outputs/experiments/shopping_baskets_v1/training/weights/last.pt",
+      "sha256": "3a549d3e878c8812a3a7031fa21d317f10c014bf4ad8636f527080f7a8d09fb2"
+    },
+    "pose": {
+      "path": "yolo11n-pose.pt",
+      "sha256": "869e83fcdffdc7371fa4e34cd8e51c838cc729571d1635e5141e3075e9319dc0"
+    }
+  },
+  "postprocessor": "scripts/product_nested_duplicates_v1.py",
+  "postprocessor_sha256": "c707aacb98fc87746416459b5c841aad867bdc9c4e782d76ba9aad0ee22df9db",
+  "confidence": 0.25,
+  "person_imgsz": 640,
+  "product_imgsz": 480,
+  "basket_imgsz": 640,
+  "nms_iou": 0.5,
+  "basket_nms_iou": 0.45,
+  "normalization_fps": 24,
+  "max_seconds": 300,
+  "max_bytes": 1000000000,
+  "max_dimension": 1920,
+  "experimental": true,
+  "ownership": false,
+  "placement": false,
+  "alerts": false,
+  "max_result_bytes": 100000000,
+  "placement_review": {
+    "enabled": true,
+    "sample_stride": 3,
+    "policy_path": "scripts/placement_events_v1.py",
+    "policy_sha256": "e843dfd962b334607196386f21de335f33c7644b59020d7705ebf035809d1be9",
+    "operational_alerts_validated": false,
+    "clip_before_seconds": 3,
+    "clip_after_seconds": 2
+  }
+}

@@ -1,0 +1,4926 @@
+{
+  "scope": "Target-item continuity labels for three single-shopper short windows, not exhaustive scene detection truth. AI review, not human certified.27 manual keyframes; intermediate proposals visually checked and uncertainty adjudicated before new tracking inference.",
+  "rows": [
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2500,
+      "image": "32_002500.jpg",
+      "image_sha256": "7fbeacfd7272e8bce4ca939b6ef37e0975c443bf61fa86480a2ca78f44edebed",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            346,
+            338,
+            515,
+            547
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            420,
+            383,
+            451,
+            420
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2501,
+      "image": "32_002501.jpg",
+      "image_sha256": "2944260fc1fdce04702e8e1a6dbde74d63422dca6c11f6fc7f9a96f4493c2d2a",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            346,
+            338,
+            515,
+            547
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            420,
+            383,
+            450,
+            420
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2502,
+      "image": "32_002502.jpg",
+      "image_sha256": "0f58e5a1827adaa8b7703513bee0d63b5ed0242fad8215cd461e9393b40cd262",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            347,
+            338,
+            515,
+            546
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            420,
+            383,
+            449,
+            420
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2503,
+      "image": "32_002503.jpg",
+      "image_sha256": "8094d64b536dbd061c66dd6032e594a303ab68b9bc21887cf01dd2da8dbfe18c",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            347,
+            338,
+            515,
+            546
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            420,
+            382,
+            449,
+            419
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2504,
+      "image": "32_002504.jpg",
+      "image_sha256": "dbfc867e29a65b2928a7c511d4c6fe1dd79801ea70e8373e23d19ea272fba2b2",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            348,
+            338,
+            515,
+            545
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            420,
+            382,
+            448,
+            419
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2505,
+      "image": "32_002505.jpg",
+      "image_sha256": "a849f3d39a9ab33870be5f9dfb104212feb64245283acb95302ea0e10208a530",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            348,
+            338,
+            515,
+            545
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            420,
+            382,
+            447,
+            419
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2506,
+      "image": "32_002506.jpg",
+      "image_sha256": "61ef7348605cfc2aaaea5d66410337ae2bbc7c03b91d629b11bcc1aaced2f81e",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            349,
+            338,
+            515,
+            543
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            420,
+            380,
+            447,
+            419
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2507,
+      "image": "32_002507.jpg",
+      "image_sha256": "9f6ec4afdb6db809b1b5fac9b92d207277ad66678ecc920c6b86a5ddcb429c61",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            349,
+            338,
+            515,
+            542
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            420,
+            379,
+            447,
+            419
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2508,
+      "image": "32_002508.jpg",
+      "image_sha256": "28a829314b43da2f4a16d231e68470c623efacd50e32ad74d6aef4d7a2a4216a",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            350,
+            337,
+            516,
+            540
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            420,
+            377,
+            446,
+            418
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2509,
+      "image": "32_002509.jpg",
+      "image_sha256": "10e6689542d94822d26c55728f76cbc2a0752f6b4c75f28ed23708744bdb7dde",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            350,
+            337,
+            516,
+            539
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            420,
+            376,
+            446,
+            418
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2510,
+      "image": "32_002510.jpg",
+      "image_sha256": "96a37398a736d35db84f20d2bc1db933888fb44c5ae2bf735f0bf5d0193baf14",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            351,
+            337,
+            516,
+            537
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            420,
+            374,
+            446,
+            418
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2511,
+      "image": "32_002511.jpg",
+      "image_sha256": "6836f1a609161ac24c7a3fc3f85989e17c64a4040af033e523f3ef305b4cb05d",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            352,
+            337,
+            517,
+            534
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            420,
+            372,
+            446,
+            415
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2512,
+      "image": "32_002512.jpg",
+      "image_sha256": "a39eb709649fadcaec6f91f234347d25650124a3b2b398a972351c8e05ca160d",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            353,
+            337,
+            518,
+            531
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            420,
+            369,
+            446,
+            412
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2513,
+      "image": "32_002513.jpg",
+      "image_sha256": "30405ddf95ba5a06735409ff265b695d65d1c4da95c3ecedf5bbbc23824edf17",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            354,
+            337,
+            518,
+            529
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            420,
+            367,
+            447,
+            410
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2514,
+      "image": "32_002514.jpg",
+      "image_sha256": "5967d5ebb12ceb80946906c61c588b3a42b689649e5b761930b137833c600ebd",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            355,
+            337,
+            519,
+            526
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            420,
+            364,
+            447,
+            407
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2515,
+      "image": "32_002515.jpg",
+      "image_sha256": "ccef9c0f57884cd15679ebf14ee9da9c085e9aef38644a95f5df26346b4e0137",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            356,
+            337,
+            520,
+            523
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            420,
+            362,
+            447,
+            404
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2516,
+      "image": "32_002516.jpg",
+      "image_sha256": "c34e7463c7e20f26623ef5686a9df2044afd168537a14752cfa8aea6a90074ff",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            356,
+            338,
+            520,
+            521
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            420,
+            360,
+            447,
+            403
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2517,
+      "image": "32_002517.jpg",
+      "image_sha256": "afa16b5d0814b233e4ccc274daf7d75b797f1d5e8a386e6f4d04638e4023c9e2",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            356,
+            339,
+            519,
+            519
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            420,
+            358,
+            447,
+            401
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2518,
+      "image": "32_002518.jpg",
+      "image_sha256": "19b7edd7f912b6665133e6a56f7468cb1f9d05b9db0f654fe6b4f98750d111a0",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            357,
+            339,
+            519,
+            518
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            419,
+            356,
+            446,
+            400
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2519,
+      "image": "32_002519.jpg",
+      "image_sha256": "fb509e0f3879ccf1a9765f6348b72fe49bae257ccf723bcfbd913a07103d65f3",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            357,
+            340,
+            518,
+            516
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            419,
+            354,
+            446,
+            398
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2520,
+      "image": "32_002520.jpg",
+      "image_sha256": "0a4f6f003e6a498a4baef661d06d69952108bd1e3c9b6663610bd8027ccf0850",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            357,
+            341,
+            518,
+            514
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            419,
+            352,
+            446,
+            397
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2521,
+      "image": "32_002521.jpg",
+      "image_sha256": "ada6a6645fb10729f6be9c4ee6b85788b5f67bb0959e615debc5481aae358343",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            358,
+            331,
+            520,
+            512
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            419,
+            349,
+            446,
+            394
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2522,
+      "image": "32_002522.jpg",
+      "image_sha256": "7e3753ce0518dcffd09b96cc61bc187c789daa6f14df9e2a15115cdf16aef341",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            359,
+            320,
+            521,
+            510
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            418,
+            346,
+            446,
+            391
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2523,
+      "image": "32_002523.jpg",
+      "image_sha256": "9294e13951838a64c711ca64c2983dec24cf568aaf48df77e310138f4bf2c115",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            361,
+            310,
+            523,
+            508
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            418,
+            343,
+            447,
+            388
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2524,
+      "image": "32_002524.jpg",
+      "image_sha256": "9e769e556340f888219383cdde05fc58e64a89a00a57caccec34f71cf64d8cf8",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            362,
+            299,
+            524,
+            506
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            417,
+            340,
+            447,
+            385
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2525,
+      "image": "32_002525.jpg",
+      "image_sha256": "93ae218e681faaa86bf7cdc1e3e422d55910f5ad31a7ae2fb4399f3718e47de1",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            363,
+            289,
+            526,
+            504
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            417,
+            337,
+            447,
+            382
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2526,
+      "image": "32_002526.jpg",
+      "image_sha256": "2a581d351db9defb2c06476b00af17eaa771f4e2995d72dab7393559c44a3867",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            364,
+            281,
+            526,
+            502
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            417,
+            336,
+            446,
+            379
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2527,
+      "image": "32_002527.jpg",
+      "image_sha256": "66ce1cb4f04175be56c04319e9b26e48a19c498d9f9606e20b4868e9da10f8c6",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            365,
+            272,
+            527,
+            499
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            417,
+            335,
+            446,
+            375
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2528,
+      "image": "32_002528.jpg",
+      "image_sha256": "e5fed2434cc150f613975c7b8bb52d8330ee97803519388c24091bb63c2bc503",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            366,
+            264,
+            527,
+            497
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            417,
+            335,
+            445,
+            372
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2529,
+      "image": "32_002529.jpg",
+      "image_sha256": "efccc5c610f9259e9bb239c55307f647fb8cc073ee5d7593ea8f660526a775d9",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            367,
+            255,
+            528,
+            494
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            417,
+            334,
+            445,
+            368
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2530,
+      "image": "32_002530.jpg",
+      "image_sha256": "e3a08b7d0aca12488552050d57daac06a1a15cc5a7bdb8d6fd9e430ea1fdcfae",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            368,
+            247,
+            528,
+            492
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            417,
+            333,
+            444,
+            365
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2531,
+      "image": "32_002531.jpg",
+      "image_sha256": "39ebb7b5c2465403f7bb852a055b8e9f8b49292eaffe368c5761387c6b06f964",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            368,
+            247,
+            529,
+            492
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            417,
+            333,
+            444,
+            364
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2532,
+      "image": "32_002532.jpg",
+      "image_sha256": "51b77680395c6a048b864e1d38e245ad367b4718d706bf4021da436e7389841d",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            368,
+            247,
+            529,
+            492
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            417,
+            333,
+            444,
+            363
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2533,
+      "image": "32_002533.jpg",
+      "image_sha256": "484c9760401b8f836b2a8688fc0da89826e19a43fe02ece21380a48fd77266ce",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "uncertain",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            369,
+            248,
+            530,
+            492
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            418,
+            334,
+            444,
+            362
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Target obscured by head; identity localization uncertain. Not a negative."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2534,
+      "image": "32_002534.jpg",
+      "image_sha256": "6ae22e6080dc4e40d9dc2230c75d4b34d801a9f89af766a14757217288754d98",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "uncertain",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            369,
+            248,
+            530,
+            492
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            418,
+            334,
+            444,
+            361
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Target obscured by head; identity localization uncertain. Not a negative."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2535,
+      "image": "32_002535.jpg",
+      "image_sha256": "7614343744a84bd40c2100ccfe2ac0493116ea71e90232574aa5760379109e4d",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": true,
+      "status": "uncertain",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            369,
+            248,
+            531,
+            492
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            418,
+            334,
+            444,
+            360
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Target obscured by head; identity localization uncertain. Not a negative."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2536,
+      "image": "32_002536.jpg",
+      "image_sha256": "60b7924851883bf0cc1f252ac3136fb7fe74a6e01b7c9150dac92eb802872c1f",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "uncertain",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            369,
+            248,
+            531,
+            492
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            418,
+            335,
+            444,
+            360
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Target obscured by head; identity localization uncertain. Not a negative."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2537,
+      "image": "32_002537.jpg",
+      "image_sha256": "b74c7cf2b72c27c6a7981c51168b186b0c0176ca8b0e6908108463400e8e074a",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "uncertain",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            369,
+            248,
+            531,
+            492
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            418,
+            335,
+            444,
+            359
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Target obscured by head; identity localization uncertain. Not a negative."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2538,
+      "image": "32_002538.jpg",
+      "image_sha256": "55680f03ee7ba64189b8b2591c1fdf5daac1de0883efa48718da9b99e6a6efd0",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "uncertain",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            370,
+            247,
+            532,
+            491
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            418,
+            336,
+            444,
+            359
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Target obscured by head; identity localization uncertain. Not a negative."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2539,
+      "image": "32_002539.jpg",
+      "image_sha256": "9334b926173c5f5ec01b91e6f6e6c01cdd07f53a9c495582686affc32a1941b9",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": false,
+      "status": "uncertain",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            370,
+            247,
+            532,
+            491
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            418,
+            336,
+            444,
+            358
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Target obscured by head; identity localization uncertain. Not a negative."
+    },
+    {
+      "sequence": "32_2520",
+      "subject": "32",
+      "role": "development",
+      "frame": 2540,
+      "image": "32_002540.jpg",
+      "image_sha256": "2cbcbbfda85c114c04820b6f982da726f5484062b746583a230b9eb3f4e7b653",
+      "source": "data/MERL_Shopping_Dataset/videos/32_1_crop.mp4",
+      "source_sha256": "c34f7214486f8898660ff4d39524d196c3ec98cf154ede24847b4bde5db63d58",
+      "keyframe": true,
+      "status": "uncertain",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            370,
+            247,
+            532,
+            491
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "32_2520_target",
+          "box": [
+            418,
+            337,
+            444,
+            358
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Target obscured by head; identity localization uncertain. Not a negative."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 494,
+      "image": "33_000494.jpg",
+      "image_sha256": "3f7641eb4b8fb547cabafdc079f75a38c2fe232d7e0a6a62a34c805f9edb7814",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            319,
+            680,
+            494
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            575,
+            320,
+            627,
+            374
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 495,
+      "image": "33_000495.jpg",
+      "image_sha256": "48ed39edd6a9c8bcfdb685d5b4a553d0c0e7abf82da6c71f5c2b54d179ab5c23",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            320,
+            680,
+            494
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            575,
+            321,
+            627,
+            375
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 496,
+      "image": "33_000496.jpg",
+      "image_sha256": "3ad6ef632373bcb9f481cee94d524a6bbb9d56399c11dce7b5c95d3ac09d7553",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            321,
+            680,
+            494
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            575,
+            322,
+            627,
+            376
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 497,
+      "image": "33_000497.jpg",
+      "image_sha256": "37150b083c6649e9faeb7e9df5c3bc391195d0f1892095533831feb08b00de44",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            323,
+            681,
+            494
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            575,
+            322,
+            627,
+            376
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 498,
+      "image": "33_000498.jpg",
+      "image_sha256": "624a937b04ef61a3bafe9faa2dd838f8e5ecf0f147f5947ef6ece7a6fe87bb8f",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            324,
+            681,
+            494
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            575,
+            323,
+            627,
+            377
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 499,
+      "image": "33_000499.jpg",
+      "image_sha256": "8f59e9f75a6c13a38fc9e8a160eb0f786061f26bb8cd1017f3144d4357ae7d97",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            325,
+            681,
+            494
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            575,
+            324,
+            627,
+            378
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 500,
+      "image": "33_000500.jpg",
+      "image_sha256": "64127fd6c40c4f12c12282388f4d1a546a6c9ae094b6ded9e0bff3a487229545",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            324,
+            681,
+            494
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            577,
+            323,
+            627,
+            375
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 501,
+      "image": "33_000501.jpg",
+      "image_sha256": "f36a8ef890bb7cbc30ce57194838891725d736319a4e83700d37aa51391cabdd",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            323,
+            681,
+            494
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            579,
+            321,
+            627,
+            373
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 502,
+      "image": "33_000502.jpg",
+      "image_sha256": "9aa02460233542eef2d1f8d8dc7fb553ad0275fe8418f001165f666d721bf2c0",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            321,
+            682,
+            495
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            580,
+            320,
+            626,
+            370
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 503,
+      "image": "33_000503.jpg",
+      "image_sha256": "3b3625f2d0a7feb0021840894b1e762f2a095432fcaabd82537a3ff1fa2f891f",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            320,
+            682,
+            495
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            582,
+            318,
+            626,
+            368
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 504,
+      "image": "33_000504.jpg",
+      "image_sha256": "087604e8c9f7f9f3038b79752a98405e67751054672e216f4fa10148abbbecfb",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            319,
+            682,
+            495
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            584,
+            317,
+            626,
+            365
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 505,
+      "image": "33_000505.jpg",
+      "image_sha256": "40ae9783377dbbc29aa6f9984df009fe0d819c4662e1e8a19a14dd925f237814",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            318,
+            682,
+            495
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            585,
+            315,
+            627,
+            364
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 506,
+      "image": "33_000506.jpg",
+      "image_sha256": "cb730dd2bd18eb07782002ce4e4581cdbc669641548c1b44e2c5cb4c58989248",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            317,
+            682,
+            495
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            586,
+            314,
+            628,
+            363
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 507,
+      "image": "33_000507.jpg",
+      "image_sha256": "805b8711bfdefb601595b90fc9e4439dbcc79ddb42c52403a65ac5378cd42eab",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            316,
+            682,
+            496
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            588,
+            312,
+            629,
+            361
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 508,
+      "image": "33_000508.jpg",
+      "image_sha256": "bf402ea1ed36012e848c7c4e6841974a1fec0bd48b143032ec2e28e2ee630eaa",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            315,
+            682,
+            496
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            589,
+            311,
+            630,
+            360
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 509,
+      "image": "33_000509.jpg",
+      "image_sha256": "142514c1c99592ae1816b36aa0d9f1f442a4e72284db88c69e41a05d1f0e99ae",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            314,
+            682,
+            496
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            590,
+            309,
+            631,
+            359
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 510,
+      "image": "33_000510.jpg",
+      "image_sha256": "1dbfff1a92fc56078b50c3f5e48b24bcb3c89369de2bb578c8ff604b602a9374",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            315,
+            682,
+            496
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            591,
+            311,
+            631,
+            360
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 511,
+      "image": "33_000511.jpg",
+      "image_sha256": "3454da1d299c925039904edb4d42650e90cb61de62989cc79377f72d7895555e",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            316,
+            682,
+            495
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            592,
+            313,
+            631,
+            361
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 512,
+      "image": "33_000512.jpg",
+      "image_sha256": "ca263bbdfc6f1a259a593735b6aee5ca8b4d5a1dbe25abf2b89ef76257692bfd",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            317,
+            682,
+            495
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            593,
+            316,
+            632,
+            362
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 513,
+      "image": "33_000513.jpg",
+      "image_sha256": "044b6a84a1a6a86775f2aa7fcc959952ffadae8661419e4d1c41403c47433b9c",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            318,
+            682,
+            494
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            594,
+            318,
+            632,
+            363
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 514,
+      "image": "33_000514.jpg",
+      "image_sha256": "d24ce3fd09d89244933c12be59bd7b48d6e583e72a874026571cf3d09d7f3ef8",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            319,
+            682,
+            494
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            595,
+            320,
+            632,
+            364
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 515,
+      "image": "33_000515.jpg",
+      "image_sha256": "b0919c5dd989e8b9fd15a9811b4a7ebaf8fb55fe3d36feb1b00097d2a30971cd",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            318,
+            682,
+            496
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            596,
+            319,
+            633,
+            365
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 516,
+      "image": "33_000516.jpg",
+      "image_sha256": "135e43b6a538a6626e0477054e01cb853a730d18fc2114302e10b26431365fee",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            318,
+            682,
+            498
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            597,
+            318,
+            634,
+            367
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 517,
+      "image": "33_000517.jpg",
+      "image_sha256": "f99282be9385b0e174cbd334a89f78b8abedfe89664de6acf4b3435cb3c49ba8",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            317,
+            682,
+            499
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            597,
+            318,
+            636,
+            368
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 518,
+      "image": "33_000518.jpg",
+      "image_sha256": "8e30e7c92791c00d10229904ca8d9c7c67084fb862101a058611a420a97b7c1a",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            317,
+            682,
+            501
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            598,
+            317,
+            637,
+            370
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 519,
+      "image": "33_000519.jpg",
+      "image_sha256": "cb938b96df30e2b650880978b954bcd827b7fe6b279eab66adea1bfdda8d6763",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            316,
+            682,
+            503
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            599,
+            316,
+            638,
+            371
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 520,
+      "image": "33_000520.jpg",
+      "image_sha256": "a670087888e1839f691360ce70cf7056e7d658fe3d1611df7171267423c16195",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            315,
+            682,
+            501
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            600,
+            315,
+            638,
+            370
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 521,
+      "image": "33_000521.jpg",
+      "image_sha256": "083edafc1f3f2665807b56d61d181a18a7f6b1303fc3cda43d37d4265e8a7eb1",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            314,
+            682,
+            499
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            600,
+            315,
+            638,
+            369
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 522,
+      "image": "33_000522.jpg",
+      "image_sha256": "c869e7a749c523cda5ac881181f61b33edc144955806446369bb732961892fea",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            313,
+            681,
+            498
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            601,
+            314,
+            639,
+            367
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 523,
+      "image": "33_000523.jpg",
+      "image_sha256": "c3a6337c49ada35aeb2df35258a39df238cac6e8f81a04e922c13e4f44f13408",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            312,
+            681,
+            496
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            601,
+            314,
+            639,
+            366
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 524,
+      "image": "33_000524.jpg",
+      "image_sha256": "acbb43cc018564e73adfb69c8892777d57c9f057e669db1627e9eccb9ffa4420",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            311,
+            681,
+            494
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            602,
+            313,
+            639,
+            365
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 525,
+      "image": "33_000525.jpg",
+      "image_sha256": "1a8606412b9be35a3ca31b2fb3b6e2102ddf667f69dcc2b15247cff974590bee",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            309,
+            681,
+            495
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            602,
+            313,
+            640,
+            366
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 526,
+      "image": "33_000526.jpg",
+      "image_sha256": "e9ce8d5e25602574df46cfb0495983efe522a2fca608808397a1fd84bdc9007d",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            307,
+            681,
+            496
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            603,
+            313,
+            640,
+            367
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 527,
+      "image": "33_000527.jpg",
+      "image_sha256": "26889d678ca66d29a561ed59f71ccb52941b4cddd92e2c5646c4a4baffdaf9b4",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            305,
+            681,
+            498
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            603,
+            312,
+            641,
+            367
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 528,
+      "image": "33_000528.jpg",
+      "image_sha256": "18589d431dd828677813e50d3586326868d6ab3e0d09ad244ac308843c0f1e2b",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            303,
+            681,
+            499
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            604,
+            312,
+            641,
+            368
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 529,
+      "image": "33_000529.jpg",
+      "image_sha256": "b7e271a8e3fe005acd41cee6644b1d02b952ff27367240988f562a0c4e9e277f",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            301,
+            681,
+            500
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            604,
+            312,
+            642,
+            369
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 530,
+      "image": "33_000530.jpg",
+      "image_sha256": "0b7a4943c18a50acecc8a59280ad1986bdfe5a7e41218fe4e2178de283c4fbee",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            298,
+            681,
+            501
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            604,
+            312,
+            643,
+            369
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 531,
+      "image": "33_000531.jpg",
+      "image_sha256": "878e7246dfa50e1b4e50437925b0d50c55b8841ae953ebc0df512ac3f0ad2f99",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            295,
+            681,
+            502
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            604,
+            313,
+            643,
+            369
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 532,
+      "image": "33_000532.jpg",
+      "image_sha256": "c4016d2af14337db6330fbac729043e5f07cf5c304d4873758c9bc036d4a5fb0",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            291,
+            682,
+            503
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            605,
+            313,
+            644,
+            368
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 533,
+      "image": "33_000533.jpg",
+      "image_sha256": "16ffadaf69dbd8abbe6adf7ed0b6a17a7296e282d7cf3b53f0fa6b6dd1537e0e",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            288,
+            682,
+            504
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            605,
+            314,
+            644,
+            368
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "33_514",
+      "subject": "33",
+      "role": "check",
+      "frame": 534,
+      "image": "33_000534.jpg",
+      "image_sha256": "afa875c5b1b252991ee521c946f6316379a2b47b68fd78c48ce49f58eb235901",
+      "source": "data/MERL_Shopping_Dataset/videos/33_1_crop.mp4",
+      "source_sha256": "7ebabcefa50dd22d2b3a74d00765f1ccc7fcd6bdd537ee92382f8f4140e9ee05",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            574,
+            285,
+            682,
+            505
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "33_514_target",
+          "box": [
+            605,
+            314,
+            645,
+            368
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2371,
+      "image": "34_002371.jpg",
+      "image_sha256": "5c76059a025473ff4fae39ae5f743d0bf10b86d34898c536796d48bd40591233",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            339,
+            352,
+            514,
+            502
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            408,
+            359,
+            438,
+            375
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2372,
+      "image": "34_002372.jpg",
+      "image_sha256": "74998b870387605d229dfbee2046a98ffeaa8fc3e6000fc505f149626a6f3e51",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            340,
+            352,
+            515,
+            503
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            409,
+            360,
+            438,
+            376
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2373,
+      "image": "34_002373.jpg",
+      "image_sha256": "bcf4577f0780eae754978a2cd862135396dba1c1ac3478d0e77121d55b690e87",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            341,
+            353,
+            515,
+            504
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            410,
+            360,
+            439,
+            377
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2374,
+      "image": "34_002374.jpg",
+      "image_sha256": "886ebe4b6728320f5373662c93b5b15aaa45f2390281006b17800558e0c2a731",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            343,
+            353,
+            516,
+            504
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            410,
+            361,
+            439,
+            377
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2375,
+      "image": "34_002375.jpg",
+      "image_sha256": "0cabd5d992fa5e37d80a34ca322e0b2b43abd2779b62963d70355dfc6e94ca8d",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            344,
+            354,
+            516,
+            505
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            411,
+            361,
+            440,
+            378
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2376,
+      "image": "34_002376.jpg",
+      "image_sha256": "356bf532393706117c7b30ab62c5f852fe6a8841b191e56b62635bda83597c1f",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            345,
+            354,
+            517,
+            506
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            412,
+            362,
+            440,
+            379
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2377,
+      "image": "34_002377.jpg",
+      "image_sha256": "df7fc18300969916cf7cc9ea25d6522630db722fd36ed5a55547e7c82d1a7a25",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            346,
+            354,
+            517,
+            506
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            411,
+            362,
+            440,
+            380
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2378,
+      "image": "34_002378.jpg",
+      "image_sha256": "875dd66d19d2b5f5f9a6c2777feee5d7fcff965f29d2635fed5af3c445c139fb",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            347,
+            354,
+            517,
+            507
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            410,
+            362,
+            440,
+            381
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2379,
+      "image": "34_002379.jpg",
+      "image_sha256": "6d154797c90528b4d8f81239cf0986ba561976fa235a22df9b0d2e4b5dba9479",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            348,
+            353,
+            518,
+            507
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            410,
+            362,
+            440,
+            381
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2380,
+      "image": "34_002380.jpg",
+      "image_sha256": "e2a29a947e8d40db666fb1e57c7ab33e9637fe4d7aa6eafdb90e597fbc7c39fa",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            349,
+            353,
+            518,
+            508
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            409,
+            362,
+            440,
+            382
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2381,
+      "image": "34_002381.jpg",
+      "image_sha256": "03e364afaea40051cd1caae310ae98e6e2c663fbb88b9a674dc02cdca16ea900",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            350,
+            353,
+            518,
+            508
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            408,
+            362,
+            440,
+            383
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2382,
+      "image": "34_002382.jpg",
+      "image_sha256": "74fced266f379115badf03fae6f8d247b5044b77cffb4ac9795fc7f12538f076",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            349,
+            351,
+            518,
+            509
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            407,
+            361,
+            439,
+            383
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2383,
+      "image": "34_002383.jpg",
+      "image_sha256": "7a136f970dcf7aa3e5e577d97a555d883541837215cb7e2d3149add138dca124",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            348,
+            350,
+            518,
+            509
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            406,
+            360,
+            439,
+            383
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2384,
+      "image": "34_002384.jpg",
+      "image_sha256": "4ff5688506c0725b81c3ac37402442b763ac5b2cf010a2c939355862b51c2e9d",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            346,
+            348,
+            517,
+            510
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            405,
+            359,
+            438,
+            384
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2385,
+      "image": "34_002385.jpg",
+      "image_sha256": "ea0337bb1d534f18bf61f4b9ef255129889c5ec8887cfebbe49202b80d21ce8b",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            345,
+            347,
+            517,
+            510
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            404,
+            358,
+            438,
+            384
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2386,
+      "image": "34_002386.jpg",
+      "image_sha256": "cc5a10ec54d06fae78978e2ba20986751afed11ea8341784bc401031ff46a5df",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            344,
+            345,
+            517,
+            511
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            403,
+            357,
+            437,
+            384
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2387,
+      "image": "34_002387.jpg",
+      "image_sha256": "66ce4f8ec7e287525f1d62aad361e4337c7181eae9f4e54373e5d68fa002b8bc",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            343,
+            345,
+            517,
+            511
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            403,
+            356,
+            435,
+            386
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2388,
+      "image": "34_002388.jpg",
+      "image_sha256": "2db3efd3713dbd7c75e642b7d75ab58d1ebfb16c0c5442cf5ab89afcc09a7694",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            343,
+            346,
+            516,
+            511
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            403,
+            355,
+            432,
+            389
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2389,
+      "image": "34_002389.jpg",
+      "image_sha256": "790930c315365ebcbe0428f62da4d134bcb55a19ff169740887eefcf25c67df9",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            342,
+            346,
+            516,
+            510
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            402,
+            355,
+            430,
+            391
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2390,
+      "image": "34_002390.jpg",
+      "image_sha256": "6e6525547176c725693934cab5512fdcc7e5c38606647d7825ad876a5f6b1d38",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            342,
+            347,
+            515,
+            510
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            402,
+            354,
+            427,
+            394
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2391,
+      "image": "34_002391.jpg",
+      "image_sha256": "cf63743201062a4fc8ced724ca406c65bbe80329622b08828f029d7005253f9c",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            341,
+            347,
+            515,
+            510
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            402,
+            353,
+            425,
+            396
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2392,
+      "image": "34_002392.jpg",
+      "image_sha256": "908500f856dd018e34a93a1897a645387b902ff7d46a4f4a28caa533a174b9ee",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            341,
+            347,
+            515,
+            510
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            402,
+            354,
+            426,
+            395
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2393,
+      "image": "34_002393.jpg",
+      "image_sha256": "1d565714879ac48127a9724bec64d92db8e2fb1b7a7717b8aa4bed367e6c1680",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            340,
+            347,
+            515,
+            511
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            402,
+            355,
+            427,
+            394
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2394,
+      "image": "34_002394.jpg",
+      "image_sha256": "95761016babc1b3387d61c7a937c645f64a8f4ef13fd79225732a7b10226c39a",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            340,
+            347,
+            515,
+            511
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            403,
+            357,
+            429,
+            393
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2395,
+      "image": "34_002395.jpg",
+      "image_sha256": "69bb69e32d854c520e098b8d53b0a8c9cf76b0129c5b73793c8c0d806567b467",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            339,
+            347,
+            515,
+            512
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            403,
+            358,
+            430,
+            392
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2396,
+      "image": "34_002396.jpg",
+      "image_sha256": "03fdf0f418bc8606581433c7940b0e785f340f28ae50819468cd072247e0cb7e",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            339,
+            347,
+            515,
+            512
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            403,
+            359,
+            431,
+            391
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2397,
+      "image": "34_002397.jpg",
+      "image_sha256": "4c3b507a5d1b7a9ac89c8421072c4263f5e2d495800715d4c01efc21c94fdb48",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            339,
+            346,
+            515,
+            512
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            402,
+            359,
+            431,
+            392
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2398,
+      "image": "34_002398.jpg",
+      "image_sha256": "78cda2c7951964fdacd914e8e130969c1667ef7e86bf499b2e9cdae6e72cfffc",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            339,
+            345,
+            515,
+            513
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            401,
+            359,
+            431,
+            392
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2399,
+      "image": "34_002399.jpg",
+      "image_sha256": "29dfe46e57444b3a980b02b47f41a4ddc94c2e75f4e68a1adcf299adee365b15",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            340,
+            344,
+            516,
+            513
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            399,
+            360,
+            432,
+            393
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2400,
+      "image": "34_002400.jpg",
+      "image_sha256": "746bf8dc2d89fc7caedf294c64ed62d6cc8cccf2a6e44c9ff36b53ce5e8490f2",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            340,
+            343,
+            516,
+            514
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            398,
+            360,
+            432,
+            393
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2401,
+      "image": "34_002401.jpg",
+      "image_sha256": "b4463f78469da096158163d07d218a12a3aedc33bdffbfa2a4e296f70b628ad2",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            340,
+            342,
+            516,
+            514
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            397,
+            360,
+            432,
+            394
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2402,
+      "image": "34_002402.jpg",
+      "image_sha256": "523e13b3acebce589199ef1c293dfe09e78d100dd73c72c34b13c69b8d2abc55",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            340,
+            343,
+            516,
+            514
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            397,
+            361,
+            434,
+            395
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2403,
+      "image": "34_002403.jpg",
+      "image_sha256": "3117782d07955cfc6e2a7b10df12a7c1f25151b471c7dfcd87568e679f45bf6e",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            340,
+            344,
+            516,
+            515
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            398,
+            362,
+            437,
+            396
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2404,
+      "image": "34_002404.jpg",
+      "image_sha256": "8fd5427169ff3f1f8089adaf1f5ad9586f649d39a1edca2c68449732a67ae0f1",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            339,
+            345,
+            517,
+            515
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            398,
+            362,
+            439,
+            397
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2405,
+      "image": "34_002405.jpg",
+      "image_sha256": "358a1719eddc914fafdd9dd1c1da67eebfc99c390d251487cf5152a69d6eaecf",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            339,
+            346,
+            517,
+            516
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            399,
+            363,
+            442,
+            398
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2406,
+      "image": "34_002406.jpg",
+      "image_sha256": "d6305f9cca91f6da759806ddfd0a14e96d4b52a4d9e3811ee71c617ba1463a61",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            339,
+            347,
+            517,
+            516
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            399,
+            364,
+            444,
+            399
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2407,
+      "image": "34_002407.jpg",
+      "image_sha256": "f93dbf5d546cbb119d4ad24c906edd26d23021affbdff545b5271577900eb861",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            339,
+            347,
+            517,
+            516
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            399,
+            364,
+            444,
+            399
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2408,
+      "image": "34_002408.jpg",
+      "image_sha256": "65e1c3f1fc4779f1873ae8eb13c7f7eb72d9e1747db80d1e3cf4b76e99ea2572",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            339,
+            348,
+            517,
+            516
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            400,
+            364,
+            444,
+            399
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2409,
+      "image": "34_002409.jpg",
+      "image_sha256": "8ae820638bf62b215828bb596336e0c1ac99c2e2ec451467495c7a8088a31233",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            340,
+            348,
+            518,
+            515
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            400,
+            365,
+            443,
+            400
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2410,
+      "image": "34_002410.jpg",
+      "image_sha256": "88de613c76dfb2f519bfb68b891e5e8263f870b0c00f1b9d969f8ce0eccdf048",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": false,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            340,
+            349,
+            518,
+            515
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            401,
+            365,
+            443,
+            400
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "linear_interpolation_visually_checked_in_dense_raw_contact_sheet",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    },
+    {
+      "sequence": "34_2391",
+      "subject": "34",
+      "role": "check",
+      "frame": 2411,
+      "image": "34_002411.jpg",
+      "image_sha256": "1d1c5d6b667d41e6c70c039160680566aae8fbe00183a433d3d10b0b34c9e159",
+      "source": "data/MERL_Shopping_Dataset/videos/34_1_crop.mp4",
+      "source_sha256": "53df2acf89f883c93e1111fd250b20b23b98179cee2c96f8459f82c834dcf4ab",
+      "keyframe": true,
+      "status": "reviewed",
+      "people": [
+        {
+          "actor_id": "actor1",
+          "box": [
+            340,
+            349,
+            518,
+            515
+          ]
+        }
+      ],
+      "products": [
+        {
+          "instance_id": "34_2391_target",
+          "box": [
+            401,
+            365,
+            443,
+            400
+          ],
+          "held_by": "actor1"
+        }
+      ],
+      "ai_reviewed": true,
+      "human_verified": false,
+      "reviewer": "Codex",
+      "box_origin": "manually_drawn_keyframe",
+      "note": "Dense raw frame inspected. One designated target item; other tiny/occluded items not exhaustively annotated."
+    }
+  ],
+  "human_verified": false
+}
